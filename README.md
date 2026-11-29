@@ -18,6 +18,10 @@ Each command emits report v1 as JSON. The optional private cache stores complete
 
 The [engineering tools guide](docs/engineering-tools.md) documents two native GLB operations (degenerate-face cleanup and region-constrained weight diffusion) with five synthetic regression tests, plus an optional Blender background adapter for template binding, unrigged cleanup and garment weight transfer. Blender execution is not yet verified. Candidate outputs are unvalidated; no live asset changes are authorized by these tools.
 
+## Advanced engineering operations
+
+The [advanced tools guide](docs/advanced-tools.md) documents native topology analysis, explicit face patches, constrained weight transfer/inpainting, template binding, sparse corrective targets, two-bone IK, rotation-track retargeting, and candidate replay/defect localization. Twenty local synthetic tests passed. Real pinned-client replay and Blender runtime verification are pending. Candidate outputs require full client validation.
+
 ## Specialized agent skills
 
 Six canonical workflows are available for explicit use through repository access or supported skill discovery. Read [shared operating rules and capability ledger](docs/skill-runtime.md).

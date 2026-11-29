@@ -10,9 +10,15 @@ These rules apply to every specialist. Read the current client instructions befo
 | Exact zero-area triangle removal | Native candidate tool; synthetic tests reported |
 | Region-constrained weight diffusion | Native candidate tool; synthetic tests reported |
 | Blender inventory, independent unrigged cleanup, template auto-bind, nearest-face garment transfer | Adapter code present; Blender runtime not verified |
-| Fused-joint reconstruction, generic retopology, robust inpainting, learned rigging, generic IK, corrective generation, retargeting, glTF optimization/conformance adapter, remote MCP | Not implemented as CharacterForge operations; consult research and existing client code only |
+| Indexed topology report, explicit face patch | Native; synthetic tests passed |
+| Filtered barycentric transfer + graph-harmonic inpainting | Native for separate primitives in one mesh/skin; synthetic tests passed |
+| Explicit-template skeleton binding | Native, unrigged identity-root single-primitive GLB; synthetic tests passed |
+| Sparse corrective targets and position-only two-bone IK | Native with supplied deltas/landmarks; synthetic tests passed |
+| Local rotation-track retargeting | Native with explicit basis map; synthetic tests passed |
+| Candidate replay and pose localization | Helper tests passed; real pinned-client replay pending |
+| Automatic fused-joint reconstruction, general retopology, published robust solver, learned rigging, automatic corrective drivers, full contact retargeting, glTF optimization/conformance, MCP | Not implemented |
 
-See [tool guide](engineering-tools.md) for the actual commands, supported data and limits. GitHub access permits knowledge and report retrieval; it does not imply Blender, local assets, shell, GPU, or command execution. Probe available tools, do not install anything as a side effect. If an operation is missing, give the next discriminating check or smallest scoped implementation rather than pretend success.
+See [tool guide](engineering-tools.md) and [advanced operations](advanced-tools.md) for commands, supported data and limits. GitHub access permits knowledge and report retrieval; it does not imply Blender, local assets, shell, GPU, or command execution. Probe available tools, do not install anything as a side effect. If an operation is missing, give the next discriminating check or smallest scoped implementation rather than pretend success.
 
 ## Scope and resource budget
 
