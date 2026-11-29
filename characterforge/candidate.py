@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 import subprocess
+import struct
 import sys
 import tempfile
 
@@ -42,13 +43,14 @@ def profile(raw):
 def evaluate(case_id,client,source,expected,poses):
     from . import astral
     from .cli import ROOT, snapshot, canonical, digest
+    from . import cli
     cases={c['case_id']:c for c in json.loads((ROOT/'docs/foundation/cases.json').read_bytes())['cases']}
     case=cases[case_id]; client=client.resolve(); source=source.resolve()
     require(not source.is_relative_to(client),'candidate must be outside client checkout')
     raw=source.read_bytes(); require(sha(raw)==expected,'candidate SHA-256 mismatch'); profile(raw)
-    report={'case':case_id,'revision':case['revision'],'candidate_sha256':expected,'baseline_sha256':case['model_sha256'],'inputs':{},'missing':[],'unmeasured':['visual review','runtime/device','release approval']}
+    report={'case':case_id,'revision':case['revision'],'candidate_sha256':expected,'baseline_sha256':case['model_sha256'],'inputs':{},'missing':[],'unmeasured':['visual review','runtime/device','release approval'],'runner':{p.name:sha(p.read_bytes()) for p in (Path(__file__),Path(cli.__file__),Path(astral.__file__),Path(__file__).with_name('pose_worker.py'))}}
     baseline=json.loads((ROOT/'benchmarks'/f'{case_id}.json').read_bytes()); bid=baseline.pop('report_id')
-    require(digest(canonical(baseline))==bid and baseline['case']==case_id and baseline['revision']==case['revision'],'baseline report integrity mismatch')
+    require(digest(canonical(baseline))==bid and baseline['case']==case_id and baseline['revision']==case['revision'] and baseline['operation']=='evaluate' and baseline['expected_model']==case['model_sha256'] and not baseline['missing'],'baseline report integrity mismatch')
     with tempfile.TemporaryDirectory() as td:
         scratch=Path(td); snapshot(client,case,scratch,report)
         require(not report['missing'],'pinned client inputs missing')
@@ -60,6 +62,7 @@ def evaluate(case_id,client,source,expected,poses):
         cmd=[sys.executable,'-IB',str(Path(astral.__file__).resolve()),'evaluate']
         run=subprocess.run(cmd,cwd=td,input=canonical(case),capture_output=True,timeout=600,check=True)
         result,status=json.loads(run.stdout)
+        if 'structure' in result: require(result['structure']['file']['sha256']==expected,'candidate replay digest mismatch')
         report.update(status=status,measurements=result,baseline_report_id=bid)
         if 'replay' in result:
             report['comparison']=compare(baseline['measurements']['replay']['detail'],result['replay']['detail'])
@@ -77,7 +80,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('--case',required=True); p.add_argument('--client',required=True,type=Path); p.add_argument('--candidate',required=True,type=Path); p.add_argument('--sha256',required=True); p.add_argument('--pose',action='append',default=[]); a=p.parse_args()
     try:
         report=evaluate(a.case,a.client,a.candidate,a.sha256,a.pose); print(json.dumps(report,sort_keys=True,allow_nan=False)); return {'pass':0,'fail':2,'incomplete':3}[report['status']]
-    except (ValueError,KeyError,TypeError,IndexError,OSError,subprocess.SubprocessError) as e:
+    except (ValueError,KeyError,TypeError,IndexError,OSError,struct.error,subprocess.SubprocessError) as e:
         print(json.dumps({'status':'incomplete-or-refused','reason':str(e)})); return 4
 
 

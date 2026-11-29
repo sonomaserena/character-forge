@@ -56,6 +56,10 @@ class Advanced(unittest.TestCase):
         self.assertEqual(g.doc['meshes'][0]['extras']['targetNames'],['bend'])
         with self.assertRaisesRegex(ValueError,'singular'): corrective(g,{'mesh':0,'primitive':0,'name':'bad','max_displacement':1,'max_vertices':1,'deltas':{'1':{'skin_linear':[[0,0,0],[0,1,0],[0,0,1]],'posed_delta':[1,0,0]}}})
 
+    def test_full_sparse_bounds(self):
+        g=GLB(fixture()); corrective(g,{'mesh':0,'primitive':0,'name':'shift','max_displacement':1,'max_vertices':3,'deltas':{str(i):[.1,.2,.3] for i in range(3)}})
+        p,_,_=g.primitive({'mesh':0,'primitive':0}); a=g.doc['accessors'][p['targets'][0]['POSITION']]; self.assertEqual(a['min'],a['max']); self.assertGreater(a['min'][0],0)
+
     def test_ik(self):
         p={'root':[0,0,0],'target':[1,0,0],'pole':[0,1,0],'lengths':[1,1]}; r=ik(p); self.assertTrue(r['reachable']); self.assertAlmostEqual(r['joint'][1],3**.5/2); self.assertAlmostEqual(r['segment_lengths'][0],1)
         r=ik(dict(p,target=[3,0,0])); self.assertFalse(r['reachable']); self.assertAlmostEqual(r['target_error'],1)

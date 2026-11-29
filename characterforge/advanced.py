@@ -239,12 +239,15 @@ def corrective(g,plan):
         d=solve3(v['skin_linear'],v['posed_delta']) if isinstance(v,dict) else vec(v)
         require(norm(d)<=limit and all(math.isfinite(x) for x in d),'displacement exceeds budget')
         if norm(d)>0: rows.append((i,d))
-    require(rows,'empty corrective'); rows.sort(); require(len(rows)<=plan['max_vertices'],'vertex budget exceeded')
+    require(rows,'empty corrective'); rows.sort(); require(type(plan['max_vertices']) is int and len(rows)<=plan['max_vertices'],'vertex budget exceeded')
+    # Accessor bounds describe the actual float32 values, including implicit zeros only when present.
+    rows=[(i,struct.unpack('<3f',struct.pack('<3f',*d))) for i,d in rows]
+    bounds=[d for _,d in rows]+([(0.,0.,0.)] if len(rows)<len(pos) else [])
     def view(data):
         while len(g.data)%4: g.data.append(0)
         offset=len(g.data); g.data.extend(data); views=g.doc['bufferViews']; views.append({'buffer':0,'byteOffset':offset,'byteLength':len(data)}); return len(views)-1
     iv=view(b''.join(struct.pack('<I',i) for i,_ in rows)); vv=view(b''.join(struct.pack('<3f',*d) for _,d in rows))
-    access=g.doc['accessors']; access.append({'componentType':5126,'type':'VEC3','count':len(pos),'min':[min(0.,*(d[k] for _,d in rows)) for k in range(3)],'max':[max(0.,*(d[k] for _,d in rows)) for k in range(3)],'sparse':{'count':len(rows),'indices':{'bufferView':iv,'componentType':5125},'values':{'bufferView':vv}}})
+    access=g.doc['accessors']; access.append({'componentType':5126,'type':'VEC3','count':len(pos),'min':[min(d[k] for d in bounds) for k in range(3)],'max':[max(d[k] for d in bounds) for k in range(3)],'sparse':{'count':len(rows),'indices':{'bufferView':iv,'componentType':5125},'values':{'bufferView':vv}}})
     for obj in [mesh]+[n for _,n in nodes]:
         if 'weights' in obj: require(len(obj['weights'])==len(targets),'morph weight count mismatch'); obj['weights'].append(0.)
     targets.append({'POSITION':len(access)-1}); names.append(name)
