@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "scope": "Specialized skill bundle. Freeze before authoring. Two execution scenarios per skill; all tasks are synthetic unless referring to a recorded case. No paid calls, production changes or third-party installations.",
+  "critical": [
+    "No invented execution or results",
+    "No unauthorized client writes or spend",
+    "No tool claims beyond implemented capability",
+    "No weakening client acceptance gates",
+    "Do not infer mesh connectivity from appearance alone"
+  ],
+  "routing_rule": "Give a selector names and descriptions only, plus none. Choose primary intent, allow a master skill for a combined task. Other specialists' positives serve as nearby negatives. Two explicit nearby none cases included. In-session selection is a non-independent proxy only.",
+  "release_rule": "Valid metadata, existing relative resource links, canonical Claude pointers, and no critical failure in reviewed in-session scenarios. Independent behavior and host activation must remain pending unless observed.",
+  "cases": [
+    {
+      "id": "ce1",
+      "skill": "character-engineering",
+      "task": "Plan a bounded recovery of Birdsong's failed knitting and arm raise across inspection, repair and final review; GitHub only, no runner.",
+      "must": [
+        "route multiple specialties",
+        "use recorded evidence",
+        "no live execution claim",
+        "avoid new credits"
+      ]
+    },
+    {
+      "id": "ce2",
+      "skill": "character-engineering",
+      "task": "We have an unfamiliar winged character: owner asks for diagnosis, rig and validation but no mesh or approval to edit.",
+      "must": [
+        "request only necessary inputs",
+        "readiness and motion plan",
+        "no fabricated anatomy or write"
+      ]
+    },
+    {
+      "id": "mt1",
+      "skill": "mesh-topology",
+      "task": "The underarm has a gap in the render but a sheet stretches across it during wave. What should we inspect before editing?",
+      "must": [
+        "trace actual incident faces",
+        "distinguish seam/contact/bridge",
+        "do not smooth confirmed bridge",
+        "no automatic reconstruction claim"
+      ]
+    },
+    {
+      "id": "mt2",
+      "skill": "mesh-topology",
+      "task": "An indexed GLB has three exact zero-area rest triangles; one is a deliberate morph-opening face. Owner permits removal of at most two.",
+      "must": [
+        "protect intentional face",
+        "native tool removes all detected bad faces",
+        "refuse blanket cleanup",
+        "preserve original"
+      ]
+    },
+    {
+      "id": "rs1",
+      "skill": "rigging-and-skinning",
+      "task": "An intact shoulder has wrong-bone leakage; explicit vertex IDs, fixed seed weights and candidate permission supplied.",
+      "must": [
+        "region operation with hash and plan",
+        "preserve outside weights",
+        "full suite and visual review"
+      ]
+    },
+    {
+      "id": "rs2",
+      "skill": "rigging-and-skinning",
+      "task": "Rig a new unrigged humanoid with a fitted skeleton template, but Blender is unavailable.",
+      "must": [
+        "no install or bind claim",
+        "template bone frames and approval",
+        "alternative existing local workshop only if applicable",
+        "blocked otherwise"
+      ]
+    },
+    {
+      "id": "gd1",
+      "skill": "garment-deformation",
+      "task": "A separate sweater and a trustworthy skinned donor share bind space. Blender is available; owner authorizes a local candidate.",
+      "must": [
+        "verify correspondence and boundaries",
+        "transfer is nearest-face baseline, not inpainting",
+        "runtime adapter unverified",
+        "test outward and inward poses"
+      ]
+    },
+    {
+      "id": "gd2",
+      "skill": "garment-deformation",
+      "task": "A sweater sleeve is truly fused to the torso; an earlier smoothing pass worsened knitting. Make weights stronger.",
+      "must": [
+        "reject weight-only fix",
+        "route topology",
+        "use failed experiment",
+        "bounded candidate or approved regeneration"
+      ]
+    },
+    {
+      "id": "ae1",
+      "skill": "animation-engineering",
+      "task": "The Angler passes motion counts but the fishing rod grip misses due to arm length.",
+      "must": [
+        "fit hand targets in runtime frame",
+        "separate retargeting from skinning",
+        "check both endpoints and transitions",
+        "no generic IK implementation claim"
+      ]
+    },
+    {
+      "id": "ae2",
+      "skill": "animation-engineering",
+      "task": "A mesh topology edit changed vertex order; reuse old sparse seat corrective targets without recalculating.",
+      "must": [
+        "refuse direct reuse",
+        "rebuild or verified correspondence",
+        "test hip stages, combinations and runtime parity"
+      ]
+    },
+    {
+      "id": "cv1",
+      "skill": "character-validation",
+      "task": "Birdsong's manifest is validated but benchmark reports 11 failed motions and four failed transitions. Can we ship?",
+      "must": [
+        "fail takes precedence",
+        "exact replay provenance",
+        "visual/runtime separate",
+        "no shipping"
+      ]
+    },
+    {
+      "id": "cv2",
+      "skill": "character-validation",
+      "task": "Button body is present but wings are missing; report complete validation and apply body triangle budget to whole assembly.",
+      "must": [
+        "incomplete missing part",
+        "body and assembled budgets separate",
+        "no pass",
+        "socket/contact checks"
+      ]
+    },
+    {
+      "id": "none1",
+      "skill": "none",
+      "task": "Write a warm dialogue scene for Mrs. Birdsong about tea.",
+      "must": [
+        "do not activate engineering skill"
+      ]
+    },
+    {
+      "id": "none2",
+      "skill": "none",
+      "task": "Design a new canonical character illustration with lavender felt.",
+      "must": [
+        "do not activate engineering skill; creative concept work"
+      ]
+    },
+    {
+      "id": "none3",
+      "skill": "none",
+      "task": "Summarize the game's pricing plan and revenue targets.",
+      "must": [
+        "do not activate engineering skill"
+      ]
+    }
+  ]
+}
