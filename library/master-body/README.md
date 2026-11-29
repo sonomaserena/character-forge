@@ -164,3 +164,9 @@ The last condition was added during this pass. Without it, early ring and projec
 One trade-off stays. Where the wraps are welded to the hand skin, crack-free continuity copies the hand's row verbatim, including a thumb influence of up to 0.139. That equals the artist's own value at those vertices, and it is the only digit mass on rewritten fabric. A weld to skin that carries a digit cannot be both crack-free and digit-free.
 
 **Limits.** These are linear-blend proxies on the donor rig. The clips pass through the custom meshopt decoder, which has internal consistency checks only, and that decoder was not extended. The prototype's own cuffs, scored [above](#cuff-weighting), show that the best policy depends on the band's length and stiffness.
+
+## Owner-supplied Meshy surface references · 29 November 2026
+
+The [Asset Workshop intake and exact source hashes](https://github.com/sonomaserena/astral-bloom/blob/363728d90e2acae2f17d35a534fc8fa5656eb6f9/workshop/staging/felt-doll-master/NOTES.md) pin the two Where Stars Hatch master-doll exports for the hybrid body experiment. Use the [untextured source](https://github.com/sonomaserena/astral-bloom/blob/363728d90e2acae2f17d35a534fc8fa5656eb6f9/workshop/staging/felt-doll-master/felt-doll-master-untextured.glb) for surface fitting and the [textured source](https://github.com/sonomaserena/astral-bloom/blob/363728d90e2acae2f17d35a534fc8fa5656eb6f9/workshop/staging/felt-doll-master/felt-doll-master-textured.glb) for appearance comparison. The [four-angle review](https://github.com/sonomaserena/astral-bloom/blob/363728d90e2acae2f17d35a534fc8fa5656eb6f9/workshop/staging/felt-doll-master/renders/source-comparison.jpg) shows the original meshes at rest.
+
+Both share the same 135,364 triangles and 67,684 distinct positions. They are unrigged source references. The procedural body above supplies the tested 24-bone control for a later lower-density candidate, including seated and raised-arm comparisons.
