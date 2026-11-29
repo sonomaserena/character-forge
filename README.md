@@ -14,6 +14,10 @@ Run from this checkout with Python 3.10+ and Git. Select the client revision fro
 
 Each command emits report v1 as JSON. The optional private cache stores complete reports under their input key. The report ID is the SHA-256 of the sorted, compact JSON object with the report_id field omitted. See the [benchmark results](benchmarks/README.md) and the [shared Agent Skill](.agents/skills/character-engineering/SKILL.md).
 
+## Candidate repair and authoring tools
+
+The [engineering tools guide](docs/engineering-tools.md) documents two native GLB operations (degenerate-face cleanup and region-constrained weight diffusion) with five synthetic regression tests, plus an optional Blender background adapter for template binding, unrigged cleanup and garment weight transfer. Blender execution is not yet verified. Candidate outputs are unvalidated; no live asset changes are authorized by these tools.
+
 ## Approved foundation · 29 November 2026
 
 Start with the [architectural blueprint](docs/foundation/architecture.md). Mrs. Birdsong supplies a particularly good test. Her replacement meets the file budget and its manifest says `validated`, yet her knitting pose still stretches 35 edges beyond twice their rest length.
