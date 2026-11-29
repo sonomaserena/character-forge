@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "quaternius-base",
+      "creator": "Quaternius",
+      "title": "Universal Base Characters",
+      "kind": "body",
+      "source": "https://quaternius.com/packs/universalbasecharacters.html",
+      "license_evidence": "https://quaternius.com/packs/universalbasecharacters.html",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "humanoid",
+        "rig",
+        "body",
+        "hair"
+      ],
+      "note": "First donor comparison; identify exact free archive and license before import.",
+      "rights": "candidate",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "quaternius-outfits",
+      "creator": "Quaternius",
+      "title": "Modular Character Outfits – Fantasy",
+      "kind": "garment",
+      "source": "https://quaternius.com/packs/modularcharacteroutfitsfantasy.html",
+      "license_evidence": "https://quaternius.com/packs/modularcharacteroutfitsfantasy.html",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "humanoid",
+        "clothing",
+        "modular"
+      ],
+      "note": "Match exact base rig; inspect separate sleeve topology.",
+      "rights": "candidate",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "quaternius-animation",
+      "creator": "Quaternius",
+      "title": "Universal Animation Library",
+      "kind": "animation",
+      "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license_evidence": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "humanoid",
+        "walk",
+        "animation"
+      ],
+      "note": "Retargeting comparator; no assumption of compatible bone names.",
+      "rights": "candidate",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "kaykit-adventurers",
+      "creator": "Kay Lousberg",
+      "title": "KayKit Adventurers 1.0",
+      "kind": "body",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/tree/672074b73ba276876a19e8816ecdc5241817ab47",
+      "license_evidence": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/LICENSE.txt",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "humanoid",
+        "stylized",
+        "rig",
+        "animation"
+      ],
+      "note": "Engineering comparator only until measured; preserve upstream appearance.",
+      "rights": "candidate",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "mesh2motion",
+      "creator": "Mesh2Motion contributors",
+      "title": "Mesh2Motion source art",
+      "kind": "rig",
+      "source": "https://github.com/Mesh2Motion/mesh2motion-assets",
+      "license_evidence": "https://github.com/Mesh2Motion/mesh2motion-assets",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "rig",
+        "animation",
+        "humanoid",
+        "creature"
+      ],
+      "note": "Check individual artifact provenance and exact revision; use exported GLBs.",
+      "rights": "candidate",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "polyhaven-fleece",
+      "creator": "Poly Haven",
+      "title": "Knitted Fleece",
+      "kind": "material",
+      "source": "https://polyhaven.com/a/knitted_fleece",
+      "license_evidence": "https://polyhaven.com/license",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "knit",
+        "wool",
+        "fabric"
+      ],
+      "note": "Material comparator; test on UV-capable sample, not existing UV-free residents.",
+      "rights": "candidate",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "polyhaven-boucle",
+      "creator": "Poly Haven",
+      "title": "Wool Boucle",
+      "kind": "material",
+      "source": "https://polyhaven.com/a/wool_boucle",
+      "license_evidence": "https://polyhaven.com/license",
+      "declared_license": "CC0-1.0",
+      "tags": [
+        "wool",
+        "fabric"
+      ],
+      "note": "Surface reference; test scale and mobile shader costs.",
+      "rights": "candidate",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "rabit",
+      "creator": "RaBit research authors",
+      "title": "RaBit / 3DBiCar",
+      "kind": "research",
+      "source": "https://github.com/zhongjinluo/RaBit",
+      "license_evidence": "https://github.com/zhongjinluo/RaBit",
+      "declared_license": "UNVERIFIED",
+      "tags": [
+        "cartoon",
+        "parametric",
+        "template"
+      ],
+      "note": "Reference only; no model or dataset acquisition pending rights.",
+      "rights": "reference_only",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    },
+    {
+      "id": "stdgen",
+      "creator": "StdGEN research authors",
+      "title": "StdGEN",
+      "kind": "research",
+      "source": "https://github.com/hyz317/StdGEN",
+      "license_evidence": "https://github.com/hyz317/StdGEN",
+      "declared_license": "UNVERIFIED",
+      "tags": [
+        "illustration",
+        "separation",
+        "clothing"
+      ],
+      "note": "Reference only; code license does not establish checkpoint or output rights.",
+      "rights": "reference_only",
+      "availability": "not_acquired",
+      "compatibility": "unmeasured",
+      "production_approved": false,
+      "review_date": "2026-11-29"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "kaykit-knight",
+      "source_id": "kaykit-adventurers",
+      "filename": "Knight.glb",
+      "revision": "672074b73ba276876a19e8816ecdc5241817ab47",
+      "git_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab",
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb",
+      "rights": "evaluation_only",
+      "license": "CC0-1.0",
+      "production_approved": false
+    }
+  ]
+}
