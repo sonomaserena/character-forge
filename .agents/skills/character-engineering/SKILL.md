@@ -32,7 +32,7 @@ From the CharacterForge checkout, use the case ID and matching authorized client
 ./cf evaluate --case button-modular --client "$CLIENT"
 ```
 
-Substitute birdsong-replacement or angler-replacement as appropriate; optionally add --cache "$REPORT_DIR" outside the client. Read JSON even on nonzero exit: 0 pass, 2 fail, 3 incomplete, 4 refused. See [tool guide](../../../docs/engineering-tools.md) for candidate operations and their limits. These commands are for pinned cases, not arbitrary new candidate bytes.
+Substitute birdsong-replacement or angler-replacement as appropriate; optionally add --cache "$REPORT_DIR" outside the client. Read JSON even on nonzero exit: 0 pass, 2 fail, 3 incomplete, 4 refused. See [tool guide](../../../docs/engineering-tools.md) and [advanced operations](../../../docs/advanced-tools.md) for candidate creation. For a supported registered single-primitive body, use python -m characterforge.candidate with pinned client, candidate path and SHA-256 to compare with recorded baseline. Real-client end-to-end execution remains pending. The original cf commands still target pinned original bytes.
 
 ## Return
 

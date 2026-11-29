@@ -16,7 +16,7 @@ For a registered case at the exact client revision:
 ./cf evaluate --case birdsong-replacement --client "$CLIENT" --cache "$REPORT_DIR"
 ```
 
-Other cases: angler-replacement and button-modular. Cache is optional, outside client. Read JSON even on nonzero exit. Interpret the operation, report ID, input digests, missing inputs, stage status and replay details. 0 pass, 2 fail, 3 incomplete, 4 refused. A manifest alone cannot establish a full motion pass. Missing required evidence is incomplete unless a proven hard failure already blocks the candidate. The original CLI only accepts pinned registered cases; for new candidate bytes use the client's authorized scratch evaluation with its proper spec and paired parts.
+Other cases: angler-replacement and button-modular. Cache is optional, outside client. Read JSON even on nonzero exit. Interpret the operation, report ID, input digests, missing inputs, stage status and replay details. 0 pass, 2 fail, 3 incomplete, 4 refused. A manifest alone cannot establish a full motion pass. Missing required evidence is incomplete unless a proven hard failure already blocks the candidate. The original CLI only accepts pinned original cases. For new single-primitive body bytes against a registered case, use [candidate replay](../../../docs/advanced-tools.md) with exact pinned checkout, candidate SHA-256 and optional named poses. It compares sample sets, localizes stretch/crush IDs and keeps the live client untouched. Helper tests passed; full real-client replay remains pending. Multi-primitive bodies, changed parts and new profiles still need client-specific validation; drive new morphs or clips in the actual runtime.
 
 ## Required acceptance
 

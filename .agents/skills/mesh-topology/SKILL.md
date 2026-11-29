@@ -25,7 +25,7 @@ The standard-library candidate tool removes all exact zero-area triangles in one
 python -m characterforge.meshops clean-degenerate --source "$SOURCE" --sha256 "$DIGEST" --plan clean.json --output "$NEW_CANDIDATE"
 ```
 
-IDs and budget are examples, not anatomical defaults. The optional Blender clean-unrigged job merges nearby vertices only on an independent unrigged mesh; it is not runtime-tested and can collapse intentionally separated close surfaces. Verify the intended scope before considering it. No generic cut/cap, fused-joint reconstruction or retopology solver is implemented by CharacterForge; the existing Astral Bloom humanoid_free_hands.py is a client-specific precedent to inspect, not a universal repair command.
+IDs and budget are examples, not anatomical defaults. The optional Blender clean-unrigged job merges nearby vertices only on an independent unrigged mesh; it is not runtime-tested and can collapse intentionally separated close surfaces. Verify the intended scope before considering it. The [advanced operations guide](../../../docs/advanced-tools.md) provides topology (indexed components, edges, cross-region faces) and patch-faces (explicit triangle removal/addition with protected region, boundary and winding checks). Use topology first and derive authorized changes from actual IDs. Patches use existing vertices only; no automatic cut/cap, fused-joint reconstruction or retopology solver. The existing Astral Bloom humanoid_free_hands.py remains a client-specific precedent. Candidate replay can localize named poses when supported; real-client integration is pending.
 
 ## Accept or stop
 
