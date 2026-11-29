@@ -12,7 +12,7 @@ def glb(doc):
 class AssetLibraryTests(unittest.TestCase):
     def test_catalog_never_approves_sources(self):
         data = catalog()
-        self.assertEqual(data["schema_version"], 1)
+        self.assertIn(data["schema_version"], (1, 2))
         ids = [s["id"] for s in data["sources"]]
         self.assertEqual(len(set(ids)), len(ids))
         for s in data["sources"]:

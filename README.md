@@ -22,6 +22,10 @@ The [engineering tools guide](docs/engineering-tools.md) documents two native GL
 
 The [advanced tools guide](docs/advanced-tools.md) documents native topology analysis, explicit face patches, constrained weight transfer/inpainting, template binding, sparse corrective targets, two-bone IK, rotation-track retargeting, and candidate replay/defect localization. Twenty local synthetic tests passed. Real pinned-client replay and Blender runtime verification are pending. Candidate outputs require full client validation.
 
+## Character Asset Library
+
+The [asset library](library/README.md) pins 48 CC0 artifacts from KayKit, Quaternius, Mesh2Motion and Poly Haven (bodies, modular garments, hair, skeletons, clips and knit materials) by exact hash, with license evidence for each. It measures their skeletons, weights, topology and proportions, and records a donor garment experiment run with the existing transfer and retarget tools. Results and the recommended construction route for Mrs. Birdsong are in [library/acquisition-and-analysis.md](library/acquisition-and-analysis.md). Binaries stay in a private cache, and nothing in the library is production-approved.
+
 ## Specialized agent skills
 
 Six canonical workflows are available for explicit use through repository access or supported skill discovery. Read [shared operating rules and capability ledger](docs/skill-runtime.md).

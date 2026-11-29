@@ -1,0 +1,637 @@
+{
+ "evidence_id": "library-donor-sleeve-transfer-2026-11-29",
+ "schema_version": 1,
+ "question": "Can CharacterForge transfer-weights reproduce artist-authored sleeve weights on a separate CC0 garment, and where does it fail?",
+ "inputs": {
+  "body": {
+   "component": "quaternius-superhero-female-fullbody",
+   "sha256": "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4",
+   "mesh": "Superhero_Female"
+  },
+  "garment": {
+   "component": "quaternius-female-peasant-arms",
+   "sha256": "7f2446a7bab93b882e4095a9583219de3f381962551e8a7d451c287d74a8987e"
+  },
+  "clips": {
+   "greeting": "abf286fad0374970d78e72f1d0d8ce190d4b6d976adf58d8bbd6072d873b88bf",
+   "sitting-idle": "f727f07d89165bba6baf07eaf93ddb0e68606845c20feaa239f9dac08aa2dc6e",
+   "consume": "93ff67295f91ade0954c02a23633d34668a18153f968e770d4541ca18b19b202"
+  }
+ },
+ "tools": {
+  "normalize_assemble": "library/assemble.py",
+  "transfer": "python -m characterforge.advanced transfer-weights (unchanged)",
+  "retarget": "python -m characterforge.rigtools retarget-rotations (unchanged)",
+  "evaluation": "library/garment_eval.py compare"
+ },
+ "assembly": {
+  "sha256": "cd4d5fe634b6496a4a09b1b37ba9145fe8dac6e756fd198e2fdacf394c4182c3",
+  "primitives": {
+   "0": "body (donor)",
+   "1": "peasant arms (target; authored weights are the reference)"
+  },
+  "max_inverse_bind_difference": 0.0
+ },
+ "transfer_runs": {
+  "c1": {
+   "plan": {
+    "mesh": 0,
+    "primitive": 1,
+    "donor_primitive": 0,
+    "max_distance": 0.08,
+    "min_normal_dot": 0.0,
+    "min_component_coverage": 0.6,
+    "max_triangle_tests": 10000000,
+    "donor_face_count": 4656,
+    "donor_faces_sha256": "0750df693cb7d857243595bf4e155644a186f902ad069dcf80d358c42f627ad2"
+   },
+   "result": {
+    "status": "candidate-unvalidated",
+    "reason": null,
+    "candidate_sha256": "116039f0ed6d8b88ad358789728d47e175a78af6569b8da752bc156b6eb018ef",
+    "plan_sha256": "b2be6b2de16d72138285fd182c81a69709a11a195f09d8210b690db0fbfd5fe3",
+    "matched": 5436,
+    "inpainted": 0,
+    "max_match_distance_m": 0.06596,
+    "max_discarded_weight": 0.040629345592381405
+   }
+  },
+  "c2": {
+   "plan": {
+    "mesh": 0,
+    "primitive": 1,
+    "donor_primitive": 0,
+    "max_distance": 0.03,
+    "min_normal_dot": 0.0,
+    "min_component_coverage": 0.05,
+    "max_triangle_tests": 10000000,
+    "donor_face_count": 4656,
+    "donor_faces_sha256": "0750df693cb7d857243595bf4e155644a186f902ad069dcf80d358c42f627ad2"
+   },
+   "result": {
+    "status": "refused",
+    "reason": "unseeded or insufficiently matched target component",
+    "candidate_sha256": null,
+    "plan_sha256": null,
+    "matched": null,
+    "inpainted": null,
+    "max_match_distance_m": null,
+    "max_discarded_weight": null
+   }
+  },
+  "c3": {
+   "plan": {
+    "mesh": 0,
+    "primitive": 1,
+    "donor_primitive": 0,
+    "max_distance": 0.08,
+    "min_normal_dot": 0.5,
+    "min_component_coverage": 0.05,
+    "max_triangle_tests": 10000000,
+    "donor_face_count": 4656,
+    "donor_faces_sha256": "0750df693cb7d857243595bf4e155644a186f902ad069dcf80d358c42f627ad2"
+   },
+   "result": {
+    "status": "refused",
+    "reason": "unseeded or insufficiently matched target component",
+    "candidate_sha256": null,
+    "plan_sha256": null,
+    "matched": null,
+    "inpainted": null,
+    "max_match_distance_m": null,
+    "max_discarded_weight": null
+   }
+  },
+  "c4": {
+   "plan": {
+    "mesh": 0,
+    "primitive": 1,
+    "donor_primitive": 0,
+    "max_distance": 0.015,
+    "min_normal_dot": 0.0,
+    "min_component_coverage": 0.02,
+    "max_triangle_tests": 10000000,
+    "donor_face_count": 4656,
+    "donor_faces_sha256": "0750df693cb7d857243595bf4e155644a186f902ad069dcf80d358c42f627ad2"
+   },
+   "result": {
+    "status": "refused",
+    "reason": "unseeded or insufficiently matched target component",
+    "candidate_sha256": null,
+    "plan_sha256": null,
+    "matched": null,
+    "inpainted": null,
+    "max_match_distance_m": null,
+    "max_discarded_weight": null
+   }
+  }
+ },
+ "evaluation_static_poses": {
+  "reference_sha256": "cd4d5fe634b6496a4a09b1b37ba9145fe8dac6e756fd198e2fdacf394c4182c3",
+  "candidate_sha256": "116039f0ed6d8b88ad358789728d47e175a78af6569b8da752bc156b6eb018ef",
+  "vertices": 5436,
+  "edges": 12036,
+  "weight_l1": {
+   "mean": 0.1055,
+   "p95": 0.5274,
+   "max": 1.7044,
+   "vertices_over_0.5": 304
+  },
+  "drag_onto_torso": {
+   "pure_arm_vertices": 5409,
+   "mean_mass": 0.0005,
+   "max_mass": 0.2058,
+   "vertices_over_0.1": 5
+  },
+  "poses": {
+   "rest (T)": {
+    "deviation_mean_m": 0.0,
+    "deviation_p95_m": 0.0,
+    "deviation_max_m": 0.0,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 0,
+    "inside_body_reference": 278,
+    "inside_body_candidate": 278
+   },
+   "arms down (inward, armpit compression)": {
+    "deviation_mean_m": 0.00015,
+    "deviation_p95_m": 0.0,
+    "deviation_max_m": 0.01901,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 0,
+    "inside_body_reference": 231,
+    "inside_body_candidate": 220
+   },
+   "arm raise (outward)": {
+    "deviation_mean_m": 0.0001,
+    "deviation_p95_m": 0.0,
+    "deviation_max_m": 0.01269,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 0,
+    "inside_body_reference": 281,
+    "inside_body_candidate": 278
+   },
+   "knitting (arms down-forward, elbows flexed)": {
+    "deviation_mean_m": 0.00038,
+    "deviation_p95_m": 0.00296,
+    "deviation_max_m": 0.02139,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 0,
+    "inside_body_reference": 334,
+    "inside_body_candidate": 317
+   },
+   "hands to chest (laughing)": {
+    "deviation_mean_m": 0.00043,
+    "deviation_p95_m": 0.00359,
+    "deviation_max_m": 0.01734,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 2,
+    "inside_body_reference": 373,
+    "inside_body_candidate": 364
+   },
+   "wave (right arm up, elbow flexed)": {
+    "deviation_mean_m": 0.00021,
+    "deviation_p95_m": 0.0009,
+    "deviation_max_m": 0.01901,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 1,
+    "inside_body_reference": 257,
+    "inside_body_candidate": 249
+   }
+  },
+  "pose_definitions": {
+   "rest (T)": [],
+   "arms down (inward, armpit compression)": [
+    {
+     "role": "upperarm.l",
+     "toward": "down",
+     "degrees": 70
+    },
+    {
+     "role": "upperarm.r",
+     "toward": "down",
+     "degrees": 70
+    }
+   ],
+   "arm raise (outward)": [
+    {
+     "role": "upperarm.l",
+     "toward": "up",
+     "degrees": 45
+    },
+    {
+     "role": "upperarm.r",
+     "toward": "up",
+     "degrees": 45
+    }
+   ],
+   "knitting (arms down-forward, elbows flexed)": [
+    {
+     "role": "upperarm.l",
+     "toward": "down",
+     "degrees": 60
+    },
+    {
+     "role": "upperarm.l",
+     "toward": "forward",
+     "degrees": 35
+    },
+    {
+     "role": "forearm.l",
+     "toward": "inward",
+     "degrees": 95
+    },
+    {
+     "role": "upperarm.r",
+     "toward": "down",
+     "degrees": 60
+    },
+    {
+     "role": "upperarm.r",
+     "toward": "forward",
+     "degrees": 35
+    },
+    {
+     "role": "forearm.r",
+     "toward": "inward",
+     "degrees": 95
+    }
+   ],
+   "hands to chest (laughing)": [
+    {
+     "role": "upperarm.l",
+     "toward": "down",
+     "degrees": 65
+    },
+    {
+     "role": "upperarm.l",
+     "toward": "forward",
+     "degrees": 20
+    },
+    {
+     "role": "forearm.l",
+     "toward": "inward",
+     "degrees": 130
+    },
+    {
+     "role": "upperarm.r",
+     "toward": "down",
+     "degrees": 65
+    },
+    {
+     "role": "upperarm.r",
+     "toward": "forward",
+     "degrees": 20
+    },
+    {
+     "role": "forearm.r",
+     "toward": "inward",
+     "degrees": 130
+    }
+   ],
+   "wave (right arm up, elbow flexed)": [
+    {
+     "role": "upperarm.r",
+     "toward": "up",
+     "degrees": 20
+    },
+    {
+     "role": "forearm.r",
+     "toward": "up",
+     "degrees": 90
+    },
+    {
+     "role": "upperarm.l",
+     "toward": "down",
+     "degrees": 70
+    }
+   ]
+  },
+  "penetration_depth_threshold_m": 0.003,
+  "limits": "LBS proxy on a T-pose rest; penetration checked against arm/upper-torso body faces only; not the client motion suite."
+ },
+ "retarget": {
+  "mapping": "64 identical joint names plus head->Head, identity basis; head_leaf rotation and all translation/scale channels explicitly omitted",
+  "clip_candidates": {
+   "reference+clips": "17e4120d2f12b746b65b364927c60609fb7b40da01346806becb1753d6dff4ef",
+   "candidate+clips": "ec585e2101de07f52a0133ffd0a1eacf4d4a068bd2a52ef6692f3e8202ff41f9"
+  }
+ },
+ "evaluation_clip_frames": {
+  "reference_sha256": "17e4120d2f12b746b65b364927c60609fb7b40da01346806becb1753d6dff4ef",
+  "candidate_sha256": "ec585e2101de07f52a0133ffd0a1eacf4d4a068bd2a52ef6692f3e8202ff41f9",
+  "poses": {
+   "clip greeting t=0.00s": {
+    "deviation_mean_m": 0.00078,
+    "deviation_p95_m": 0.00363,
+    "deviation_max_m": 0.02315,
+    "torn_edges_reference": 5,
+    "torn_edges_candidate": 10,
+    "inside_body_reference": 260,
+    "inside_body_candidate": 223
+   },
+   "clip greeting t=0.70s": {
+    "deviation_mean_m": 0.00096,
+    "deviation_p95_m": 0.0051,
+    "deviation_max_m": 0.02049,
+    "torn_edges_reference": 12,
+    "torn_edges_candidate": 16,
+    "inside_body_reference": 299,
+    "inside_body_candidate": 262
+   },
+   "clip greeting t=1.40s": {
+    "deviation_mean_m": 0.00098,
+    "deviation_p95_m": 0.00519,
+    "deviation_max_m": 0.03058,
+    "torn_edges_reference": 17,
+    "torn_edges_candidate": 21,
+    "inside_body_reference": 282,
+    "inside_body_candidate": 249
+   },
+   "clip greeting t=2.11s": {
+    "deviation_mean_m": 0.001,
+    "deviation_p95_m": 0.0054,
+    "deviation_max_m": 0.02705,
+    "torn_edges_reference": 18,
+    "torn_edges_candidate": 23,
+    "inside_body_reference": 275,
+    "inside_body_candidate": 243
+   },
+   "clip greeting t=2.81s": {
+    "deviation_mean_m": 0.001,
+    "deviation_p95_m": 0.0054,
+    "deviation_max_m": 0.02725,
+    "torn_edges_reference": 18,
+    "torn_edges_candidate": 23,
+    "inside_body_reference": 273,
+    "inside_body_candidate": 243
+   },
+   "clip greeting t=3.51s": {
+    "deviation_mean_m": 0.001,
+    "deviation_p95_m": 0.00544,
+    "deviation_max_m": 0.02647,
+    "torn_edges_reference": 18,
+    "torn_edges_candidate": 23,
+    "inside_body_reference": 273,
+    "inside_body_candidate": 242
+   },
+   "clip greeting t=4.21s": {
+    "deviation_mean_m": 0.00079,
+    "deviation_p95_m": 0.00415,
+    "deviation_max_m": 0.02162,
+    "torn_edges_reference": 12,
+    "torn_edges_candidate": 15,
+    "inside_body_reference": 299,
+    "inside_body_candidate": 260
+   },
+   "clip greeting t=4.92s": {
+    "deviation_mean_m": 0.00078,
+    "deviation_p95_m": 0.00363,
+    "deviation_max_m": 0.02315,
+    "torn_edges_reference": 5,
+    "torn_edges_candidate": 10,
+    "inside_body_reference": 261,
+    "inside_body_candidate": 222
+   },
+   "clip sitting-idle t=0.00s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00361,
+    "deviation_max_m": 0.01978,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 255,
+    "inside_body_candidate": 226
+   },
+   "clip sitting-idle t=0.29s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00362,
+    "deviation_max_m": 0.01968,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 254,
+    "inside_body_candidate": 225
+   },
+   "clip sitting-idle t=0.58s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00361,
+    "deviation_max_m": 0.01947,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 246,
+    "inside_body_candidate": 223
+   },
+   "clip sitting-idle t=0.88s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00363,
+    "deviation_max_m": 0.01926,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 246,
+    "inside_body_candidate": 220
+   },
+   "clip sitting-idle t=1.17s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00363,
+    "deviation_max_m": 0.01918,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 244,
+    "inside_body_candidate": 217
+   },
+   "clip sitting-idle t=1.46s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00361,
+    "deviation_max_m": 0.01935,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 248,
+    "inside_body_candidate": 224
+   },
+   "clip sitting-idle t=1.75s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00362,
+    "deviation_max_m": 0.01961,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 247,
+    "inside_body_candidate": 220
+   },
+   "clip sitting-idle t=2.04s": {
+    "deviation_mean_m": 0.00064,
+    "deviation_p95_m": 0.00361,
+    "deviation_max_m": 0.01977,
+    "torn_edges_reference": 0,
+    "torn_edges_candidate": 3,
+    "inside_body_reference": 255,
+    "inside_body_candidate": 226
+   },
+   "clip consume t=0.00s": {
+    "deviation_mean_m": 0.00089,
+    "deviation_p95_m": 0.00512,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 10,
+    "torn_edges_candidate": 22,
+    "inside_body_reference": 282,
+    "inside_body_candidate": 205
+   },
+   "clip consume t=0.18s": {
+    "deviation_mean_m": 0.00095,
+    "deviation_p95_m": 0.00524,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 9,
+    "torn_edges_candidate": 16,
+    "inside_body_reference": 291,
+    "inside_body_candidate": 231
+   },
+   "clip consume t=0.37s": {
+    "deviation_mean_m": 0.00084,
+    "deviation_p95_m": 0.00454,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 7,
+    "torn_edges_candidate": 14,
+    "inside_body_reference": 309,
+    "inside_body_candidate": 248
+   },
+   "clip consume t=0.55s": {
+    "deviation_mean_m": 0.0008,
+    "deviation_p95_m": 0.00443,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 7,
+    "torn_edges_candidate": 15,
+    "inside_body_reference": 296,
+    "inside_body_candidate": 245
+   },
+   "clip consume t=0.74s": {
+    "deviation_mean_m": 0.00102,
+    "deviation_p95_m": 0.00558,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 11,
+    "torn_edges_candidate": 24,
+    "inside_body_reference": 308,
+    "inside_body_candidate": 239
+   },
+   "clip consume t=0.92s": {
+    "deviation_mean_m": 0.00102,
+    "deviation_p95_m": 0.00561,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 12,
+    "torn_edges_candidate": 24,
+    "inside_body_reference": 306,
+    "inside_body_candidate": 240
+   },
+   "clip consume t=1.11s": {
+    "deviation_mean_m": 0.00102,
+    "deviation_p95_m": 0.00552,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 10,
+    "torn_edges_candidate": 25,
+    "inside_body_reference": 300,
+    "inside_body_candidate": 243
+   },
+   "clip consume t=1.29s": {
+    "deviation_mean_m": 0.0009,
+    "deviation_p95_m": 0.00519,
+    "deviation_max_m": 0.02152,
+    "torn_edges_reference": 10,
+    "torn_edges_candidate": 22,
+    "inside_body_reference": 283,
+    "inside_body_candidate": 209
+   }
+  }
+ },
+ "torn_edge_localization": {
+  "reference greeting t=2.11": {
+   "pinky_01_l": 8,
+   "ring_01_l": 6,
+   "middle_01_l": 2,
+   "middle_02_l": 1,
+   "thumb_01_r": 1
+  },
+  "candidate greeting t=2.11": {
+   "pinky_01_l": 7,
+   "hand_l": 4,
+   "ring_01_l": 3,
+   "lowerarm_r": 3,
+   "lowerarm_l": 2,
+   "thumb_02_l": 2
+  },
+  "reference consume t=0.92": {
+   "thumb_01_l": 2,
+   "ring_01_l": 2,
+   "middle_01_l": 2,
+   "ring_01_r": 2,
+   "middle_01_r": 2,
+   "middle_02_l": 1
+  },
+  "candidate consume t=0.92": {
+   "pinky_01_l": 5,
+   "pinky_01_r": 5,
+   "thumb_02_l": 3,
+   "thumb_02_r": 3,
+   "lowerarm_l": 2,
+   "ring_01_l": 2
+  }
+ },
+ "birdsong_baseline_replay": {
+  "report_id": "9297402bfccb3119991276711c0c0ed46fd33768d862e94eb64d7ea0ce6b6945",
+  "status": "fail",
+  "client_revision": "4ef6a3095f365208345fa358f4ac4c450b7a6ae8",
+  "model_sha256": "71e595fefb62b638813f955d6faddeb808f035fd5479a2cf4449b81c238458a8",
+  "matches_archive_rows": true,
+  "failed_motions": {
+   "arm raise (shoulder)": [
+    47,
+    0
+   ],
+   "head turn": [
+    28,
+    1
+   ],
+   "knitting": [
+    35,
+    1
+   ],
+   "laughing, hands to chest": [
+    38,
+    1
+   ],
+   "lift rod (both hands)": [
+    48,
+    0
+   ],
+   "looking over her glasses": [
+    49,
+    2
+   ],
+   "peering through the telescope": [
+    52,
+    0
+   ],
+   "raising a teacup": [
+    30,
+    0
+   ],
+   "seated, hands on knees": [
+    35,
+    2
+   ],
+   "storytelling, finger raised": [
+    28,
+    0
+   ],
+   "wave": [
+    70,
+    0
+   ]
+  }
+ },
+ "verdict": "Transfer passes only with pure nearest matching (8 cm, no normal filter). Posed deviation from artist weights is small (static p95 <= 3.6 mm, clip p95 <= 5.6 mm) but transfer adds torn edges at the wrist/cuff and thumb (up to +15 per frame in the drinking clip). Normal-filtered or tighter configurations refuse because separate cuff/trim shells receive no seeds and inpainting cannot cross components. Not suitable as the sole weighting method for a cuffed sleeve; artist-authored or template weights remain the baseline.",
+ "measured": "locally, 2026-11-29, Python 3.13, this repository revision plus the library tools above",
+ "unmeasured": [
+  "client motion suite on a garment assembly (the Workshop replay accepts one body primitive only)",
+  "runtime collision",
+  "visual review",
+  "device"
+ ],
+ "production_approved": false
+}

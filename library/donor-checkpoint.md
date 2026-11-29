@@ -25,3 +25,7 @@ python library/asset_library.py acquire kaykit-knight --cache "$HOME/.cache/char
 ```
 
 Return the receipt JSON or the exact error only. Do not spend credits or modify game assets. If the receipt is produced, the next task is donor geometry and skin analysis using existing native GLB tooling. Do not promote the candidate or begin constructing a master body on the strength of inventory alone.
+
+## Resolution · 2026-11-29 (later the same day)
+
+A network-enabled host ran the handoff above. `acquire kaykit-knight` produced receipt SHA-256 `60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168` (3,659,532 bytes), matching Git blob `717b56c…`. The milestone then continued to all 48 cataloged artifacts. See [acquisition-and-analysis.md](acquisition-and-analysis.md).

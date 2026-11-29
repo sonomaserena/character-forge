@@ -102,6 +102,8 @@ Interactive web rig positioning, body templates and animation export. Browser re
 
 **Commercial scope.** Application code MIT. Project states CC0 for its 3D models, blend files, rigs and animations. Check the exact clip/asset and provenance, dependencies and any third-party uploads. Browser use does not authorize uploading client meshes to a service.
 
+**Library acquisition, 2026-11-29.** Twenty-one human files at this snapshot are pinned in the [asset catalog](../../library/catalog.json) by Git blob: model, skeleton, the project-made base and mannequin-female variations, and seventeen clips. `src/lib/RigConfig.ts` records per-variation licenses. Sophia (CC-SA 4.0), Jay, Sintel and Bunny (CC-BY) and the third-party PSX variations (credited, no separate license statement) are excluded. The clips ship with `EXT_meshopt_compression`, which the library decodes natively (see meshoptimizer below).
+
 **Disposition.** Optional local reference workflow for retargeting. [Upstream snapshot](https://github.com/Mesh2Motion/mesh2motion-app/tree/2609e0345371763c4c390f751d79021285da04b1) · [LICENSE-MIT.MD](https://github.com/Mesh2Motion/mesh2motion-app/blob/2609e0345371763c4c390f751d79021285da04b1/LICENSE-MIT.MD) · [LICENSE-CC0.MD](https://github.com/Mesh2Motion/mesh2motion-app/blob/2609e0345371763c4c390f751d79021285da04b1/LICENSE-CC0.MD)
 
 ### glTF Transform
@@ -157,6 +159,8 @@ Typed Python transport/dispatch. CPU process overhead small compared to geometry
 CPU C++ tooling for simplification, cache-oriented reordering and encoding, with decoder costs depending on path. Excellent narrow comparator after measuring data/vertex bottlenecks. Preserve all morph/skin index correspondence.
 
 **Commercial scope.** MIT code, preserve notices. Review any WASM decoder shipped to clients, packaging and compression extension separately.
+
+**Library decoder, 2026-11-29.** [library/meshopt.py](../../library/meshopt.py) is an original pure-Python reading of the published vertex-codec format (version 0, ATTRIBUTES mode, NONE/OCTAHEDRAL/QUATERNION/EXPONENTIAL filters) used only to read CC0 donor clips. No meshoptimizer code or binary is vendored. Verified by decoded inverse-bind matrices inverting the rest skeleton (spread 1e-6), unit quaternions across 15,800 keys and rest-pose translations within 2e-4. A byte comparison with the reference JavaScript decoder was not run, because installing it was declined in this session. Encoding and client delivery remain deferred.
 
 **Disposition.** Defer compression until the vendored loader and physical device prove a net gain. [Upstream snapshot](https://github.com/zeux/meshoptimizer/tree/2111560a8f647c51d0707b5e677019753e6ea080) · [LICENSE.md](https://github.com/zeux/meshoptimizer/blob/2111560a8f647c51d0707b5e677019753e6ea080/LICENSE.md)
 
