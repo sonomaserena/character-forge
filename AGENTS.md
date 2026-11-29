@@ -2,9 +2,9 @@
 
 CharacterForge serves technical artists and coding assistants. First identify the client, asset revision, intended movement and the decision the owner needs. Read the smallest relevant evidence set. The [blueprint](docs/foundation/architecture.md) defines the proposed contracts, the [case index](docs/foundation/cases.json) gives the initial evidence, and the [roadmap](docs/foundation/roadmap.md) defines what exists at each phase.
 
-## This foundation
+## Executable milestone
 
-This branch is for owner review. Its executable examples invoke existing Astral Bloom checks against an authorized local copy. The proposed `cf` runner, skill and MCP tools are future work. During this foundational assignment write only CharacterForge documentation and evidence records. Preserve Astral Bloom and Software Foundry, zero credit spend, existing dependencies and deployment state.
+The owner approved the foundation at `b28cfd1`. Use the [shared skill](.agents/skills/character-engineering/SKILL.md) for read-only inspection and motion evaluation. Keep client operations local and preserve the Workshop's production gates.
 
 ## Working on a case
 
