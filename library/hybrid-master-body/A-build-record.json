@@ -1,0 +1,551 @@
+{
+ "bind": {
+  "candidate_sha256": "befe886c5a9c40b5fa772a15ff1c23cdd36bc70cd8f44115adcec0e951d3d83a",
+  "detail": {
+   "bones": [
+    "Hips",
+    "Spine02",
+    "Spine01",
+    "Spine",
+    "neck",
+    "Head",
+    "head_end",
+    "headfront",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase"
+   ],
+   "dominant_vertices": {
+    "Head": 1881,
+    "Hips": 406,
+    "LeftArm": 114,
+    "LeftFoot": 133,
+    "LeftForeArm": 162,
+    "LeftHand": 200,
+    "LeftLeg": 175,
+    "LeftShoulder": 0,
+    "LeftToeBase": 45,
+    "LeftUpLeg": 208,
+    "RightArm": 118,
+    "RightFoot": 133,
+    "RightForeArm": 181,
+    "RightHand": 195,
+    "RightLeg": 164,
+    "RightShoulder": 0,
+    "RightToeBase": 48,
+    "RightUpLeg": 202,
+    "Spine": 273,
+    "Spine01": 121,
+    "Spine02": 167,
+    "head_end": 0,
+    "headfront": 0,
+    "neck": 76
+   },
+   "max_discarded_weight": 1.1102230246251565e-16,
+   "method": "explicit template, masked compact-support segment weights, identity rest rotations",
+   "scope": "no automatic joint discovery; visual and deformation validation required",
+   "seeded_vertices": 5002
+  },
+  "operation": "bind-template",
+  "plan_sha256": "4c018aaea2c4b99d6d2a7eb95bbb13947343b9d387c9dad42b84bc7748671790",
+  "required_next": "full deformation, animation contact, export and runtime validation",
+  "source_sha256": "76d5c9b2ce9403c941a58264994d4c92a34ce05508ea4c0cd6dcc050b02af70c",
+  "status": "candidate-unvalidated"
+ },
+ "counts": {
+  "glb_bytes": 365372,
+  "triangles": 10000,
+  "vertices": 5002
+ },
+ "hashes": {
+  "body-unrigged.glb": "76d5c9b2ce9403c941a58264994d4c92a34ce05508ea4c0cd6dcc050b02af70c",
+  "body.glb": "befe886c5a9c40b5fa772a15ff1c23cdd36bc70cd8f44115adcec0e951d3d83a"
+ },
+ "joints": {
+  "Head": [
+   0.0,
+   1.13635,
+   0.00617
+  ],
+  "Hips": [
+   0.0,
+   0.62989,
+   0.00105
+  ],
+  "LeftArm": [
+   0.19992,
+   0.90407,
+   -0.03402
+  ],
+  "LeftFoot": [
+   0.19124,
+   0.1071,
+   -0.01675
+  ],
+  "LeftForeArm": [
+   0.29125,
+   0.81008,
+   -0.01618
+  ],
+  "LeftHand": [
+   0.38259,
+   0.71608,
+   0.00167
+  ],
+  "LeftLeg": [
+   0.16218,
+   0.30331,
+   -0.01675
+  ],
+  "LeftShoulder": [
+   0.06,
+   0.90407,
+   -0.03402
+  ],
+  "LeftToeBase": [
+   0.19124,
+   0.04,
+   0.1318
+  ],
+  "LeftUpLeg": [
+   0.16218,
+   0.57989,
+   -0.01675
+  ],
+  "RightArm": [
+   -0.19992,
+   0.90407,
+   -0.03402
+  ],
+  "RightFoot": [
+   -0.19124,
+   0.1071,
+   -0.01675
+  ],
+  "RightForeArm": [
+   -0.29125,
+   0.81008,
+   -0.01618
+  ],
+  "RightHand": [
+   -0.38259,
+   0.71608,
+   0.00167
+  ],
+  "RightLeg": [
+   -0.16218,
+   0.30331,
+   -0.01675
+  ],
+  "RightShoulder": [
+   -0.06,
+   0.90407,
+   -0.03402
+  ],
+  "RightToeBase": [
+   -0.19124,
+   0.04,
+   0.1318
+  ],
+  "RightUpLeg": [
+   -0.16218,
+   0.57989,
+   -0.01675
+  ],
+  "Spine": [
+   0.0,
+   0.85407,
+   0.00617
+  ],
+  "Spine01": [
+   0.0,
+   0.77934,
+   0.02172
+  ],
+  "Spine02": [
+   0.0,
+   0.70462,
+   0.01307
+  ],
+  "head_end": [
+   0.0,
+   1.7,
+   0.00617
+  ],
+  "headfront": [
+   0.0,
+   1.13635,
+   0.23151
+  ],
+  "neck": [
+   0.0,
+   1.05635,
+   0.00617
+  ]
+ },
+ "landmarks": {
+  "arm": {
+   "angle_below_horizontal_deg": 41.25500703697081,
+   "hand_lowest_y": 0.5656422484089764,
+   "pivot_to_wrist_angle_below_horizontal_deg": 45.82148995287119,
+   "pivot_to_wrist_length": 0.26453944760332826,
+   "separation_point": [
+    0.2589,
+    0.8329,
+    -0.0196
+   ],
+   "tube_radius": 0.09237794106429553,
+   "upper_axis_direction": [
+    0.74516,
+    -0.65941,
+    0.09956
+   ],
+   "whole_arm_axis_direction": [
+    0.56309,
+    -0.79797,
+    0.21489
+   ],
+   "wrist_section_t": 0.7500000000000001
+  },
+  "armpit_y": 0.8,
+  "chin_y": 1.1063546783926326,
+  "crotch_y": 0.475,
+  "foot": {
+   "centre_x": 0.19124274871835736,
+   "heel_z": -0.18703402338089034,
+   "toe_z": 0.219118954440974
+  },
+  "foot_top_y": 0.16999999999999987,
+  "head_envelope": 0.5936453216073674,
+  "heads_tall": 2.863662759772185,
+  "leg_centre_xz": [
+   0.16218093508871578,
+   -0.016745327946066167
+  ],
+  "leg_half_width": 0.1311123943926639,
+  "neck_narrowest": {
+   "front_z": 0.09480397670401189,
+   "half_width": 0.09477766033462057,
+   "y": 1.0999999999999979
+  },
+  "top_y": 1.7,
+  "torso_halfwidth_below_armpit": [
+   [
+    0.56,
+    0.2709063730043292,
+    0.0007620766280148834
+   ],
+   [
+    0.57,
+    0.269541031083407,
+    0.0006249935449205012
+   ],
+   [
+    0.58,
+    0.26817568916248485,
+    0.0038689559907680816
+   ],
+   [
+    0.59,
+    0.26676991421622825,
+    0.006539758645835273
+   ],
+   [
+    0.6,
+    0.26536365017669294,
+    0.008652707730284231
+   ],
+   [
+    0.61,
+    0.2639573861371576,
+    0.007501069438946502
+   ],
+   [
+    0.62,
+    0.26255112209762227,
+    0.005180311245214072
+   ],
+   [
+    0.63,
+    0.2611420132872617,
+    0.0010074758709726769
+   ],
+   [
+    0.64,
+    0.25944967493644705,
+    0.0038357684812391946
+   ],
+   [
+    0.65,
+    0.2576210778571397,
+    0.004425906606403196
+   ],
+   [
+    0.66,
+    0.25552532149733087,
+    0.000801229682136715
+   ],
+   [
+    0.67,
+    0.253152218846495,
+    0.0014433615767521384
+   ],
+   [
+    0.68,
+    0.25051316227811077,
+    0.005986761874562886
+   ],
+   [
+    0.69,
+    0.2476513121352497,
+    0.007063801100530157
+   ],
+   [
+    0.7,
+    0.24473503436057858,
+    0.013996505031379485
+   ],
+   [
+    0.71,
+    0.24175783255567498,
+    0.011995299813441676
+   ],
+   [
+    0.72,
+    0.2384194689640833,
+    0.019556642570803355
+   ],
+   [
+    0.73,
+    0.2350811053724916,
+    0.010255092276431446
+   ],
+   [
+    0.74,
+    0.2317423497280508,
+    0.014805772764804036
+   ],
+   [
+    0.75,
+    0.22823389113494183,
+    0.017778904224198606
+   ],
+   [
+    0.76,
+    0.22435947374281123,
+    0.020676588177303893
+   ],
+   [
+    0.77,
+    0.22048505635068066,
+    0.028282815572803575
+   ],
+   [
+    0.78,
+    0.21635275560749678,
+    0.02126090814403166
+   ],
+   [
+    0.79,
+    0.21192210868250605,
+    0.013862454074138292
+   ],
+   [
+    0.8,
+    0.20749146175751534,
+    0.006168715429743387
+   ]
+  ]
+ },
+ "normalization": {
+  "axes": "unchanged: source already +Y up, +Z forward, +X anatomical left",
+  "floor_translation_y": 0.9519810080528259,
+  "scale": 0.8933821802480723
+ },
+ "parameters": {
+  "height": 1.7,
+  "joints": {
+   "ankle_fraction_of_foot_top": 0.63,
+   "arm_pivot_up_axis_from_separation_in_radii": 1.0,
+   "clavicle_x": 0.06,
+   "head_above_chin": 0.03,
+   "hip_pivot_above_crotch_in_leg_radii": 0.8,
+   "hips_above_hip_pivot": 0.05,
+   "knee_fraction_hip_to_ankle": 0.585,
+   "neck_below_chin": 0.05,
+   "spine_below_shoulder_pivot": 0.05,
+   "toe_joint_fraction_heel_to_toe": 0.785,
+   "toe_joint_y": 0.04,
+   "wrist_radius_rise": 0.06
+  },
+  "reduction": {
+   "attribute_weight": 2.0,
+   "options": "Regularize",
+   "protection": {
+    "ankle_and_foot": 1.8,
+    "base": 1.0,
+    "ears": 2.0,
+    "elbow": 2.5,
+    "face_front": 2.0,
+    "hand_and_thumb": 2.5,
+    "hip": 3.0,
+    "knee": 2.5,
+    "neck": 2.5,
+    "shoulder": 3.0,
+    "wrist": 2.5
+   },
+   "protection_channel": "normalized position x (protection - 1); smooth, so it adds error inside protected zones without chasing engraved detail",
+   "target_error": 1.0,
+   "target_triangles": 10000
+  },
+  "weights": {
+   "ankle_blend": [
+    0.02,
+    0.03
+   ],
+   "elbow_blend_in_tube_radii": 0.75,
+   "hip": {
+    "leg_fixed_below_crotch": 0.09,
+    "smooth_radius": 0.21,
+    "solver": "cotangent harmonic, conjugate gradient to 1e-10"
+   },
+   "knee_blend": 0.08,
+   "shoulder": {
+    "arm_fixed_beyond_s": 0.11,
+    "cap_band": [
+     -0.07,
+     0.03
+    ],
+    "clavicle_share": 0.35,
+    "lateral_gate": [
+     0.08,
+     0.14
+    ],
+    "radial_gate_in_tube_radii": [
+     1.15,
+     1.6
+    ],
+    "smooth_radius": 0.17,
+    "solver": "cotangent harmonic, conjugate gradient to 1e-10"
+   },
+   "toe_blend": [
+    -0.06,
+    0.02
+   ],
+   "toe_share": 0.6,
+   "trunk": {
+    "head_from_chin": 0.03,
+    "head_overhang_radius": [
+     0.1,
+     0.13
+    ],
+    "head_overhang_y_above_neck": [
+     0.015,
+     0.05
+    ],
+    "neck_core": [
+     0.012,
+     0.035
+    ]
+   },
+   "wrist_blend_in_tube_radii": 0.5
+  }
+ },
+ "parents": {
+  "Head": "neck",
+  "Hips": null,
+  "LeftArm": "LeftShoulder",
+  "LeftFoot": "LeftLeg",
+  "LeftForeArm": "LeftArm",
+  "LeftHand": "LeftForeArm",
+  "LeftLeg": "LeftUpLeg",
+  "LeftShoulder": "Spine",
+  "LeftToeBase": "LeftFoot",
+  "LeftUpLeg": "Hips",
+  "RightArm": "RightShoulder",
+  "RightFoot": "RightLeg",
+  "RightForeArm": "RightArm",
+  "RightHand": "RightForeArm",
+  "RightLeg": "RightUpLeg",
+  "RightShoulder": "Spine",
+  "RightToeBase": "RightFoot",
+  "RightUpLeg": "Hips",
+  "Spine": "Spine01",
+  "Spine01": "Spine02",
+  "Spine02": "Hips",
+  "head_end": "Head",
+  "headfront": "Head",
+  "neck": "Spine"
+ },
+ "reduction": {
+  "protection_factor_histogram": {
+   "1.0": 14726,
+   "2.0": 15248,
+   "2.5": 25614,
+   "3.0": 12096
+  },
+  "relative_error_reported": 0.004142693243920803,
+  "source_vertices_kept": 5002,
+  "tool": {
+   "build": "g++ -O2 -shared -fPIC -o libmeshopt_simplify.so simplifier.cpp allocator.cpp indexgenerator.cpp (g++ 13.3.0); scratch only, not committed",
+   "files_sha256": {
+    "src/allocator.cpp": "036b0f875c51a086a6f66f4fff4818cded51e84a7bfa6490fd6fff54b2f8d32c",
+    "src/indexgenerator.cpp": "f362cdcd8af10016333bf699347a9364335987f413f061e5b7e8cafe3b498948",
+    "src/meshoptimizer.h": "2d0877a66d7053250813b8430ae560a4836063df7d2daffa445c8b2c4ccdce66",
+    "src/simplifier.cpp": "719303b6970398631e30724e8eebc6cd2e7e08b67fe8ab7cbf7eecafdaa08616"
+   },
+   "function": "meshopt_simplifyWithAttributes",
+   "license": "MIT (LICENSE.md sha256 f03037ca7bad1e3eb7f4a63fa6084a8baabd5ba30d3c239a9a7f35705d873e26)",
+   "registry": "docs/foundation/resources.md#meshoptimizer",
+   "revision": "2111560a8f647c51d0707b5e677019753e6ea080",
+   "upstream": "https://github.com/zeux/meshoptimizer",
+   "version": "1.3 (MESHOPTIMIZER_VERSION 1030)"
+  }
+ },
+ "source": {
+  "intake": {
+   "animations": 0,
+   "bounds_max": [
+    0.57403,
+    0.9509,
+    0.3887
+   ],
+   "bounds_min": [
+    -0.57492,
+    -0.95198,
+    -0.38914
+   ],
+   "bytes": 3249680,
+   "distinct_positions": 67684,
+   "generator": "meshyd untextured companion",
+   "nodes": [
+    {
+     "mesh": 0
+    }
+   ],
+   "sha256": "86c802741d18e18514d82b2d30479b694388254aee892f0bea02c304552f39a0",
+   "skins": 0,
+   "triangles": 135364,
+   "vertices": 67684
+  },
+  "path": "workshop/staging/felt-doll-master/felt-doll-master-untextured.glb",
+  "repository": "sonomaserena/astral-bloom",
+  "revision": "363728d90e2acae2f17d35a534fc8fa5656eb6f9",
+  "sha256": "86c802741d18e18514d82b2d30479b694388254aee892f0bea02c304552f39a0"
+ },
+ "variant": "A",
+ "version": "cf05a-hybrid-master-body-0.1"
+}

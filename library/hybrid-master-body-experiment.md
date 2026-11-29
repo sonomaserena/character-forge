@@ -1,6 +1,8 @@
 # CF-05A · Hybrid master-body first experiment
 Status: proposed bounded implementation assignment under the owner-approved hybrid roadmap; isolated evaluation only. 2026-11-29. No production approval, paid action, client modification or deployment.
 
+**Executed 2026-11-29; see [hybrid-master-body/README.md](hybrid-master-body/README.md).** Candidate B (`f6cf6b8f…`, 10,000 triangles) passes the pinned Birdsong suite, 24 motions and 7 transitions, in report `b11e8caf…`. Candidate A (`befe886c…`) failed only the seated family and is kept as rejected evidence. The silhouette is preserved (IoU 0.996 against the source, 0.97 against CF-01-P). The baked face and surface quality do not survive the reduction. The worst torn count is 22, at the inner elbow, so this is not zero-torn parity. Owner review is pending.
+
 ## Inputs (immutable)
 - CharacterForge main c2c4a32052aaf2566817980e46b0100314482621, procedural control library/master-body/body.glb SHA-256 17384da6e8867678fbab7569c0492210c68f2e2e61bd4d92a59e90a9e75a4bcd. Keep CF-04 and its clothed candidate intact.
 - Astral Bloom commit 363728d90e2acae2f17d35a534fc8fa5656eb6f9, workshop/staging/felt-doll-master/felt-doll-master-untextured.glb SHA-256 86c802741d18e18514d82b2d30479b694388254aee892f0bea02c304552f39a0 (shape); felt-doll-master-textured.glb SHA-256 bae4560be005db18602807b64c15c0bdaaaf225041cd31c2965f841b5f660ca0 (appearance reference only). See pinned NOTES.md and renders/source-comparison.jpg. Owner supplied the originals; no claim of general redistribution rights. Both have 135,364 triangles and one connected surface after exact-position welding, according to intake; confirm before processing.
