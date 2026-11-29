@@ -1,0 +1,65 @@
+{
+  "asset_id": "quaternius-superhero-female-fullbody",
+  "source_id": "quaternius-base",
+  "revision": "itch-upload-15861669",
+  "archive": "quaternius-ubc-standard",
+  "source": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
+  "sha256": "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4",
+  "bytes": 31656,
+  "files": [
+    {
+      "path": "Superhero_Female_FullBody.gltf",
+      "sha256": "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4",
+      "bytes": 31656,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf"
+    },
+    {
+      "path": "Superhero_Female_FullBody.bin",
+      "sha256": "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208",
+      "bytes": 990808,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
+    },
+    {
+      "path": "T_Hair_2_Normal.png",
+      "sha256": "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d",
+      "bytes": 4710013,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_Normal.png"
+    },
+    {
+      "path": "T_Hair_2_BaseColor.png",
+      "sha256": "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3",
+      "bytes": 1729467,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor.png"
+    },
+    {
+      "path": "T_Eye_Brown.png",
+      "sha256": "d08e3356a83211bc6ca21fe3a8e39f4b5c1a3b8f85457fc2c0fb57be09935025",
+      "bytes": 35958,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png"
+    },
+    {
+      "path": "T_Superhero_Female_Normal.png",
+      "sha256": "cf922460b43ccd31e983e34db05514c9d451dd2f9cdd01a843978e797719f859",
+      "bytes": 3940537,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png"
+    },
+    {
+      "path": "T_Superhero_Female_Dark_BaseColor.png",
+      "sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
+      "bytes": 1319410,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png"
+    },
+    {
+      "path": "T_Superhero_Female_Roughness.png",
+      "sha256": "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b",
+      "bytes": 3277022,
+      "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
+    }
+  ],
+  "missing_upstream_dependencies": [
+    "T_Eye_Normal_png.png"
+  ],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

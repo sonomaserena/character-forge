@@ -45,6 +45,7 @@ Quaternius serves its free tiers through itch.io's name-your-own-price flow. The
 ## Contracts
 
 - **Never approved by acquisition.** Every artifact has `rights: evaluation_only` and `production_approved: false`. A license, a measurement or a passing experiment is one input to the owner's decision, never the decision itself.
+- **Committed copies (2026-11-29, owner direction).** All 137 CC0 files are committed under [assets/](assets/README.md) with a verified manifest, receipts and license texts. The private cache remains the working store for acquisition.
 - **Four separate states:** source bytes (the private cache), receipts (the private cache), normalized candidates (the private scratch area, produced by `assemble.py` and the `characterforge` tools), and client-approved assets (the client repository only, through its own gates). Nothing here writes to the third or fourth state of a client.
 - **Excluded on purpose:** Mesh2Motion's Sophia (CC-SA 4.0), Jay, Sintel and Bunny (CC-BY), the third-party PSX variations, the `CC-SA` folder of the source-art repository, and the research references RaBit and StdGEN. None of them is acquired.
 - **Measurements are bound to bytes.** Each component record carries its SHA-256. Role maps are name-pattern heuristics and must be reviewed. Basis quaternions for retargeting between families are not derived automatically.

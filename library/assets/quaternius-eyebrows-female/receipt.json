@@ -1,0 +1,39 @@
+{
+  "asset_id": "quaternius-eyebrows-female",
+  "source_id": "quaternius-base",
+  "revision": "itch-upload-15861669",
+  "archive": "quaternius-ubc-standard",
+  "source": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf",
+  "sha256": "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e",
+  "bytes": 25053,
+  "files": [
+    {
+      "path": "Eyebrows_Female.gltf",
+      "sha256": "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e",
+      "bytes": 25053,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf"
+    },
+    {
+      "path": "Eyebrows_Female.bin",
+      "sha256": "7a450832ca276c3d8299acaf78cd83c53b4290d79375c85266286ef617932e46",
+      "bytes": 100592,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.bin"
+    },
+    {
+      "path": "T_Hair_2_Normal.png",
+      "sha256": "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d",
+      "bytes": 4710013,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png"
+    },
+    {
+      "path": "T_Hair_2_BaseColor.png",
+      "sha256": "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3",
+      "bytes": 1729467,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

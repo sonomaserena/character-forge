@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-head-nod",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/head-nod.glb",
+  "sha256": "8a44b309edc5c9371e10afa823caa48bfcb2d2cf4fe1faf98f036b429644a8d3",
+  "bytes": 56680,
+  "files": [
+    {
+      "path": "head-nod.glb",
+      "sha256": "8a44b309edc5c9371e10afa823caa48bfcb2d2cf4fe1faf98f036b429644a8d3",
+      "bytes": 56680,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/head-nod.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

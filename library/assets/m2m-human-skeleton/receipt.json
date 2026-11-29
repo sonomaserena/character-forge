@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-human-skeleton",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/skeleton.glb",
+  "sha256": "1784d9aa20e24dee3233d97a8ac2f2e0d72cc74f0692b44fcded87d2d3e33f9c",
+  "bytes": 18688,
+  "files": [
+    {
+      "path": "skeleton.glb",
+      "sha256": "1784d9aa20e24dee3233d97a8ac2f2e0d72cc74f0692b44fcded87d2d3e33f9c",
+      "bytes": 18688,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/skeleton.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

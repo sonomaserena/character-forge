@@ -1,0 +1,39 @@
+{
+  "asset_id": "quaternius-hair-buns",
+  "source_id": "quaternius-base",
+  "revision": "itch-upload-15861669",
+  "archive": "quaternius-ubc-standard",
+  "source": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf",
+  "sha256": "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1",
+  "bytes": 23807,
+  "files": [
+    {
+      "path": "Hair_Buns.gltf",
+      "sha256": "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1",
+      "bytes": 23807,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf"
+    },
+    {
+      "path": "Hair_Buns.bin",
+      "sha256": "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c",
+      "bytes": 205916,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
+    },
+    {
+      "path": "T_Hair_2_Normal.png",
+      "sha256": "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d",
+      "bytes": 4710013,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png"
+    },
+    {
+      "path": "T_Hair_2_BaseColor.png",
+      "sha256": "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3",
+      "bytes": 1729467,
+      "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

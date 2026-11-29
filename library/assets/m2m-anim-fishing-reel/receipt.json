@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-fishing-reel",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/fishing-reel.glb",
+  "sha256": "9b516035df60952286556f948a734d15a33d96dddad4f489e210bd4951b9ae8c",
+  "bytes": 66328,
+  "files": [
+    {
+      "path": "fishing-reel.glb",
+      "sha256": "9b516035df60952286556f948a734d15a33d96dddad4f489e210bd4951b9ae8c",
+      "bytes": 66328,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/fishing-reel.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

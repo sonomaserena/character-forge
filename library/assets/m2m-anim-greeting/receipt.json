@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-greeting",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/greeting.glb",
+  "sha256": "abf286fad0374970d78e72f1d0d8ce190d4b6d976adf58d8bbd6072d873b88bf",
+  "bytes": 74420,
+  "files": [
+    {
+      "path": "greeting.glb",
+      "sha256": "abf286fad0374970d78e72f1d0d8ce190d4b6d976adf58d8bbd6072d873b88bf",
+      "bytes": 74420,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/greeting.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

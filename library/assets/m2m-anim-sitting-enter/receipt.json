@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-sitting-enter",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-enter.glb",
+  "sha256": "7a149a9b939b53e2dfa767542b1770cb848b52ee741e7a6ea784a9bec19e5e51",
+  "bytes": 69792,
+  "files": [
+    {
+      "path": "sitting-enter.glb",
+      "sha256": "7a149a9b939b53e2dfa767542b1770cb848b52ee741e7a6ea784a9bec19e5e51",
+      "bytes": 69792,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-enter.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

@@ -1,0 +1,45 @@
+{
+  "asset_id": "polyhaven-knitted-fleece-1k",
+  "source_id": "polyhaven-fleece",
+  "revision": "polyhaven-api-2026-11-29",
+  "archive": null,
+  "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_diff_1k.jpg",
+  "sha256": "57d7e416b698d02171a260da1a47109fc0f85b232f565d2a42d6d1be416c32e0",
+  "bytes": 887569,
+  "files": [
+    {
+      "path": "knitted_fleece_diff_1k.jpg",
+      "sha256": "57d7e416b698d02171a260da1a47109fc0f85b232f565d2a42d6d1be416c32e0",
+      "bytes": 887569,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_diff_1k.jpg"
+    },
+    {
+      "path": "knitted_fleece_nor_gl_1k.jpg",
+      "sha256": "ca1f965fee9957665a78a54bfa09e2c44f4e626d38fff6238a9a214cad5bab99",
+      "bytes": 1128139,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_nor_gl_1k.jpg"
+    },
+    {
+      "path": "knitted_fleece_rough_1k.jpg",
+      "sha256": "0f82adaf29135b0d0a799d7dfcb2f64e76a9836bbf43d5745fb66330077e2042",
+      "bytes": 959605,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_rough_1k.jpg"
+    },
+    {
+      "path": "knitted_fleece_arm_1k.jpg",
+      "sha256": "5d391163b4375452e7da832c19b9fe57b83aa73a81cf8ccd06a5abc0d5fa7beb",
+      "bytes": 1205555,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_arm_1k.jpg"
+    },
+    {
+      "path": "knitted_fleece_disp_1k.jpg",
+      "sha256": "85e0881b12bac9c70dc77e425b1d43f252774456e3260ea81344180105ef988d",
+      "bytes": 879566,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_disp_1k.jpg"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

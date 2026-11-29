@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-fishing-cast",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/fishing-cast.glb",
+  "sha256": "99d3fc81ae120378ad79389271504ee244d61bae808e7b3fb775e8251eee8cbe",
+  "bytes": 70484,
+  "files": [
+    {
+      "path": "fishing-cast.glb",
+      "sha256": "99d3fc81ae120378ad79389271504ee244d61bae808e7b3fb775e8251eee8cbe",
+      "bytes": 70484,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/fishing-cast.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

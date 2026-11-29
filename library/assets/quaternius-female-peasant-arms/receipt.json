@@ -1,0 +1,45 @@
+{
+  "asset_id": "quaternius-female-peasant-arms",
+  "source_id": "quaternius-outfits",
+  "revision": "itch-upload-16289385",
+  "archive": "quaternius-outfits-standard",
+  "source": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Arms.gltf",
+  "sha256": "7f2446a7bab93b882e4095a9583219de3f381962551e8a7d451c287d74a8987e",
+  "bytes": 23970,
+  "files": [
+    {
+      "path": "Female_Peasant_Arms.gltf",
+      "sha256": "7f2446a7bab93b882e4095a9583219de3f381962551e8a7d451c287d74a8987e",
+      "bytes": 23970,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Arms.gltf"
+    },
+    {
+      "path": "Female_Peasant_Arms.bin",
+      "sha256": "b79abe12089d1894fa5349fbc29d2864f8c1e6f976665eb74edb328204872565",
+      "bytes": 327920,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Arms.bin"
+    },
+    {
+      "path": "T_Peasant_Normal.png",
+      "sha256": "7598fa7b63e46fd4dac29708bf5a81e05eb9a67280f7b13c61e28a9110eeb679",
+      "bytes": 14110336,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
+    },
+    {
+      "path": "T_Peasant_BaseColor.png",
+      "sha256": "a43635628d95571cd62fd4db0cc3a6ea32778b2bc02f242dda224c89d07f1ade",
+      "bytes": 5055760,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
+    },
+    {
+      "path": "T_Peasant_ORM.png",
+      "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
+      "bytes": 9903835,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_ORM.png"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

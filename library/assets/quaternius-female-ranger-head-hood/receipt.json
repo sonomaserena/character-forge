@@ -1,0 +1,45 @@
+{
+  "asset_id": "quaternius-female-ranger-head-hood",
+  "source_id": "quaternius-outfits",
+  "revision": "itch-upload-16289385",
+  "archive": "quaternius-outfits-standard",
+  "source": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Head_Hood.gltf",
+  "sha256": "3ac6867e32cba7793d9393d4844cc21f38c53e833d468d7d5adebfb42bba7d0e",
+  "bytes": 24614,
+  "files": [
+    {
+      "path": "Female_Ranger_Head_Hood.gltf",
+      "sha256": "3ac6867e32cba7793d9393d4844cc21f38c53e833d468d7d5adebfb42bba7d0e",
+      "bytes": 24614,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Head_Hood.gltf"
+    },
+    {
+      "path": "Female_Ranger_Head_Hood.bin",
+      "sha256": "ad02a4529f77562e248a2de6f5f69e3625ae18740c1abb975d957b28017959f3",
+      "bytes": 106256,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Head_Hood.bin"
+    },
+    {
+      "path": "T_Ranger_Normal.png",
+      "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+      "bytes": 12713653,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+      "path": "T_Ranger_BaseColor.png",
+      "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+      "bytes": 6630927,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+      "path": "T_Ranger_ORM.png",
+      "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+      "bytes": 10792085,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

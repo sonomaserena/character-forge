@@ -1,0 +1,45 @@
+{
+  "asset_id": "quaternius-female-ranger-legs",
+  "source_id": "quaternius-outfits",
+  "revision": "itch-upload-16289385",
+  "archive": "quaternius-outfits-standard",
+  "source": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Legs.gltf",
+  "sha256": "804932b0e0b49601a565aef57422bc7ca17e526656518e399ef5d72f7134db6c",
+  "bytes": 24978,
+  "files": [
+    {
+      "path": "Female_Ranger_Legs.gltf",
+      "sha256": "804932b0e0b49601a565aef57422bc7ca17e526656518e399ef5d72f7134db6c",
+      "bytes": 24978,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Legs.gltf"
+    },
+    {
+      "path": "Female_Ranger_Legs.bin",
+      "sha256": "aeab54821bec8c817b519af10129f5a8c5d71c10d9800c60922470fc00c5e81e",
+      "bytes": 74404,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Legs.bin"
+    },
+    {
+      "path": "T_Ranger_Normal.png",
+      "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+      "bytes": 12713653,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+      "path": "T_Ranger_BaseColor.png",
+      "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+      "bytes": 6630927,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+      "path": "T_Ranger_ORM.png",
+      "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+      "bytes": 10792085,
+      "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

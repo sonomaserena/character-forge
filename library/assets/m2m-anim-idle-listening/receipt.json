@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-idle-listening",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/idle-listening.glb",
+  "sha256": "baf99e376c145322be3a4132603df41c9a125ec603df9f116beaca0011d20f81",
+  "bytes": 60600,
+  "files": [
+    {
+      "path": "idle-listening.glb",
+      "sha256": "baf99e376c145322be3a4132603df41c9a125ec603df9f116beaca0011d20f81",
+      "bytes": 60600,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/idle-listening.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

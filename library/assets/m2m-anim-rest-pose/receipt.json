@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-rest-pose",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/rest-pose.glb",
+  "sha256": "e1669b4f6dee30e2c0723a359b269661d85aaee46ebd20d696922d3c4c05d25a",
+  "bytes": 56308,
+  "files": [
+    {
+      "path": "rest-pose.glb",
+      "sha256": "e1669b4f6dee30e2c0723a359b269661d85aaee46ebd20d696922d3c4c05d25a",
+      "bytes": 56308,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/rest-pose.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

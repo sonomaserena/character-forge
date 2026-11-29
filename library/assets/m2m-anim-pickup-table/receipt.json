@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-pickup-table",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/pickup-table.glb",
+  "sha256": "e766b343577a3f6f12279e84feba804cdf1b0244a4a64015a90922b55777c322",
+  "bytes": 59980,
+  "files": [
+    {
+      "path": "pickup-table.glb",
+      "sha256": "e766b343577a3f6f12279e84feba804cdf1b0244a4a64015a90922b55777c322",
+      "bytes": 59980,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/pickup-table.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

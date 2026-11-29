@@ -1,0 +1,45 @@
+{
+  "asset_id": "polyhaven-wool-boucle-1k",
+  "source_id": "polyhaven-boucle",
+  "revision": "polyhaven-api-2026-11-29",
+  "archive": null,
+  "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_diff_1k.jpg",
+  "sha256": "fee39653b3c78efe89636508f2c10ceb38ecb10c0d735ae8dd4e9935cf26540e",
+  "bytes": 1284379,
+  "files": [
+    {
+      "path": "wool_boucle_diff_1k.jpg",
+      "sha256": "fee39653b3c78efe89636508f2c10ceb38ecb10c0d735ae8dd4e9935cf26540e",
+      "bytes": 1284379,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_diff_1k.jpg"
+    },
+    {
+      "path": "wool_boucle_nor_gl_1k.jpg",
+      "sha256": "2cc13a2be4d0bb942a59a86d613665c0d24ff201560daa4d841cee597af0c752",
+      "bytes": 1266355,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_nor_gl_1k.jpg"
+    },
+    {
+      "path": "wool_boucle_rough_1k.jpg",
+      "sha256": "f09f24bd26378b03bb798d4b75010ac8cc0fd1e4b858959e97e6d8d74fa3f6d8",
+      "bytes": 1272361,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_rough_1k.jpg"
+    },
+    {
+      "path": "wool_boucle_arm_1k.jpg",
+      "sha256": "5a46c8ded370471c2f26a698e4b33abcaab59f823ead459b97c52297a096053b",
+      "bytes": 1561832,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_arm_1k.jpg"
+    },
+    {
+      "path": "wool_boucle_disp_1k.jpg",
+      "sha256": "d3c4a5dc4869cb63a57a38839879c992666531d32d2b3a5676a2b13f292c0239",
+      "bytes": 836173,
+      "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_disp_1k.jpg"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

@@ -1,0 +1,21 @@
+{
+  "asset_id": "quaternius-ual1-standard",
+  "source_id": "quaternius-animation",
+  "revision": "itch-upload-17958403",
+  "archive": "quaternius-ual-standard",
+  "source": "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+  "sha256": "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997",
+  "bytes": 7618436,
+  "files": [
+    {
+      "path": "UAL1_Standard.glb",
+      "sha256": "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997",
+      "bytes": 7618436,
+      "origin": "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-sitting-writing",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-writing.glb",
+  "sha256": "4553a2491e586a1459c106d2b3829ba92783ea1b848612dc83b110749453ab85",
+  "bytes": 60896,
+  "files": [
+    {
+      "path": "sitting-writing.glb",
+      "sha256": "4553a2491e586a1459c106d2b3829ba92783ea1b848612dc83b110749453ab85",
+      "bytes": 60896,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-writing.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

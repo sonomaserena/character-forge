@@ -1,0 +1,21 @@
+{
+  "asset_id": "m2m-anim-walk-relaxed",
+  "source_id": "mesh2motion",
+  "revision": "2609e0345371763c4c390f751d79021285da04b1",
+  "archive": null,
+  "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/walk-relaxed.glb",
+  "sha256": "3c4faf439c45d808865ecf62c0f6c273b1899d70a37d3df3752e51fb92040b40",
+  "bytes": 61260,
+  "files": [
+    {
+      "path": "walk-relaxed.glb",
+      "sha256": "3c4faf439c45d808865ecf62c0f6c273b1899d70a37d3df3752e51fb92040b40",
+      "bytes": 61260,
+      "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/walk-relaxed.glb"
+    }
+  ],
+  "missing_upstream_dependencies": [],
+  "rights": "evaluation_only",
+  "license": "CC0-1.0",
+  "production_approved": false
+}

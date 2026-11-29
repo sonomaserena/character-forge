@@ -1,0 +1,1675 @@
+{
+ "schema_version": 1,
+ "description": "Committed CC0 binary copies of every catalog artifact, verified against catalog pins before commit.",
+ "artifacts": [
+  {
+   "id": "kaykit-knight",
+   "source_id": "kaykit-adventurers",
+   "component": {
+    "type": "body",
+    "role": "chibi comparator, multi-part rigid+skinned"
+   },
+   "revision": "672074b73ba276876a19e8816ecdc5241817ab47",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "kaykit-knight/Knight.glb",
+     "sha256": "60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168",
+     "bytes": 3659532,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb",
+     "git_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab"
+    }
+   ]
+  },
+  {
+   "id": "kaykit-mage",
+   "source_id": "kaykit-adventurers",
+   "component": {
+    "type": "body",
+    "role": "chibi comparator, multi-part rigid+skinned"
+   },
+   "revision": "672074b73ba276876a19e8816ecdc5241817ab47",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "kaykit-mage/Mage.glb",
+     "sha256": "cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d",
+     "bytes": 3589240,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Mage.glb",
+     "git_blob_sha1": "c89f19f6e707f6e07e4632a08876bd6d0172b082"
+    }
+   ]
+  },
+  {
+   "id": "kaykit-rogue-hooded",
+   "source_id": "kaykit-adventurers",
+   "component": {
+    "type": "body",
+    "role": "chibi comparator, multi-part rigid+skinned"
+   },
+   "revision": "672074b73ba276876a19e8816ecdc5241817ab47",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "kaykit-rogue-hooded/Rogue_Hooded.glb",
+     "sha256": "93e6e25213009952276d9cf34f5d96a243767334c66f280db0433ddfabb91545",
+     "bytes": 3597652,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Rogue_Hooded.glb",
+     "git_blob_sha1": "5d2b1403240d5f9ffff12e02c007572038eca2a8"
+    }
+   ]
+  },
+  {
+   "id": "kaykit-barbarian",
+   "source_id": "kaykit-adventurers",
+   "component": {
+    "type": "body",
+    "role": "chibi comparator, multi-part rigid+skinned"
+   },
+   "revision": "672074b73ba276876a19e8816ecdc5241817ab47",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "kaykit-barbarian/Barbarian.glb",
+     "sha256": "cefc311a0e10c7858b6141f5ada7e33268727564fb8ac1347aab97d000669cc6",
+     "bytes": 3613268,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Barbarian.glb",
+     "git_blob_sha1": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef"
+    }
+   ]
+  },
+  {
+   "id": "kaykit-rogue",
+   "source_id": "kaykit-adventurers",
+   "component": {
+    "type": "body",
+    "role": "chibi comparator, multi-part rigid+skinned"
+   },
+   "revision": "672074b73ba276876a19e8816ecdc5241817ab47",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "kaykit-rogue/Rogue.glb",
+     "sha256": "e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d",
+     "bytes": 3616284,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Rogue.glb",
+     "git_blob_sha1": "c8827661105eef7b2bfbef3bc676d41a47625733"
+    }
+   ]
+  },
+  {
+   "id": "kaykit-mug",
+   "source_id": "kaykit-adventurers",
+   "component": {
+    "type": "prop",
+    "role": "held cup, teacup-pose stand-in"
+   },
+   "revision": "672074b73ba276876a19e8816ecdc5241817ab47",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "kaykit-mug/mug_full.gltf",
+     "sha256": "354aa166f25c2e2f88b309129fb5638f98f852358f638293865c7b8767516fda",
+     "bytes": 3084,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.gltf",
+     "git_blob_sha1": "5646fcca80b4a37740b694147d8e89843ddb6fbf"
+    },
+    {
+     "path": "kaykit-mug/mug_full.bin",
+     "sha256": "b79442e95a5f2d02aec88fca5ea16574e5a5210daf1bc6e294a39a4c7d1aeecb",
+     "bytes": 15772,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.bin",
+     "git_blob_sha1": "514dba14bac0771f9369442dbfd02644981ebeb3"
+    },
+    {
+     "path": "kaykit-mug/barbarian_texture.png",
+     "sha256": "7329b2ff9709e8d54c886d5ef49c08bd42b12be3bbb2facb1488a6b48b1e8a80",
+     "bytes": 15089,
+     "origin": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Assets/gltf/barbarian_texture.png",
+     "git_blob_sha1": "29d2db09000ac28e626cf24c3d5ff48f7c324351"
+    }
+   ]
+  },
+  {
+   "id": "m2m-human-model",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "body",
+    "role": "rig reference model"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-human-model/model.glb",
+     "sha256": "bce15f56f0ca4daf4e085337b2412116ab18d3165cb51ea672d1cb9f1194b37f",
+     "bytes": 531504,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/model.glb",
+     "git_blob_sha1": "cd5998d7a6788ab534b62f8a577b21546f182524"
+    }
+   ]
+  },
+  {
+   "id": "m2m-human-skeleton",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "skeleton",
+    "role": "human template skeleton"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-human-skeleton/skeleton.glb",
+     "sha256": "1784d9aa20e24dee3233d97a8ac2f2e0d72cc74f0692b44fcded87d2d3e33f9c",
+     "bytes": 18688,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/skeleton.glb",
+     "git_blob_sha1": "b3ae3795a417421d91abc5648b2fcae249a05497"
+    }
+   ]
+  },
+  {
+   "id": "m2m-human-base",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "body",
+    "role": "base human variation"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-human-base/base.glb",
+     "sha256": "0f4d69ed8c9a8b7ff4a4567c1ef8aa192a791837d00fc2944d3b9a68d1a475a6",
+     "bytes": 531468,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/variations/base.glb",
+     "git_blob_sha1": "2c3435bd3feb80b1d82709dae20a7b38638889d6"
+    }
+   ]
+  },
+  {
+   "id": "m2m-human-mannequin-female",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "body",
+    "role": "female mannequin variation"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-human-mannequin-female/mannequin-female.glb",
+     "sha256": "9fefe4da6f3777634929227df04a1cbc8977c2bf1a1b0568e0c3e7c6fe960c68",
+     "bytes": 1356276,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/variations/mannequin-female.glb",
+     "git_blob_sha1": "9ce450213061711dfaf4b618e90056f6350115f6"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-rest-pose",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "rest-pose"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-rest-pose/rest-pose.glb",
+     "sha256": "e1669b4f6dee30e2c0723a359b269661d85aaee46ebd20d696922d3c4c05d25a",
+     "bytes": 56308,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/rest-pose.glb",
+     "git_blob_sha1": "732f28b186d5c9c4ce4e21da574203b70a35581a"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-walk-relaxed",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "walk-relaxed"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-walk-relaxed/walk-relaxed.glb",
+     "sha256": "3c4faf439c45d808865ecf62c0f6c273b1899d70a37d3df3752e51fb92040b40",
+     "bytes": 61260,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/walk-relaxed.glb",
+     "git_blob_sha1": "45e996baa83b5840732aa5ce094ca97cc413ae33"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-walk-female",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "walk-female"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-walk-female/walk-female.glb",
+     "sha256": "af85db7f3cc5889c9b035d18283e5454479f2bcde3501b10b4c11832cba3250e",
+     "bytes": 64944,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/walk-female.glb",
+     "git_blob_sha1": "c9141162ea7ca2a3a7fa56f433949b9aa1b17ecc"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-greeting",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "greeting"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-greeting/greeting.glb",
+     "sha256": "abf286fad0374970d78e72f1d0d8ce190d4b6d976adf58d8bbd6072d873b88bf",
+     "bytes": 74420,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/greeting.glb",
+     "git_blob_sha1": "866d4d5eb1d1ffd21705fb4514d5dd94f9581b98"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-sitting-enter",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "sitting-enter"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-sitting-enter/sitting-enter.glb",
+     "sha256": "7a149a9b939b53e2dfa767542b1770cb848b52ee741e7a6ea784a9bec19e5e51",
+     "bytes": 69792,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-enter.glb",
+     "git_blob_sha1": "3e54fe61b484dcc2e18ef3c241276f92c8b76acc"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-sitting-idle",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "sitting-idle"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-sitting-idle/sitting-idle.glb",
+     "sha256": "f727f07d89165bba6baf07eaf93ddb0e68606845c20feaa239f9dac08aa2dc6e",
+     "bytes": 59580,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-idle.glb",
+     "git_blob_sha1": "4a144b4496ac9db7de4ee72ca0d689ffae6b7e30"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-sitting-talking",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "sitting-talking"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-sitting-talking/sitting-talking.glb",
+     "sha256": "281c7bef4e56386282a771d475c642fb4ebf06662afbbc13832eff06871bdca3",
+     "bytes": 69964,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-talking.glb",
+     "git_blob_sha1": "130d0ff4cd811f41d3912e472d6f3f8092e733b0"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-sitting-writing",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "sitting-writing"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-sitting-writing/sitting-writing.glb",
+     "sha256": "4553a2491e586a1459c106d2b3829ba92783ea1b848612dc83b110749453ab85",
+     "bytes": 60896,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/sitting-writing.glb",
+     "git_blob_sha1": "65dc839ba97479e2ab32f0b5179b6e433f319d02"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-idle-talking",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "idle-talking"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-idle-talking/idle-talking.glb",
+     "sha256": "d955f598b772c2de5832ed33178d7106e7f15251db1a0ca425626325fe6492c9",
+     "bytes": 69116,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/idle-talking.glb",
+     "git_blob_sha1": "cadd96732d2bf76d4324d728190a343e295b2b51"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-idle-listening",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "idle-listening"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-idle-listening/idle-listening.glb",
+     "sha256": "baf99e376c145322be3a4132603df41c9a125ec603df9f116beaca0011d20f81",
+     "bytes": 60600,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/idle-listening.glb",
+     "git_blob_sha1": "af33a7e11ef4b17e2d5057809c5f57b62c547360"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-clapping",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "clapping"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-clapping/clapping.glb",
+     "sha256": "4d603cf8b90b109950c82f73f11f00232c438670770a57a4ebb901a153319c5a",
+     "bytes": 61608,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/clapping.glb",
+     "git_blob_sha1": "3acceec5556502dffad90a774602a16e8b37d270"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-head-nod",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "head-nod"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-head-nod/head-nod.glb",
+     "sha256": "8a44b309edc5c9371e10afa823caa48bfcb2d2cf4fe1faf98f036b429644a8d3",
+     "bytes": 56680,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/head-nod.glb",
+     "git_blob_sha1": "c08a26dab316d007855878712cb8ca4654824e36"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-consume",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "consume"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-consume/consume.glb",
+     "sha256": "93ff67295f91ade0954c02a23633d34668a18153f968e770d4541ca18b19b202",
+     "bytes": 63132,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/consume.glb",
+     "git_blob_sha1": "738d97420f0b294f5be8a7aa3054d48aae8890ec"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-pickup-table",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "pickup-table"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-pickup-table/pickup-table.glb",
+     "sha256": "e766b343577a3f6f12279e84feba804cdf1b0244a4a64015a90922b55777c322",
+     "bytes": 59980,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/pickup-table.glb",
+     "git_blob_sha1": "df988ead47299ede8e5291994912943d45251b44"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-tired-hunched",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "tired-hunched"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-tired-hunched/tired-hunched.glb",
+     "sha256": "6993e4d924b2efbfb5a9753112c9d5392b9e0c1a1a5cf1f4a8b24fa9e72444b5",
+     "bytes": 58672,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/tired-hunched.glb",
+     "git_blob_sha1": "0cc54b2fd403c48ae8efd906dd1d7151be4e6d3e"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-fishing-cast",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "fishing-cast"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-fishing-cast/fishing-cast.glb",
+     "sha256": "99d3fc81ae120378ad79389271504ee244d61bae808e7b3fb775e8251eee8cbe",
+     "bytes": 70484,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/fishing-cast.glb",
+     "git_blob_sha1": "d0e3df84dfa17d9fe35de6752e07986b77a1ed0d"
+    }
+   ]
+  },
+  {
+   "id": "m2m-anim-fishing-reel",
+   "source_id": "mesh2motion",
+   "component": {
+    "type": "animation",
+    "role": "fishing-reel"
+   },
+   "revision": "2609e0345371763c4c390f751d79021285da04b1",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "m2m-anim-fishing-reel/fishing-reel.glb",
+     "sha256": "9b516035df60952286556f948a734d15a33d96dddad4f489e210bd4951b9ae8c",
+     "bytes": 66328,
+     "origin": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/2609e0345371763c4c390f751d79021285da04b1/static/assets/human/animations/fishing-reel.glb",
+     "git_blob_sha1": "6870cf845da9f4f0ecc68bfae4a2fa2db65c2e4f"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-superhero-female-fullbody",
+   "source_id": "quaternius-base",
+   "component": {
+    "type": "body",
+    "role": "realistic-proportion base body"
+   },
+   "revision": "itch-upload-15861669",
+   "archive": "quaternius-ubc-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [
+    "T_Eye_Normal_png.png"
+   ],
+   "files": [
+    {
+     "path": "quaternius-superhero-female-fullbody/Superhero_Female_FullBody.gltf",
+     "sha256": "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4",
+     "bytes": 31656,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf"
+    },
+    {
+     "path": "quaternius-superhero-female-fullbody/Superhero_Female_FullBody.bin",
+     "sha256": "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208",
+     "bytes": 990808,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
+    },
+    {
+     "path": "quaternius-superhero-female-fullbody/T_Hair_2_Normal.png",
+     "sha256": "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d",
+     "bytes": 4710013,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_Normal.png"
+    },
+    {
+     "path": "quaternius-superhero-female-fullbody/T_Hair_2_BaseColor.png",
+     "sha256": "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3",
+     "bytes": 1729467,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor.png"
+    },
+    {
+     "path": "quaternius-superhero-female-fullbody/T_Eye_Brown.png",
+     "sha256": "d08e3356a83211bc6ca21fe3a8e39f4b5c1a3b8f85457fc2c0fb57be09935025",
+     "bytes": 35958,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png"
+    },
+    {
+     "path": "quaternius-superhero-female-fullbody/T_Superhero_Female_Normal.png",
+     "sha256": "cf922460b43ccd31e983e34db05514c9d451dd2f9cdd01a843978e797719f859",
+     "bytes": 3940537,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png"
+    },
+    {
+     "path": "quaternius-superhero-female-fullbody/T_Superhero_Female_Dark_BaseColor.png",
+     "sha256": "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288",
+     "bytes": 1319410,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png"
+    },
+    {
+     "path": "quaternius-superhero-female-fullbody/T_Superhero_Female_Roughness.png",
+     "sha256": "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b",
+     "bytes": 3277022,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-superhero-male-fullbody",
+   "source_id": "quaternius-base",
+   "component": {
+    "type": "body",
+    "role": "realistic-proportion base body"
+   },
+   "revision": "itch-upload-15861669",
+   "archive": "quaternius-ubc-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [
+    "T_Hair_1_Normal_png.png",
+    "T_Eye_Normal_png.png"
+   ],
+   "files": [
+    {
+     "path": "quaternius-superhero-male-fullbody/Superhero_Male_FullBody.gltf",
+     "sha256": "e7fcea214ecf8855afbf910b50de6f9c7d1decfb71ca28bad8a4481452dafeb4",
+     "bytes": 30989,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf"
+    },
+    {
+     "path": "quaternius-superhero-male-fullbody/Superhero_Male_FullBody.bin",
+     "sha256": "459003f9745853ae562a85506a2b94dd56515c1f37728f9fa3d2ce1a3e4cd92f",
+     "bytes": 720076,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.bin"
+    },
+    {
+     "path": "quaternius-superhero-male-fullbody/T_Hair_1_BaseColor.png",
+     "sha256": "bc7aa863bd22ab0a995cd838cceb4d3a5186ee54ee2fb0108fad85d20c057e6e",
+     "bytes": 1570376,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor.png"
+    },
+    {
+     "path": "quaternius-superhero-male-fullbody/T_Eye_Brown.png",
+     "sha256": "d08e3356a83211bc6ca21fe3a8e39f4b5c1a3b8f85457fc2c0fb57be09935025",
+     "bytes": 35958,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png"
+    },
+    {
+     "path": "quaternius-superhero-male-fullbody/T_Superhero_Male_Normal.png",
+     "sha256": "9b25cf9200216eb754b79cf4c63b5380c419780788322f3c57cdd2b3e02679a6",
+     "bytes": 4252937,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png"
+    },
+    {
+     "path": "quaternius-superhero-male-fullbody/T_Superhero_Male_Dark.png",
+     "sha256": "df680cbc1967a61e85998bfafb8f7bc0a36dd604bb3266486c4b06b1a184bb45",
+     "bytes": 1384380,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Dark.png"
+    },
+    {
+     "path": "quaternius-superhero-male-fullbody/T_Superhero_Male_Roughness.png",
+     "sha256": "c70dabf48574cda55644d556beae1ee7cf1bdcf68a50d259d20f2f2358f27991",
+     "bytes": 3152049,
+     "origin": "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Roughness.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-hair-buns",
+   "source_id": "quaternius-base",
+   "component": {
+    "type": "hair",
+    "role": "rigged to head bone"
+   },
+   "revision": "itch-upload-15861669",
+   "archive": "quaternius-ubc-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-hair-buns/Hair_Buns.gltf",
+     "sha256": "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1",
+     "bytes": 23807,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf"
+    },
+    {
+     "path": "quaternius-hair-buns/Hair_Buns.bin",
+     "sha256": "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c",
+     "bytes": 205916,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
+    },
+    {
+     "path": "quaternius-hair-buns/T_Hair_2_Normal.png",
+     "sha256": "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d",
+     "bytes": 4710013,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png"
+    },
+    {
+     "path": "quaternius-hair-buns/T_Hair_2_BaseColor.png",
+     "sha256": "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3",
+     "bytes": 1729467,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-hair-long",
+   "source_id": "quaternius-base",
+   "component": {
+    "type": "hair",
+    "role": "rigged to head bone"
+   },
+   "revision": "itch-upload-15861669",
+   "archive": "quaternius-ubc-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-hair-long/Hair_Long.gltf",
+     "sha256": "27e2c63e8f98c79fb600268ffcc92b36c621b8653b5a7dcbadb08328f3f887a9",
+     "bytes": 23813,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.gltf"
+    },
+    {
+     "path": "quaternius-hair-long/Hair_Long.bin",
+     "sha256": "268fd531d2c2ac321783d36fcf106d15c5c76e8923eec2c8704d5fe9de953589",
+     "bytes": 181756,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.bin"
+    },
+    {
+     "path": "quaternius-hair-long/T_Hair_2_Normal.png",
+     "sha256": "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d",
+     "bytes": 4710013,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png"
+    },
+    {
+     "path": "quaternius-hair-long/T_Hair_2_BaseColor.png",
+     "sha256": "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3",
+     "bytes": 1729467,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-hair-simpleparted",
+   "source_id": "quaternius-base",
+   "component": {
+    "type": "hair",
+    "role": "rigged to head bone"
+   },
+   "revision": "itch-upload-15861669",
+   "archive": "quaternius-ubc-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-hair-simpleparted/Hair_SimpleParted.gltf",
+     "sha256": "fe0f354d7f95d83d38e15c60794dcc063fa4d60550706f3d7ba51491cdc07c56",
+     "bytes": 23114,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.gltf"
+    },
+    {
+     "path": "quaternius-hair-simpleparted/Hair_SimpleParted.bin",
+     "sha256": "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db",
+     "bytes": 51332,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
+    },
+    {
+     "path": "quaternius-hair-simpleparted/T_Hair_1_Normal.png",
+     "sha256": "57fd0ad8c96a4d01b38769637e066cecaa285b456f6e48ce00863754a457affb",
+     "bytes": 4326126,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png"
+    },
+    {
+     "path": "quaternius-hair-simpleparted/T_Hair_1_BaseColor.png",
+     "sha256": "bc7aa863bd22ab0a995cd838cceb4d3a5186ee54ee2fb0108fad85d20c057e6e",
+     "bytes": 1570376,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-eyebrows-female",
+   "source_id": "quaternius-base",
+   "component": {
+    "type": "hair",
+    "role": "rigged to head bone"
+   },
+   "revision": "itch-upload-15861669",
+   "archive": "quaternius-ubc-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-eyebrows-female/Eyebrows_Female.gltf",
+     "sha256": "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e",
+     "bytes": 25053,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf"
+    },
+    {
+     "path": "quaternius-eyebrows-female/Eyebrows_Female.bin",
+     "sha256": "7a450832ca276c3d8299acaf78cd83c53b4290d79375c85266286ef617932e46",
+     "bytes": 100592,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.bin"
+    },
+    {
+     "path": "quaternius-eyebrows-female/T_Hair_2_Normal.png",
+     "sha256": "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d",
+     "bytes": 4710013,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png"
+    },
+    {
+     "path": "quaternius-eyebrows-female/T_Hair_2_BaseColor.png",
+     "sha256": "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3",
+     "bytes": 1729467,
+     "origin": "Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-peasant-arms",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "arms"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-peasant-arms/Female_Peasant_Arms.gltf",
+     "sha256": "7f2446a7bab93b882e4095a9583219de3f381962551e8a7d451c287d74a8987e",
+     "bytes": 23970,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Arms.gltf"
+    },
+    {
+     "path": "quaternius-female-peasant-arms/Female_Peasant_Arms.bin",
+     "sha256": "b79abe12089d1894fa5349fbc29d2864f8c1e6f976665eb74edb328204872565",
+     "bytes": 327920,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Arms.bin"
+    },
+    {
+     "path": "quaternius-female-peasant-arms/T_Peasant_Normal.png",
+     "sha256": "7598fa7b63e46fd4dac29708bf5a81e05eb9a67280f7b13c61e28a9110eeb679",
+     "bytes": 14110336,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
+    },
+    {
+     "path": "quaternius-female-peasant-arms/T_Peasant_BaseColor.png",
+     "sha256": "a43635628d95571cd62fd4db0cc3a6ea32778b2bc02f242dda224c89d07f1ade",
+     "bytes": 5055760,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-peasant-arms/T_Peasant_ORM.png",
+     "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
+     "bytes": 9903835,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-peasant-body",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "body"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-peasant-body/Female_Peasant_Body.gltf",
+     "sha256": "9c4edd8d18a028ee721fbaa5431a42e6ae1b579ac3bd756604bf888b387d4529",
+     "bytes": 88739,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Body.gltf"
+    },
+    {
+     "path": "quaternius-female-peasant-body/Female_Peasant_Body.bin",
+     "sha256": "f1346372e81f9e906709b3adb84320c8f86f520efcbfa0292323fabecd2f4f22",
+     "bytes": 203524,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Body.bin"
+    },
+    {
+     "path": "quaternius-female-peasant-body/T_Peasant_Normal.png",
+     "sha256": "7598fa7b63e46fd4dac29708bf5a81e05eb9a67280f7b13c61e28a9110eeb679",
+     "bytes": 14110336,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
+    },
+    {
+     "path": "quaternius-female-peasant-body/T_Peasant_BaseColor.png",
+     "sha256": "a43635628d95571cd62fd4db0cc3a6ea32778b2bc02f242dda224c89d07f1ade",
+     "bytes": 5055760,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-peasant-body/T_Peasant_ORM.png",
+     "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
+     "bytes": 9903835,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-peasant-legs",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "legs"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-peasant-legs/Female_Peasant_Legs.gltf",
+     "sha256": "1369d75a8197e9e9fdbaf9491b276e7a31c08944377145ff5e497a7c1ac81ea3",
+     "bytes": 23962,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Legs.gltf"
+    },
+    {
+     "path": "quaternius-female-peasant-legs/Female_Peasant_Legs.bin",
+     "sha256": "4a86e2896a6efec9c72828b0fd9a0c8d483495061c45ef1f3e434a6951823abb",
+     "bytes": 74376,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Legs.bin"
+    },
+    {
+     "path": "quaternius-female-peasant-legs/T_Peasant_Normal.png",
+     "sha256": "7598fa7b63e46fd4dac29708bf5a81e05eb9a67280f7b13c61e28a9110eeb679",
+     "bytes": 14110336,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
+    },
+    {
+     "path": "quaternius-female-peasant-legs/T_Peasant_BaseColor.png",
+     "sha256": "a43635628d95571cd62fd4db0cc3a6ea32778b2bc02f242dda224c89d07f1ade",
+     "bytes": 5055760,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-peasant-legs/T_Peasant_ORM.png",
+     "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
+     "bytes": 9903835,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-peasant-feet",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "feet"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-peasant-feet/Female_Peasant_Feet.gltf",
+     "sha256": "1c8cfde62c44e578d10194f769a568dd40a7f0523d0d286661660141704715de",
+     "bytes": 24397,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Feet.gltf"
+    },
+    {
+     "path": "quaternius-female-peasant-feet/Female_Peasant_Feet.bin",
+     "sha256": "0e1f7ac2f5a349dbeb3560c820f9b8588ab5c205fc2b0b70f852c153a19c6262",
+     "bytes": 140776,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Feet.bin"
+    },
+    {
+     "path": "quaternius-female-peasant-feet/T_Peasant_Normal.png",
+     "sha256": "7598fa7b63e46fd4dac29708bf5a81e05eb9a67280f7b13c61e28a9110eeb679",
+     "bytes": 14110336,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
+    },
+    {
+     "path": "quaternius-female-peasant-feet/T_Peasant_BaseColor.png",
+     "sha256": "a43635628d95571cd62fd4db0cc3a6ea32778b2bc02f242dda224c89d07f1ade",
+     "bytes": 5055760,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-peasant-feet/T_Peasant_ORM.png",
+     "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
+     "bytes": 9903835,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-ranger-arms",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "arms"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-ranger-arms/Female_Ranger_Arms.gltf",
+     "sha256": "98a1b7a5d5d98b6de2f914f810cf75b359d7e11c62f33197948cf4c17c2c95eb",
+     "bytes": 29655,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Arms.gltf"
+    },
+    {
+     "path": "quaternius-female-ranger-arms/Female_Ranger_Arms.bin",
+     "sha256": "55592d6a2c47f120f76fd84a5caa6728fb8ec169c9b19d71f8132d32f8bedf12",
+     "bytes": 557480,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Arms.bin"
+    },
+    {
+     "path": "quaternius-female-ranger-arms/T_Ranger_Normal.png",
+     "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+     "bytes": 12713653,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+     "path": "quaternius-female-ranger-arms/T_Ranger_BaseColor.png",
+     "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+     "bytes": 6630927,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-ranger-arms/T_Ranger_ORM.png",
+     "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+     "bytes": 10792085,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    },
+    {
+     "path": "quaternius-female-ranger-arms/T_Regular_Female_Normal.png",
+     "sha256": "e1051d3d56df9cf061bc14c769c37253aecd595f8275f9d4c0d6e0e953c00e18",
+     "bytes": 3913459,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Regular_Female_Normal.png"
+    },
+    {
+     "path": "quaternius-female-ranger-arms/T_Regular_Female_Dark_BaseColor.png",
+     "sha256": "3b6ab973f9f3d6f8961226a0dbd99cf6d1b72df3795a8a5c1620a55754c161c2",
+     "bytes": 1348542,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Regular_Female_Dark_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-ranger-arms/T_Regular_Female_Roughness.png",
+     "sha256": "da541fbd4b3bffe754fada5c29f8a0d8f836bf20ce7df8273607af4729a3a5ae",
+     "bytes": 3274215,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Regular_Female_Roughness.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-ranger-body",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "body"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-ranger-body/Female_Ranger_Body.gltf",
+     "sha256": "7215f19c1c31fa8f19286357f93e6e043b0dd162d4418fdc73f530a88717db35",
+     "bytes": 29451,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Body.gltf"
+    },
+    {
+     "path": "quaternius-female-ranger-body/Female_Ranger_Body.bin",
+     "sha256": "3c9ce3dfc1511ab2a44a1f5050dc0c3ffd67d8814fd8a87dcdf0c8150839f01b",
+     "bytes": 421432,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Body.bin"
+    },
+    {
+     "path": "quaternius-female-ranger-body/T_Ranger_Normal.png",
+     "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+     "bytes": 12713653,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+     "path": "quaternius-female-ranger-body/T_Ranger_BaseColor.png",
+     "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+     "bytes": 6630927,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-ranger-body/T_Ranger_ORM.png",
+     "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+     "bytes": 10792085,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-ranger-legs",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "legs"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-ranger-legs/Female_Ranger_Legs.gltf",
+     "sha256": "804932b0e0b49601a565aef57422bc7ca17e526656518e399ef5d72f7134db6c",
+     "bytes": 24978,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Legs.gltf"
+    },
+    {
+     "path": "quaternius-female-ranger-legs/Female_Ranger_Legs.bin",
+     "sha256": "aeab54821bec8c817b519af10129f5a8c5d71c10d9800c60922470fc00c5e81e",
+     "bytes": 74404,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Legs.bin"
+    },
+    {
+     "path": "quaternius-female-ranger-legs/T_Ranger_Normal.png",
+     "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+     "bytes": 12713653,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+     "path": "quaternius-female-ranger-legs/T_Ranger_BaseColor.png",
+     "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+     "bytes": 6630927,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-ranger-legs/T_Ranger_ORM.png",
+     "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+     "bytes": 10792085,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-ranger-feet",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "feet"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-ranger-feet/Female_Ranger_Feet.gltf",
+     "sha256": "11fef23ffa6099722f44f7411622f24db8728e9b7b5c028d5c40f980f5f97501",
+     "bytes": 24625,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet.gltf"
+    },
+    {
+     "path": "quaternius-female-ranger-feet/Female_Ranger_Feet.bin",
+     "sha256": "35c4350bed0931ad015cd959d9750de0d103d7575deb3ac4c257488daf294b54",
+     "bytes": 791720,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet.bin"
+    },
+    {
+     "path": "quaternius-female-ranger-feet/T_Ranger_Normal.png",
+     "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+     "bytes": 12713653,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+     "path": "quaternius-female-ranger-feet/T_Ranger_BaseColor.png",
+     "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+     "bytes": 6630927,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-ranger-feet/T_Ranger_ORM.png",
+     "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+     "bytes": 10792085,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-ranger-head-hood",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "head_hood"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-ranger-head-hood/Female_Ranger_Head_Hood.gltf",
+     "sha256": "3ac6867e32cba7793d9393d4844cc21f38c53e833d468d7d5adebfb42bba7d0e",
+     "bytes": 24614,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Head_Hood.gltf"
+    },
+    {
+     "path": "quaternius-female-ranger-head-hood/Female_Ranger_Head_Hood.bin",
+     "sha256": "ad02a4529f77562e248a2de6f5f69e3625ae18740c1abb975d957b28017959f3",
+     "bytes": 106256,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Head_Hood.bin"
+    },
+    {
+     "path": "quaternius-female-ranger-head-hood/T_Ranger_Normal.png",
+     "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+     "bytes": 12713653,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+     "path": "quaternius-female-ranger-head-hood/T_Ranger_BaseColor.png",
+     "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+     "bytes": 6630927,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-ranger-head-hood/T_Ranger_ORM.png",
+     "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+     "bytes": 10792085,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-female-ranger-acc-pauldrons",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "acc_pauldrons"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-female-ranger-acc-pauldrons/Female_Ranger_Acc_Pauldrons.gltf",
+     "sha256": "9ebbd79c8cf2316f0edf1ab76c6613ff8f7c5842d9faf98825b9afc205f6ce1e",
+     "bytes": 24621,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Acc_Pauldrons.gltf"
+    },
+    {
+     "path": "quaternius-female-ranger-acc-pauldrons/Female_Ranger_Acc_Pauldrons.bin",
+     "sha256": "32213f8f5d44bc2a060c21e822db501e92ae3c9782d01df68bc670958c7a312c",
+     "bytes": 91040,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Acc_Pauldrons.bin"
+    },
+    {
+     "path": "quaternius-female-ranger-acc-pauldrons/T_Ranger_Normal.png",
+     "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+     "bytes": 12713653,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
+    },
+    {
+     "path": "quaternius-female-ranger-acc-pauldrons/T_Ranger_BaseColor.png",
+     "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+     "bytes": 6630927,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
+    },
+    {
+     "path": "quaternius-female-ranger-acc-pauldrons/T_Ranger_ORM.png",
+     "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+     "bytes": 10792085,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-outfit-female-peasant",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "assembled outfit"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-outfit-female-peasant/Female_Peasant.gltf",
+     "sha256": "43ba98058b933cae9acbde0f3ef8c3dda4ba9f69f338606f9d87666d9efffb31",
+     "bytes": 29529,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Female_Peasant.gltf"
+    },
+    {
+     "path": "quaternius-outfit-female-peasant/Female_Peasant.bin",
+     "sha256": "40eccaa2bd545c893142ef7dca0866ea8f20df3a86c67c5615024bc4fe546e83",
+     "bytes": 658600,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Female_Peasant.bin"
+    },
+    {
+     "path": "quaternius-outfit-female-peasant/T_Peasant_Normal.png",
+     "sha256": "7598fa7b63e46fd4dac29708bf5a81e05eb9a67280f7b13c61e28a9110eeb679",
+     "bytes": 14110336,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Peasant_Normal.png"
+    },
+    {
+     "path": "quaternius-outfit-female-peasant/T_Peasant_BaseColor.png",
+     "sha256": "a43635628d95571cd62fd4db0cc3a6ea32778b2bc02f242dda224c89d07f1ade",
+     "bytes": 5055760,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Peasant_BaseColor.png"
+    },
+    {
+     "path": "quaternius-outfit-female-peasant/T_Peasant_ORM.png",
+     "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
+     "bytes": 9903835,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Peasant_ORM.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-outfit-female-ranger",
+   "source_id": "quaternius-outfits",
+   "component": {
+    "type": "garment",
+    "role": "assembled outfit"
+   },
+   "revision": "itch-upload-16289385",
+   "archive": "quaternius-outfits-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-outfit-female-ranger/Female_Ranger.gltf",
+     "sha256": "9b98b2ae6af3b4a1ec22bf8928b939e0751f08b25b636de82bfa7364fb34d3e1",
+     "bytes": 45461,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Female_Ranger.gltf"
+    },
+    {
+     "path": "quaternius-outfit-female-ranger/Female_Ranger.bin",
+     "sha256": "d015964ba0a26eee9c9d2ea6f07aa660bba88aa536cf8bb6b67944b9e97c46df",
+     "bytes": 1959556,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Female_Ranger.bin"
+    },
+    {
+     "path": "quaternius-outfit-female-ranger/T_Ranger_Normal.png",
+     "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
+     "bytes": 12713653,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Ranger_Normal.png"
+    },
+    {
+     "path": "quaternius-outfit-female-ranger/T_Ranger_BaseColor.png",
+     "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
+     "bytes": 6630927,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Ranger_BaseColor.png"
+    },
+    {
+     "path": "quaternius-outfit-female-ranger/T_Ranger_ORM.png",
+     "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
+     "bytes": 10792085,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Ranger_ORM.png"
+    },
+    {
+     "path": "quaternius-outfit-female-ranger/T_Regular_Female_Normal.png",
+     "sha256": "e1051d3d56df9cf061bc14c769c37253aecd595f8275f9d4c0d6e0e953c00e18",
+     "bytes": 3913459,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Regular_Female_Normal.png"
+    },
+    {
+     "path": "quaternius-outfit-female-ranger/T_Regular_Female_Dark_BaseColor.png",
+     "sha256": "3b6ab973f9f3d6f8961226a0dbd99cf6d1b72df3795a8a5c1620a55754c161c2",
+     "bytes": 1348542,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Regular_Female_Dark_BaseColor.png"
+    },
+    {
+     "path": "quaternius-outfit-female-ranger/T_Regular_Female_Roughness.png",
+     "sha256": "da541fbd4b3bffe754fada5c29f8a0d8f836bf20ce7df8273607af4729a3a5ae",
+     "bytes": 3274215,
+     "origin": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Regular_Female_Roughness.png"
+    }
+   ]
+  },
+  {
+   "id": "quaternius-ual1-standard",
+   "source_id": "quaternius-animation",
+   "component": {
+    "type": "animation",
+    "role": "clip library, no root motion"
+   },
+   "revision": "itch-upload-17958403",
+   "archive": "quaternius-ual-standard",
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "quaternius-ual1-standard/UAL1_Standard.glb",
+     "sha256": "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997",
+     "bytes": 7618436,
+     "origin": "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb"
+    }
+   ]
+  },
+  {
+   "id": "polyhaven-knitted-fleece-1k",
+   "source_id": "polyhaven-fleece",
+   "component": {
+    "type": "material",
+    "role": "tiling fabric PBR set, 1k JPG, OpenGL normal"
+   },
+   "revision": "polyhaven-api-2026-11-29",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "polyhaven-knitted-fleece-1k/knitted_fleece_diff_1k.jpg",
+     "sha256": "57d7e416b698d02171a260da1a47109fc0f85b232f565d2a42d6d1be416c32e0",
+     "bytes": 887569,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_diff_1k.jpg"
+    },
+    {
+     "path": "polyhaven-knitted-fleece-1k/knitted_fleece_nor_gl_1k.jpg",
+     "sha256": "ca1f965fee9957665a78a54bfa09e2c44f4e626d38fff6238a9a214cad5bab99",
+     "bytes": 1128139,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_nor_gl_1k.jpg"
+    },
+    {
+     "path": "polyhaven-knitted-fleece-1k/knitted_fleece_rough_1k.jpg",
+     "sha256": "0f82adaf29135b0d0a799d7dfcb2f64e76a9836bbf43d5745fb66330077e2042",
+     "bytes": 959605,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_rough_1k.jpg"
+    },
+    {
+     "path": "polyhaven-knitted-fleece-1k/knitted_fleece_arm_1k.jpg",
+     "sha256": "5d391163b4375452e7da832c19b9fe57b83aa73a81cf8ccd06a5abc0d5fa7beb",
+     "bytes": 1205555,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_arm_1k.jpg"
+    },
+    {
+     "path": "polyhaven-knitted-fleece-1k/knitted_fleece_disp_1k.jpg",
+     "sha256": "85e0881b12bac9c70dc77e425b1d43f252774456e3260ea81344180105ef988d",
+     "bytes": 879566,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_disp_1k.jpg"
+    }
+   ]
+  },
+  {
+   "id": "polyhaven-wool-boucle-1k",
+   "source_id": "polyhaven-boucle",
+   "component": {
+    "type": "material",
+    "role": "tiling fabric PBR set, 1k JPG, OpenGL normal"
+   },
+   "revision": "polyhaven-api-2026-11-29",
+   "archive": null,
+   "license": "CC0-1.0",
+   "rights": "evaluation_only",
+   "production_approved": false,
+   "missing_upstream_dependencies": [],
+   "files": [
+    {
+     "path": "polyhaven-wool-boucle-1k/wool_boucle_diff_1k.jpg",
+     "sha256": "fee39653b3c78efe89636508f2c10ceb38ecb10c0d735ae8dd4e9935cf26540e",
+     "bytes": 1284379,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_diff_1k.jpg"
+    },
+    {
+     "path": "polyhaven-wool-boucle-1k/wool_boucle_nor_gl_1k.jpg",
+     "sha256": "2cc13a2be4d0bb942a59a86d613665c0d24ff201560daa4d841cee597af0c752",
+     "bytes": 1266355,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_nor_gl_1k.jpg"
+    },
+    {
+     "path": "polyhaven-wool-boucle-1k/wool_boucle_rough_1k.jpg",
+     "sha256": "f09f24bd26378b03bb798d4b75010ac8cc0fd1e4b858959e97e6d8d74fa3f6d8",
+     "bytes": 1272361,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_rough_1k.jpg"
+    },
+    {
+     "path": "polyhaven-wool-boucle-1k/wool_boucle_arm_1k.jpg",
+     "sha256": "5a46c8ded370471c2f26a698e4b33abcaab59f823ead459b97c52297a096053b",
+     "bytes": 1561832,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_arm_1k.jpg"
+    },
+    {
+     "path": "polyhaven-wool-boucle-1k/wool_boucle_disp_1k.jpg",
+     "sha256": "d3c4a5dc4869cb63a57a38839879c992666531d32d2b3a5676a2b13f292c0239",
+     "bytes": 836173,
+     "origin": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_disp_1k.jpg"
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "quaternius-ubc-standard",
+   "source_id": "quaternius-base",
+   "filename": "universal-base-characters-15861669.zip",
+   "bytes": 128968391,
+   "sha256": "fdbf1804c90dfc1ea03e992bff7da2dfd1a79318e13270a660180f9308455f40",
+   "retrieved": "2026-11-29",
+   "retrieval": "https://quaternius.itch.io/universal-base-characters free Standard download (itch.io upload 15861669); pin is the SHA-256 observed on retrieval",
+   "license_member": "Universal Base Characters[Standard]/License_Standard.txt"
+  },
+  {
+   "id": "quaternius-outfits-standard",
+   "source_id": "quaternius-outfits",
+   "filename": "modular-character-outfits-fantasy-16289385.zip",
+   "bytes": 294347394,
+   "sha256": "c3468b18871cc8c8f05ab14df7712baf22cb9f389cbd870babf130e595187f70",
+   "retrieved": "2026-11-29",
+   "retrieval": "https://quaternius.itch.io/modular-character-outfits-fantasy free Standard download (itch.io upload 16289385); pin is the SHA-256 observed on retrieval",
+   "license_member": "Modular Character Outfits - Fantasy[Standard]/License_Standard.txt"
+  },
+  {
+   "id": "quaternius-ual-standard",
+   "source_id": "quaternius-animation",
+   "filename": "universal-animation-library-17958403.zip",
+   "bytes": 15904933,
+   "sha256": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+   "retrieved": "2026-11-29",
+   "retrieval": "https://quaternius.itch.io/universal-animation-library free Standard download (itch.io upload 17958403); pin is the SHA-256 observed on retrieval",
+   "license_member": "Universal Animation Library[Standard]/License.txt"
+  }
+ ],
+ "file_count": 137,
+ "total_bytes": 472743380,
+ "license_files": [
+  "kaykit-adventurers--LICENSE.txt",
+  "mesh2motion-app--LICENSE-CC0.MD",
+  "mesh2motion-app--RigConfig.ts",
+  "polyhaven--LICENSE-NOTE.txt",
+  "quaternius-outfits-standard--License_Standard.txt",
+  "quaternius-outfits-standard--Readme.txt",
+  "quaternius-ual-standard--License.txt",
+  "quaternius-ual-standard--README.txt",
+  "quaternius-ubc-standard--License_Standard.txt"
+ ]
+}

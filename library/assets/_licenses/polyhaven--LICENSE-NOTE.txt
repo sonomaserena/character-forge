@@ -1,0 +1,3 @@
+Poly Haven assets are CC0 1.0 per https://polyhaven.com/license (checked 2026-11-29).
+Knitted Fleece and Wool Boucle: photography colormass, processing Rico Cilliers (Poly Haven asset info API).
+Pinned files and MD5s are recorded in catalog.json and MANIFEST.json.
