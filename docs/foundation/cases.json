@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-29",
+  "scope": "Benchmark evidence and expected outcomes, independent of production approvals",
+  "cases": [
+    {
+      "case_id": "birdsong-replacement",
+      "tags": [
+        "upper sleeve",
+        "arm raise",
+        "knitting",
+        "fused contact",
+        "inward regression"
+      ],
+      "client_repository": "sonomaserena/astral-bloom",
+      "revision": "4ef6a3095f365208345fa358f4ac4c450b7a6ae8",
+      "path": "workshop/staging/resident-birdsong-p/model.glb",
+      "model_sha256": "71e595fefb62b638813f955d6faddeb808f035fd5479a2cf4449b81c238458a8",
+      "body_bytes": 2299028,
+      "body_triangles": 12051,
+      "manifest_status": "validated",
+      "baseline": {
+        "model_sha256": "a0693e6011a4a23dcf9e26f37b9d50d223e4b905cc74c08109442ee8719b8178",
+        "manifest": "https://github.com/sonomaserena/astral-bloom/blob/c49456d44232a47af3c5405168947296b741fe3d/workshop/staging/resident-birdsong/manifest.json"
+      },
+      "manifest": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/staging/resident-birdsong-p/manifest.json",
+      "suite": "birdsong",
+      "suite_source": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/fixes/humanoid_check.py",
+      "measurement_kind": "archived_client_log",
+      "measurement_source": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/staging/resident-birdsong-p/check-final.txt",
+      "log_contains_model_digest": false,
+      "failed_motions": {
+        "head turn": {
+          "torn": 28,
+          "crushed": 1
+        },
+        "arm raise (shoulder)": {
+          "torn": 47,
+          "crushed": 0
+        },
+        "wave": {
+          "torn": 70,
+          "crushed": 0
+        },
+        "lift rod (both hands)": {
+          "torn": 48,
+          "crushed": 0
+        },
+        "seated, hands on knees": {
+          "torn": 35,
+          "crushed": 2
+        },
+        "knitting": {
+          "torn": 35,
+          "crushed": 1
+        },
+        "raising a teacup": {
+          "torn": 30,
+          "crushed": 0
+        },
+        "peering through the telescope": {
+          "torn": 52,
+          "crushed": 0
+        },
+        "storytelling, finger raised": {
+          "torn": 28,
+          "crushed": 0
+        },
+        "laughing, hands to chest": {
+          "torn": 38,
+          "crushed": 1
+        },
+        "looking over her glasses": {
+          "torn": 49,
+          "crushed": 2
+        }
+      },
+      "failed_transitions": [
+        "rest -> wave",
+        "sit on bench -> seated, hands on knees",
+        "rest -> knitting",
+        "rest -> raising a teacup"
+      ],
+      "motion_count": 24,
+      "transition_count": 7,
+      "sample_count": 23,
+      "measured_quality": "fail",
+      "decision": "Reject the smoothing trial. Preserve compaction as a separate size-only result. Require full suite against the compacted digest before promotion.",
+      "counterexample": {
+        "motion": "knitting",
+        "torn_before": 35,
+        "torn_trial": 71
+      },
+      "evidence": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/reviews/CH-02-P-correction-pass.md",
+      "transfer_condition": "Confirm an actual cross-boundary surface and compare opposing poses. New geometries need new evidence."
+    },
+    {
+      "case_id": "angler-replacement",
+      "tags": [
+        "cardigan",
+        "fishing",
+        "grip target",
+        "retargeting"
+      ],
+      "client_repository": "sonomaserena/astral-bloom",
+      "revision": "4ef6a3095f365208345fa358f4ac4c450b7a6ae8",
+      "path": "workshop/staging/resident-angler-p2/model.glb",
+      "model_sha256": "f7d24390b5f0277618391fae27c684e0453740b042ffa1fcf7264fb0a2462a39",
+      "body_bytes": 1654748,
+      "body_triangles": 12450,
+      "manifest_status": "validated",
+      "baseline": {
+        "model_sha256": "9377f6f61c15fcfa397d885aa8a01a463f5af1f5b5f958b30a7cbf70d2a980e8",
+        "manifest": "https://github.com/sonomaserena/astral-bloom/blob/c49456d44232a47af3c5405168947296b741fe3d/workshop/staging/resident-angler/manifest.json"
+      },
+      "manifest": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/staging/resident-angler-p2/manifest.json",
+      "suite": "angler",
+      "suite_source": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/fixes/humanoid_check.py",
+      "measurement_kind": "archived_client_log",
+      "measurement_source": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/staging/resident-angler-p2/check-final.txt",
+      "log_contains_model_digest": false,
+      "failed_motions": {},
+      "failed_transitions": [],
+      "motion_count": 23,
+      "transition_count": 6,
+      "sample_count": 20,
+      "measured_quality": "pass",
+      "decision": "Preserve the technical pass. Require a model-specific grip fit and visual disposition of the seated cardigan.",
+      "counterexample": "Matching the skeleton and passing all registered poses leaves an endpoint error in the shipped fishing action.",
+      "evidence": "https://github.com/sonomaserena/astral-bloom/blob/4ef6a3095f365208345fa358f4ac4c450b7a6ae8/workshop/reviews/CH-02-P-correction-pass.md",
+      "transfer_condition": "Compare in a consistent model frame with the real prop and the live pose."
+    },
+    {
+      "case_id": "button-modular",
+      "tags": [
+        "avian",
+        "fusion",
+        "wing root",
+        "wrap",
+        "pebble"
+      ],
+      "client_repository": "sonomaserena/astral-bloom",
+      "revision": "c49456d44232a47af3c5405168947296b741fe3d",
+      "path": "workshop/staging/resident-button/model.glb",
+      "model_sha256": "7b48588e240f5243741db0d4b9c83aafff8d6abf3361667d8cf287a900de64ea",
+      "body_bytes": 764352,
+      "body_triangles": 8349,
+      "manifest_status": "validated",
+      "baseline": {
+        "model_sha256": "9d5c4160cc43bed93ac280d131dfbdf4d00a6fff1107913667b62c9151a1d515",
+        "manifest": "https://github.com/sonomaserena/astral-bloom/blob/c49456d44232a47af3c5405168947296b741fe3d/workshop/staging/resident-button/baseline-fused/manifest.json"
+      },
+      "manifest": "https://github.com/sonomaserena/astral-bloom/blob/c49456d44232a47af3c5405168947296b741fe3d/workshop/staging/resident-button/manifest.json",
+      "suite": "button",
+      "suite_source": "https://github.com/sonomaserena/astral-bloom/blob/c49456d44232a47af3c5405168947296b741fe3d/workshop/staging/resident-button/spec.json",
+      "part_sha256": {
+        "wings.glb": "6b6c1558ee1be5b5cbfffdb6779fd2f5d26423dfa58a00b9dc759652f8d3f03e"
+      },
+      "measurement_kind": "replayed_exact_match",
+      "measurement_source": "https://github.com/sonomaserena/astral-bloom/blob/c49456d44232a47af3c5405168947296b741fe3d/workshop/staging/resident-button/manifest.json",
+      "motion_count": 22,
+      "transition_count": 7,
+      "sample_count": 24,
+      "measured_quality": "pass",
+      "flight": {
+        "stretched": 1,
+        "crushed": 0,
+        "attachments": {
+          "wing.L": {
+            "root_gap": 0.0183,
+            "clipping": 6,
+            "deepest": 0.0423,
+            "reach_beak": 0.7931,
+            "reach_clutch": 0.7042
+          },
+          "wing.R": {
+            "root_gap": 0.013,
+            "clipping": 5,
+            "deepest": 0.0389,
+            "reach_beak": 0.793,
+            "reach_clutch": 0.7037
+          }
+        }
+      },
+      "decision": "Use attached procedural wings and staged wraps while preserving named joints and prop sockets.",
+      "evidence": "https://github.com/sonomaserena/astral-bloom/blob/c49456d44232a47af3c5405168947296b741fe3d/workshop/staging/resident-button/ARTICULATION-RUN-3.md",
+      "counterexample": "Fused tuned spread at 1.3 radians stretched 538 edges.",
+      "transfer_condition": "Full intended wing range, side visibility, root attachment and held-prop clearance all matter."
+    }
+  ]
+}
