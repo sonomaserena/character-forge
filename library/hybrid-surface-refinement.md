@@ -2,6 +2,8 @@
 
 Status: proposed bounded continuation of the owner-approved hybrid roadmap, isolated feasibility only. No production approval. Preserve CF-04 and CF-05A candidates as immutable controls.
 
+**Executed 2026-11-29; see [hybrid-surface-refinement/README.md](hybrid-surface-refinement/README.md).** C3 (`851aae67…`, 10,000 triangles) passes the pinned suite, 24/24 and 7/7, in report `cbaf347f…`. Worst torn falls from 22 to 5, the wrist proxies go from 15 to 0, rest intersections from 2 to 0, glasses penetration from 86 to 33 and tea from 46 to 1. The silhouette is unchanged. Raw source normals (C1) smeared the face, so the one bounded correction (C1b) blends them. The face is not recovered. Owner review is pending.
+
 ## Inputs
 CharacterForge baseline 74a9ddaabfabfe41e771b2dea24699a501bab31f. Candidate B: library/hybrid-master-body/B-body.glb, SHA-256 f6cf6b8f63e5ecf9518ed1b9dd819f32b49815846de3c07dff422a8982bdb030. Read its README, B-build-record.json, and library/evidence/hybrid-master-body-2026-11-29.json. Use the exact untextured Meshy source and approved CF-01-P pinned in library/hybrid-master-body-experiment.md; use the textured export only as a visual reference if needed. Pinned read-only client suite at Astral Bloom 4ef6a3095f365208345fa358f4ac4c450b7a6ae8.
 

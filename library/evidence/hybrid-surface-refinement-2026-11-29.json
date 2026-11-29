@@ -1,0 +1,3712 @@
+{
+ "client": {
+  "read_only": true,
+  "repository": "sonomaserena/astral-bloom",
+  "suite_revision": "4ef6a3095f365208345fa358f4ac4c450b7a6ae8"
+ },
+ "evidence_id": "cf05b-hybrid-surface-refinement-2026-11-29",
+ "generator": {
+  "library/hybrid_master_body.py": "552c7bfc3f7ad8aa75aa3d3e620ac36b6bc1f35a8828f029c24420624e52df0b",
+  "library/hybrid_master_body_eval.py": "f3adeb2b35b267fc40fd7caa17c769164540c1bbed392c5b02cae5f27218717b",
+  "library/hybrid_surface_refinement.py": "883378950994ea3fbebaa0f02cac42cfccc3a8040aadb336e45b17d684fe5ddb",
+  "library/render.py": "06fe7d1e1d3ae5a691c5cab4fdaceb305480d25b9212e96c0ad85488784f81a9"
+ },
+ "normals": {
+  "ambiguous_vertices": 0,
+  "angle_B_recomputed_vs_source_deg": {
+   "max": 151.8221522107105,
+   "mean": 4.343577216657516,
+   "over_45": 55,
+   "p95": 14.143828367321643
+  },
+  "correspondence": "candidate vertex i is source vertex used[i]; positions identical by construction",
+  "distinct_positions": 67684,
+  "source_positions": 67684,
+  "transform": "uniform scale 0.89338 and floor translation: normals unchanged, renormalized"
+ },
+ "parameters": {
+  "armpit": {
+   "centres": [
+    [
+     0.2,
+     0.814,
+     0.02
+    ],
+    [
+     -0.2,
+     0.814,
+     0.02
+    ]
+   ],
+   "falloff": "(1 - r/R)^2",
+   "max_passes": 10,
+   "operator": "uniform Laplacian (one-ring mean), Jacobi, both sides in the same pass",
+   "radius": 0.035,
+   "step": 0.1,
+   "stop": "first pass after which the whole surface has no intersecting triangle pair"
+  },
+  "articulation": {
+   "elbow_blend_in_tube_radii": 1.0,
+   "wrist_blend_in_tube_radii": 0.65
+  },
+  "base": "CF-05A PARAMS[B]"
+ },
+ "production_approved": false,
+ "question": "Can B be refined in shading, rest intersections and forearm articulation without new failures, worse penetration or silhouette loss?",
+ "renders": {
+  "armpit-closeup.png": "b7c9ab55e8dd555e6b5d75832535b1108235e03bc8f38b99f47f4911ebc4d4a0",
+  "head-shading.png": "2804958d55c38eb2df8cf9eb2d3bb3caa49a8c85faf7a58b97f2d9b093eccaa7",
+  "joint-closeups-B-vs-C3.png": "62ab5524c6ac55d720fae337dfa23d5386d1a28e4ec18970455dd03609ea6a7e",
+  "phone-scale.png": "015b02136b2b906602dd9396654eec96a52501e1a7a51ff6192e5bd3c2dbb9c0",
+  "rest-source-B-C1-C3.png": "2b83a4ad794efb0accf8935783dea0f5fdc24763d15523db0d50d043dccd62f8"
+ },
+ "schema_version": 1,
+ "silhouette_iou": {
+  "B": {
+   "back": {
+    "iou_vs_CF-01-P": 0.9741,
+    "iou_vs_meshy_source": 0.9963
+   },
+   "front": {
+    "iou_vs_CF-01-P": 0.9678,
+    "iou_vs_meshy_source": 0.9962
+   },
+   "profile": {
+    "iou_vs_CF-01-P": 0.9707,
+    "iou_vs_meshy_source": 0.9974
+   }
+  },
+  "C1": {
+   "back": {
+    "iou_vs_CF-01-P": 0.9741,
+    "iou_vs_meshy_source": 0.9963
+   },
+   "front": {
+    "iou_vs_CF-01-P": 0.9678,
+    "iou_vs_meshy_source": 0.9962
+   },
+   "profile": {
+    "iou_vs_CF-01-P": 0.9707,
+    "iou_vs_meshy_source": 0.9974
+   }
+  },
+  "C1b": {
+   "back": {
+    "iou_vs_CF-01-P": 0.9741,
+    "iou_vs_meshy_source": 0.9963
+   },
+   "front": {
+    "iou_vs_CF-01-P": 0.9678,
+    "iou_vs_meshy_source": 0.9962
+   },
+   "profile": {
+    "iou_vs_CF-01-P": 0.9707,
+    "iou_vs_meshy_source": 0.9974
+   }
+  },
+  "C2": {
+   "back": {
+    "iou_vs_CF-01-P": 0.9741,
+    "iou_vs_meshy_source": 0.9963
+   },
+   "front": {
+    "iou_vs_CF-01-P": 0.9678,
+    "iou_vs_meshy_source": 0.9962
+   },
+   "profile": {
+    "iou_vs_CF-01-P": 0.9707,
+    "iou_vs_meshy_source": 0.9974
+   }
+  },
+  "C3": {
+   "back": {
+    "iou_vs_CF-01-P": 0.9741,
+    "iou_vs_meshy_source": 0.9963
+   },
+   "front": {
+    "iou_vs_CF-01-P": 0.9678,
+    "iou_vs_meshy_source": 0.9962
+   },
+   "profile": {
+    "iou_vs_CF-01-P": 0.9707,
+    "iou_vs_meshy_source": 0.9974
+   }
+  }
+ },
+ "source": {
+  "path": "workshop/staging/felt-doll-master/felt-doll-master-untextured.glb",
+  "repository": "sonomaserena/astral-bloom",
+  "revision": "363728d90e2acae2f17d35a534fc8fa5656eb6f9",
+  "sha256": "86c802741d18e18514d82b2d30479b694388254aee892f0bea02c304552f39a0"
+ },
+ "stages": {
+  "C1": {
+   "hashes": {
+    "bind_plan_sha256": "cfeabbd64484861e522c1b070bba4aca3b6d397a4fc64feb4b983dce0b4bca69",
+    "body-unrigged.glb": "51dcd204b4444b3f7751442baa56e29bd0be64ecbfceff667a05b5a1ac2c7c95",
+    "body.glb": "a282dc1da8395be6a4c95554064ad87115c6a09dbc083a7f8154a46f032cd1dd",
+    "bytes": 365372
+   },
+   "identical_to_B": {
+    "JOINTS_0": true,
+    "NORMAL": false,
+    "POSITION": true,
+    "WEIGHTS_0": true,
+    "indices": true,
+    "skeleton_nodes_and_inverse_binds": true
+   },
+   "joint_collapse_proxy": {
+    "elbow in looking over her glasses": {
+     "min_ratio": 0.7113809658954892,
+     "p5_ratio": 0.7732917698637752
+    },
+    "elbow in raising a teacup": {
+     "min_ratio": 0.7732908634304565,
+     "p5_ratio": 0.8181355755423225
+    },
+    "hip in sit on bench": {
+     "min_ratio": 0.784135777969873,
+     "p5_ratio": 0.7903425856880145
+    },
+    "knee in sit on bench": {
+     "min_ratio": 0.7761454897370278,
+     "p5_ratio": 0.7937981141868511
+    },
+    "shoulder in wave": {
+     "min_ratio": 0.7743254722536964,
+     "p5_ratio": 0.8612039663834808
+    },
+    "wrist in proxy: wrist flex": {
+     "min_ratio": 0.8484440358093551,
+     "p5_ratio": 0.9401537692236327
+    },
+    "wrist in proxy: wrist twist": {
+     "min_ratio": 0.9010784938453545,
+     "p5_ratio": 0.9043958829664872
+    }
+   },
+   "local_predicates_equal_workshop_motion_counts": true,
+   "local_suite": {
+    "arm forward (shoulder)": [
+     0,
+     1
+    ],
+    "arm raise (shoulder)": [
+     0,
+     0
+    ],
+    "arm to body (shoulder)": [
+     0,
+     0
+    ],
+    "elbow bend": [
+     0,
+     2
+    ],
+    "head nod": [
+     1,
+     0
+    ],
+    "head tilt": [
+     0,
+     0
+    ],
+    "head turn": [
+     3,
+     0
+    ],
+    "hip back": [
+     0,
+     0
+    ],
+    "hip forward": [
+     0,
+     0
+    ],
+    "hip out": [
+     0,
+     0
+    ],
+    "knee bend": [
+     0,
+     0
+    ],
+    "knitting": [
+     1,
+     2
+    ],
+    "laughing, hands to chest": [
+     3,
+     2
+    ],
+    "lift rod (both hands)": [
+     0,
+     0
+    ],
+    "looking over her glasses": [
+     22,
+     4
+    ],
+    "peering through the telescope": [
+     3,
+     8
+    ],
+    "raising a teacup": [
+     7,
+     1
+    ],
+    "rest -> knitting step 1/3": [
+     0,
+     0
+    ],
+    "rest -> knitting step 2/3": [
+     0,
+     0
+    ],
+    "rest -> knitting step 3/3": [
+     1,
+     2
+    ],
+    "rest -> raising a teacup step 1/3": [
+     0,
+     0
+    ],
+    "rest -> raising a teacup step 2/3": [
+     0,
+     1
+    ],
+    "rest -> raising a teacup step 3/3": [
+     7,
+     1
+    ],
+    "rest -> sit on bench step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sit on bench step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sit on bench step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sit on bench step 4/4": [
+     1,
+     5
+    ],
+    "rest -> sitting at her chair step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sitting at her chair step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sitting at her chair step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sitting at her chair step 4/4": [
+     1,
+     5
+    ],
+    "rest -> walk step step 1/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 2/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 3/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 1/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 2/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 3/3": [
+     6,
+     1
+    ],
+    "seated, hands on knees": [
+     1,
+     5
+    ],
+    "sideways glance": [
+     1,
+     0
+    ],
+    "sit on bench": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 1/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 2/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 3/3": [
+     1,
+     5
+    ],
+    "sitting at her chair": [
+     1,
+     5
+    ],
+    "storytelling, finger raised": [
+     1,
+     0
+    ],
+    "walk step": [
+     0,
+     0
+    ],
+    "wave": [
+     6,
+     1
+    ]
+   },
+   "posed_self_intersections": {
+    "knitting": {
+     "examples": [
+      [
+       1366,
+       1614,
+       [
+        -0.27,
+        0.893,
+        0.07
+       ]
+      ],
+      [
+       1446,
+       2154,
+       [
+        -0.233,
+        0.78,
+        0.074
+       ]
+      ],
+      [
+       1772,
+       2154,
+       [
+        -0.222,
+        0.778,
+        0.039
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 54
+    },
+    "laughing, hands to chest": {
+     "examples": [
+      [
+       706,
+       950,
+       [
+        -0.311,
+        0.903,
+        0.035
+       ]
+      ],
+      [
+       706,
+       1213,
+       [
+        -0.311,
+        0.903,
+        0.035
+       ]
+      ],
+      [
+       858,
+       950,
+       [
+        -0.299,
+        0.911,
+        0.043
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 43
+    },
+    "looking over her glasses": {
+     "examples": [
+      [
+       530,
+       730,
+       [
+        -0.347,
+        0.884,
+        -0.005
+       ]
+      ],
+      [
+       530,
+       779,
+       [
+        -0.347,
+        0.884,
+        -0.005
+       ]
+      ],
+      [
+       584,
+       691,
+       [
+        -0.338,
+        0.903,
+        0.002
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 86
+    },
+    "raising a teacup": {
+     "examples": [
+      [
+       706,
+       928,
+       [
+        -0.311,
+        0.914,
+        0.03
+       ]
+      ],
+      [
+       706,
+       1325,
+       [
+        -0.311,
+        0.914,
+        0.03
+       ]
+      ],
+      [
+       858,
+       928,
+       [
+        -0.299,
+        0.923,
+        0.038
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 46
+    },
+    "rest": {
+     "examples": [
+      [
+       2271,
+       2471,
+       [
+        -0.204,
+        0.807,
+        0.026
+       ]
+      ],
+      [
+       7641,
+       7654,
+       [
+        0.198,
+        0.818,
+        0.018
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 2
+    },
+    "seated, hands on knees": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 186
+    },
+    "sit on bench": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 186
+    },
+    "wave": {
+     "examples": [
+      [
+       7641,
+       7654,
+       [
+        0.198,
+        0.818,
+        0.018
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 1
+    }
+   },
+   "posing_equivalence_knitting": 3.647826485320138e-08,
+   "self_intersections_rest": {
+    "examples": [
+     [
+      2271,
+      2471,
+      [
+       -0.204,
+       0.807,
+       0.026
+      ]
+     ],
+     [
+      7641,
+      7654,
+      [
+       0.198,
+       0.818,
+       0.018
+      ]
+     ]
+    ],
+    "intersecting_pairs": 2,
+    "pairs_tested": 3640
+   },
+   "surface_deviation_source_to_candidate_m": {
+    "max": 0.006776639248656474,
+    "mean": 0.0010409212387627184,
+    "p95": 0.0030447543047461964
+   },
+   "topology": {
+    "angles_below_5_deg": 79,
+    "boundary_edges": 0,
+    "components": 1,
+    "duplicate_triangles": 0,
+    "edges": 15000,
+    "euler_characteristic": 2,
+    "inconsistent_winding_edges": 0,
+    "min_angle_deg": 0.46405531892240526,
+    "min_area": 5.029101418536721e-07,
+    "nonmanifold_edges": 0,
+    "signed_volume": 0.30868490344458394,
+    "triangles": 10000,
+    "unused_vertices": 0,
+    "vertices_used": 5002,
+    "zero_area_triangles": 0
+   },
+   "topology_native": {
+    "boundary_edges": 0,
+    "components": 1,
+    "faces": 10000,
+    "nonmanifold_edges": 0,
+    "vertices": 5002,
+    "zero_area_faces": 0
+   },
+   "torn_by_zone": {
+    "head nod": {
+     "neck": 1
+    },
+    "head turn": {
+     "neck": 3
+    },
+    "knitting": {
+     "elbow_r back": 1
+    },
+    "laughing, hands to chest": {
+     "elbow_r back": 3
+    },
+    "looking over her glasses": {
+     "elbow_r back": 22
+    },
+    "peering through the telescope": {
+     "hip_l back": 1,
+     "hip_r back": 2
+    },
+    "proxy: sip from a cup": {
+     "elbow_l back": 5,
+     "elbow_r back": 7
+    },
+    "proxy: wrist flex": {
+     "wrist_l back": 10,
+     "wrist_r back": 4
+    },
+    "proxy: wrist twist": {
+     "wrist_l front": 6,
+     "wrist_r front": 9
+    },
+    "raising a teacup": {
+     "elbow_r back": 7
+    },
+    "seated, hands on knees": {
+     "hip_r back": 1
+    },
+    "sideways glance": {
+     "neck": 1
+    },
+    "sit on bench": {
+     "hip_r back": 1
+    },
+    "sitting at her chair": {
+     "hip_r back": 1
+    },
+    "storytelling, finger raised": {
+     "elbow_r back": 1
+    },
+    "wave": {
+     "elbow_r back": 1,
+     "elbow_r side": 4,
+     "shoulder_r back": 1
+    }
+   },
+   "workshop_replay": {
+    "baseline_report_id": "1eab9badb8b214eb9d06081c01edfea48bc52c3877974b946ae70b027cc3b2c6",
+    "exit_code": 0,
+    "motions": {
+     "arm forward (shoulder)": [
+      0,
+      1,
+      true
+     ],
+     "arm raise (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "arm to body (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "elbow bend": [
+      0,
+      2,
+      true
+     ],
+     "head nod": [
+      1,
+      0,
+      true
+     ],
+     "head tilt": [
+      0,
+      0,
+      true
+     ],
+     "head turn": [
+      3,
+      0,
+      true
+     ],
+     "hip back": [
+      0,
+      0,
+      true
+     ],
+     "hip forward": [
+      0,
+      0,
+      true
+     ],
+     "hip out": [
+      0,
+      0,
+      true
+     ],
+     "knee bend": [
+      0,
+      0,
+      true
+     ],
+     "knitting": [
+      1,
+      2,
+      true
+     ],
+     "laughing, hands to chest": [
+      3,
+      2,
+      true
+     ],
+     "lift rod (both hands)": [
+      0,
+      0,
+      true
+     ],
+     "looking over her glasses": [
+      22,
+      4,
+      true
+     ],
+     "peering through the telescope": [
+      3,
+      8,
+      true
+     ],
+     "raising a teacup": [
+      7,
+      1,
+      true
+     ],
+     "seated, hands on knees": [
+      1,
+      5,
+      true
+     ],
+     "sideways glance": [
+      1,
+      0,
+      true
+     ],
+     "sit on bench": [
+      1,
+      5,
+      true
+     ],
+     "sitting at her chair": [
+      1,
+      5,
+      true
+     ],
+     "storytelling, finger raised": [
+      1,
+      0,
+      true
+     ],
+     "walk step": [
+      0,
+      0,
+      true
+     ],
+     "wave": [
+      6,
+      1,
+      true
+     ]
+    },
+    "newly_failed": [],
+    "report_id": "ebc7cfcc4bae20e2d825ddbdf052c7af2b760fc9eb8855b726f73e79bc4d4531",
+    "same_samples": true,
+    "status": "pass",
+    "structure_checks": [
+     {
+      "check": "triangles within 8000-15000",
+      "detail": 10000,
+      "pass": true
+     },
+     {
+      "check": "rigged with skin weights",
+      "pass": true
+     },
+     {
+      "check": "at least 20 bones",
+      "detail": 24,
+      "pass": true
+     },
+     {
+      "check": "bones rest unrotated (the game animates from identity)",
+      "detail": [],
+      "pass": true
+     },
+     {
+      "check": "no textures or images (the game supplies all colour)",
+      "pass": true
+     },
+     {
+      "check": "no vertex colours",
+      "pass": true
+     },
+     {
+      "check": "file under 2500000 bytes",
+      "detail": 365372,
+      "pass": true
+     },
+     {
+      "check": "face appears to point +Z (confirm on the renders)",
+      "detail": "check: the +Z end sits lower than the -Z end",
+      "pass": false,
+      "warn": true
+     }
+    ],
+    "summary": {
+     "failed_motions": {},
+     "failed_transitions": [],
+     "motions": 24,
+     "ok": true,
+     "steps": 23,
+     "transitions": 7
+    },
+    "transitions": {
+     "rest -> knitting": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       1,
+       2,
+       true
+      ]
+     ],
+     "rest -> raising a teacup": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       7,
+       1,
+       true
+      ]
+     ],
+     "rest -> sit on bench": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> sitting at her chair": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> walk step": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ]
+     ],
+     "rest -> wave": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       6,
+       1,
+       true
+      ]
+     ],
+     "sit on bench -> seated, hands on knees": [
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ]
+    }
+   },
+   "wrist_proxies": {
+    "proxy: sip from a cup": [
+     12,
+     2
+    ],
+    "proxy: wrist deviation": [
+     0,
+     0
+    ],
+    "proxy: wrist extend": [
+     0,
+     2
+    ],
+    "proxy: wrist flex": [
+     14,
+     2
+    ],
+    "proxy: wrist twist": [
+     15,
+     5
+    ]
+   }
+  },
+  "C1b": {
+   "hashes": {
+    "bind_plan_sha256": "cfeabbd64484861e522c1b070bba4aca3b6d397a4fc64feb4b983dce0b4bca69",
+    "body-unrigged.glb": "059bf74c9e50de0971eff6aad63080226df7149d1ccd37bea00d853d6b338193",
+    "body.glb": "43c99253c5a295a2c2b340097e28effc795da6bbbfdabb7d31f92d3d21ecac05",
+    "bytes": 365372
+   },
+   "identical_to_B": {
+    "JOINTS_0": true,
+    "NORMAL": false,
+    "POSITION": true,
+    "WEIGHTS_0": true,
+    "indices": true,
+    "skeleton_nodes_and_inverse_binds": true
+   },
+   "joint_collapse_proxy": {
+    "elbow in looking over her glasses": {
+     "min_ratio": 0.7113809658954892,
+     "p5_ratio": 0.7732917698637752
+    },
+    "elbow in raising a teacup": {
+     "min_ratio": 0.7732908634304565,
+     "p5_ratio": 0.8181355755423225
+    },
+    "hip in sit on bench": {
+     "min_ratio": 0.784135777969873,
+     "p5_ratio": 0.7903425856880145
+    },
+    "knee in sit on bench": {
+     "min_ratio": 0.7761454897370278,
+     "p5_ratio": 0.7937981141868511
+    },
+    "shoulder in wave": {
+     "min_ratio": 0.7743254722536964,
+     "p5_ratio": 0.8612039663834808
+    },
+    "wrist in proxy: wrist flex": {
+     "min_ratio": 0.8484440358093551,
+     "p5_ratio": 0.9401537692236327
+    },
+    "wrist in proxy: wrist twist": {
+     "min_ratio": 0.9010784938453545,
+     "p5_ratio": 0.9043958829664872
+    }
+   },
+   "local_predicates_equal_workshop_motion_counts": true,
+   "local_suite": {
+    "arm forward (shoulder)": [
+     0,
+     1
+    ],
+    "arm raise (shoulder)": [
+     0,
+     0
+    ],
+    "arm to body (shoulder)": [
+     0,
+     0
+    ],
+    "elbow bend": [
+     0,
+     2
+    ],
+    "head nod": [
+     1,
+     0
+    ],
+    "head tilt": [
+     0,
+     0
+    ],
+    "head turn": [
+     3,
+     0
+    ],
+    "hip back": [
+     0,
+     0
+    ],
+    "hip forward": [
+     0,
+     0
+    ],
+    "hip out": [
+     0,
+     0
+    ],
+    "knee bend": [
+     0,
+     0
+    ],
+    "knitting": [
+     1,
+     2
+    ],
+    "laughing, hands to chest": [
+     3,
+     2
+    ],
+    "lift rod (both hands)": [
+     0,
+     0
+    ],
+    "looking over her glasses": [
+     22,
+     4
+    ],
+    "peering through the telescope": [
+     3,
+     8
+    ],
+    "raising a teacup": [
+     7,
+     1
+    ],
+    "rest -> knitting step 1/3": [
+     0,
+     0
+    ],
+    "rest -> knitting step 2/3": [
+     0,
+     0
+    ],
+    "rest -> knitting step 3/3": [
+     1,
+     2
+    ],
+    "rest -> raising a teacup step 1/3": [
+     0,
+     0
+    ],
+    "rest -> raising a teacup step 2/3": [
+     0,
+     1
+    ],
+    "rest -> raising a teacup step 3/3": [
+     7,
+     1
+    ],
+    "rest -> sit on bench step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sit on bench step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sit on bench step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sit on bench step 4/4": [
+     1,
+     5
+    ],
+    "rest -> sitting at her chair step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sitting at her chair step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sitting at her chair step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sitting at her chair step 4/4": [
+     1,
+     5
+    ],
+    "rest -> walk step step 1/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 2/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 3/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 1/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 2/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 3/3": [
+     6,
+     1
+    ],
+    "seated, hands on knees": [
+     1,
+     5
+    ],
+    "sideways glance": [
+     1,
+     0
+    ],
+    "sit on bench": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 1/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 2/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 3/3": [
+     1,
+     5
+    ],
+    "sitting at her chair": [
+     1,
+     5
+    ],
+    "storytelling, finger raised": [
+     1,
+     0
+    ],
+    "walk step": [
+     0,
+     0
+    ],
+    "wave": [
+     6,
+     1
+    ]
+   },
+   "normal_blend": {
+    "band_deg": [
+     10.0,
+     30.0
+    ],
+    "rule": "N = normalize((1 - t) N_source + t N_reduced), t = smoothstep(10, 30, angle between them)",
+    "vertices_blended": 374,
+    "vertices_fully_reduced": 99,
+    "why": "raw source normals (C1) keep engraved eye, brow and mouth grooves the 10k geometry no longer has, which smears the face; this is the one bounded correction of that diagnosed regression"
+   },
+   "posed_self_intersections": {
+    "knitting": {
+     "examples": [
+      [
+       1366,
+       1614,
+       [
+        -0.27,
+        0.893,
+        0.07
+       ]
+      ],
+      [
+       1446,
+       2154,
+       [
+        -0.233,
+        0.78,
+        0.074
+       ]
+      ],
+      [
+       1772,
+       2154,
+       [
+        -0.222,
+        0.778,
+        0.039
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 54
+    },
+    "laughing, hands to chest": {
+     "examples": [
+      [
+       706,
+       950,
+       [
+        -0.311,
+        0.903,
+        0.035
+       ]
+      ],
+      [
+       706,
+       1213,
+       [
+        -0.311,
+        0.903,
+        0.035
+       ]
+      ],
+      [
+       858,
+       950,
+       [
+        -0.299,
+        0.911,
+        0.043
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 43
+    },
+    "looking over her glasses": {
+     "examples": [
+      [
+       530,
+       730,
+       [
+        -0.347,
+        0.884,
+        -0.005
+       ]
+      ],
+      [
+       530,
+       779,
+       [
+        -0.347,
+        0.884,
+        -0.005
+       ]
+      ],
+      [
+       584,
+       691,
+       [
+        -0.338,
+        0.903,
+        0.002
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 86
+    },
+    "raising a teacup": {
+     "examples": [
+      [
+       706,
+       928,
+       [
+        -0.311,
+        0.914,
+        0.03
+       ]
+      ],
+      [
+       706,
+       1325,
+       [
+        -0.311,
+        0.914,
+        0.03
+       ]
+      ],
+      [
+       858,
+       928,
+       [
+        -0.299,
+        0.923,
+        0.038
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 46
+    },
+    "rest": {
+     "examples": [
+      [
+       2271,
+       2471,
+       [
+        -0.204,
+        0.807,
+        0.026
+       ]
+      ],
+      [
+       7641,
+       7654,
+       [
+        0.198,
+        0.818,
+        0.018
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 2
+    },
+    "seated, hands on knees": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 186
+    },
+    "sit on bench": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 186
+    },
+    "wave": {
+     "examples": [
+      [
+       7641,
+       7654,
+       [
+        0.198,
+        0.818,
+        0.018
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 1
+    }
+   },
+   "posing_equivalence_knitting": 3.647826485320138e-08,
+   "self_intersections_rest": {
+    "examples": [
+     [
+      2271,
+      2471,
+      [
+       -0.204,
+       0.807,
+       0.026
+      ]
+     ],
+     [
+      7641,
+      7654,
+      [
+       0.198,
+       0.818,
+       0.018
+      ]
+     ]
+    ],
+    "intersecting_pairs": 2,
+    "pairs_tested": 3640
+   },
+   "surface_deviation_source_to_candidate_m": {
+    "max": 0.006776639248656474,
+    "mean": 0.0010409212387627184,
+    "p95": 0.0030447543047461964
+   },
+   "topology": {
+    "angles_below_5_deg": 79,
+    "boundary_edges": 0,
+    "components": 1,
+    "duplicate_triangles": 0,
+    "edges": 15000,
+    "euler_characteristic": 2,
+    "inconsistent_winding_edges": 0,
+    "min_angle_deg": 0.46405531892240526,
+    "min_area": 5.029101418536721e-07,
+    "nonmanifold_edges": 0,
+    "signed_volume": 0.30868490344458394,
+    "triangles": 10000,
+    "unused_vertices": 0,
+    "vertices_used": 5002,
+    "zero_area_triangles": 0
+   },
+   "topology_native": {
+    "boundary_edges": 0,
+    "components": 1,
+    "faces": 10000,
+    "nonmanifold_edges": 0,
+    "vertices": 5002,
+    "zero_area_faces": 0
+   },
+   "torn_by_zone": {
+    "head nod": {
+     "neck": 1
+    },
+    "head turn": {
+     "neck": 3
+    },
+    "knitting": {
+     "elbow_r back": 1
+    },
+    "laughing, hands to chest": {
+     "elbow_r back": 3
+    },
+    "looking over her glasses": {
+     "elbow_r back": 22
+    },
+    "peering through the telescope": {
+     "hip_l back": 1,
+     "hip_r back": 2
+    },
+    "proxy: sip from a cup": {
+     "elbow_l back": 5,
+     "elbow_r back": 7
+    },
+    "proxy: wrist flex": {
+     "wrist_l back": 10,
+     "wrist_r back": 4
+    },
+    "proxy: wrist twist": {
+     "wrist_l front": 6,
+     "wrist_r front": 9
+    },
+    "raising a teacup": {
+     "elbow_r back": 7
+    },
+    "seated, hands on knees": {
+     "hip_r back": 1
+    },
+    "sideways glance": {
+     "neck": 1
+    },
+    "sit on bench": {
+     "hip_r back": 1
+    },
+    "sitting at her chair": {
+     "hip_r back": 1
+    },
+    "storytelling, finger raised": {
+     "elbow_r back": 1
+    },
+    "wave": {
+     "elbow_r back": 1,
+     "elbow_r side": 4,
+     "shoulder_r back": 1
+    }
+   },
+   "workshop_replay": {
+    "baseline_report_id": "1eab9badb8b214eb9d06081c01edfea48bc52c3877974b946ae70b027cc3b2c6",
+    "exit_code": 0,
+    "motions": {
+     "arm forward (shoulder)": [
+      0,
+      1,
+      true
+     ],
+     "arm raise (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "arm to body (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "elbow bend": [
+      0,
+      2,
+      true
+     ],
+     "head nod": [
+      1,
+      0,
+      true
+     ],
+     "head tilt": [
+      0,
+      0,
+      true
+     ],
+     "head turn": [
+      3,
+      0,
+      true
+     ],
+     "hip back": [
+      0,
+      0,
+      true
+     ],
+     "hip forward": [
+      0,
+      0,
+      true
+     ],
+     "hip out": [
+      0,
+      0,
+      true
+     ],
+     "knee bend": [
+      0,
+      0,
+      true
+     ],
+     "knitting": [
+      1,
+      2,
+      true
+     ],
+     "laughing, hands to chest": [
+      3,
+      2,
+      true
+     ],
+     "lift rod (both hands)": [
+      0,
+      0,
+      true
+     ],
+     "looking over her glasses": [
+      22,
+      4,
+      true
+     ],
+     "peering through the telescope": [
+      3,
+      8,
+      true
+     ],
+     "raising a teacup": [
+      7,
+      1,
+      true
+     ],
+     "seated, hands on knees": [
+      1,
+      5,
+      true
+     ],
+     "sideways glance": [
+      1,
+      0,
+      true
+     ],
+     "sit on bench": [
+      1,
+      5,
+      true
+     ],
+     "sitting at her chair": [
+      1,
+      5,
+      true
+     ],
+     "storytelling, finger raised": [
+      1,
+      0,
+      true
+     ],
+     "walk step": [
+      0,
+      0,
+      true
+     ],
+     "wave": [
+      6,
+      1,
+      true
+     ]
+    },
+    "newly_failed": [],
+    "report_id": "4376dd4d827c60d53a8abd6a20fe08287771620cef09add9b16625b0b9041c79",
+    "same_samples": true,
+    "status": "pass",
+    "structure_checks": [
+     {
+      "check": "triangles within 8000-15000",
+      "detail": 10000,
+      "pass": true
+     },
+     {
+      "check": "rigged with skin weights",
+      "pass": true
+     },
+     {
+      "check": "at least 20 bones",
+      "detail": 24,
+      "pass": true
+     },
+     {
+      "check": "bones rest unrotated (the game animates from identity)",
+      "detail": [],
+      "pass": true
+     },
+     {
+      "check": "no textures or images (the game supplies all colour)",
+      "pass": true
+     },
+     {
+      "check": "no vertex colours",
+      "pass": true
+     },
+     {
+      "check": "file under 2500000 bytes",
+      "detail": 365372,
+      "pass": true
+     },
+     {
+      "check": "face appears to point +Z (confirm on the renders)",
+      "detail": "check: the +Z end sits lower than the -Z end",
+      "pass": false,
+      "warn": true
+     }
+    ],
+    "summary": {
+     "failed_motions": {},
+     "failed_transitions": [],
+     "motions": 24,
+     "ok": true,
+     "steps": 23,
+     "transitions": 7
+    },
+    "transitions": {
+     "rest -> knitting": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       1,
+       2,
+       true
+      ]
+     ],
+     "rest -> raising a teacup": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       7,
+       1,
+       true
+      ]
+     ],
+     "rest -> sit on bench": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> sitting at her chair": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> walk step": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ]
+     ],
+     "rest -> wave": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       6,
+       1,
+       true
+      ]
+     ],
+     "sit on bench -> seated, hands on knees": [
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ]
+    }
+   },
+   "wrist_proxies": {
+    "proxy: sip from a cup": [
+     12,
+     2
+    ],
+    "proxy: wrist deviation": [
+     0,
+     0
+    ],
+    "proxy: wrist extend": [
+     0,
+     2
+    ],
+    "proxy: wrist flex": [
+     14,
+     2
+    ],
+    "proxy: wrist twist": [
+     15,
+     5
+    ]
+   }
+  },
+  "C2": {
+   "armpit_relaxation": {
+    "candidate_vertices": 16,
+    "max_displacement_m": 0.0016214685436329653,
+    "moved_ids": [
+     934,
+     935,
+     1183,
+     1198,
+     1232,
+     1244,
+     1254,
+     1279,
+     1302,
+     3799,
+     3820,
+     3822,
+     3856,
+     3881,
+     3905,
+     3923
+    ],
+    "moved_vertices": 16,
+    "normals_rotated": 39,
+    "p95_displacement_m": 0.0015227810020470866,
+    "passes": 3,
+    "per_side_moved": {
+     "left (+x)": 7,
+     "right (-x)": 9
+    }
+   },
+   "hashes": {
+    "bind_plan_sha256": "cfeabbd64484861e522c1b070bba4aca3b6d397a4fc64feb4b983dce0b4bca69",
+    "body-unrigged.glb": "ccb8f17a8dbdb40f1d3be78894cf8117c08718b354899700303f2848895a8dbf",
+    "body.glb": "bd08e15a70648e7dd1ee262f3558a78d2232cea99d05e265202ff3dd9d02052d",
+    "bytes": 365372
+   },
+   "identical_to_B": {
+    "JOINTS_0": true,
+    "NORMAL": false,
+    "POSITION": false,
+    "WEIGHTS_0": true,
+    "indices": true,
+    "skeleton_nodes_and_inverse_binds": true
+   },
+   "joint_collapse_proxy": {
+    "elbow in looking over her glasses": {
+     "min_ratio": 0.7113809658954892,
+     "p5_ratio": 0.7732917698637752
+    },
+    "elbow in raising a teacup": {
+     "min_ratio": 0.7732908634304565,
+     "p5_ratio": 0.8181355755423225
+    },
+    "hip in sit on bench": {
+     "min_ratio": 0.784135777969873,
+     "p5_ratio": 0.7903425856880145
+    },
+    "knee in sit on bench": {
+     "min_ratio": 0.7761454897370278,
+     "p5_ratio": 0.7937981141868511
+    },
+    "shoulder in wave": {
+     "min_ratio": 0.7743254722536964,
+     "p5_ratio": 0.8612039663834808
+    },
+    "wrist in proxy: wrist flex": {
+     "min_ratio": 0.8484440358093551,
+     "p5_ratio": 0.9401537692236327
+    },
+    "wrist in proxy: wrist twist": {
+     "min_ratio": 0.9010784938453545,
+     "p5_ratio": 0.9043958829664872
+    }
+   },
+   "local_predicates_equal_workshop_motion_counts": true,
+   "local_suite": {
+    "arm forward (shoulder)": [
+     0,
+     0
+    ],
+    "arm raise (shoulder)": [
+     0,
+     0
+    ],
+    "arm to body (shoulder)": [
+     0,
+     0
+    ],
+    "elbow bend": [
+     0,
+     2
+    ],
+    "head nod": [
+     1,
+     0
+    ],
+    "head tilt": [
+     0,
+     0
+    ],
+    "head turn": [
+     3,
+     0
+    ],
+    "hip back": [
+     0,
+     0
+    ],
+    "hip forward": [
+     0,
+     0
+    ],
+    "hip out": [
+     0,
+     0
+    ],
+    "knee bend": [
+     0,
+     0
+    ],
+    "knitting": [
+     1,
+     2
+    ],
+    "laughing, hands to chest": [
+     3,
+     2
+    ],
+    "lift rod (both hands)": [
+     0,
+     0
+    ],
+    "looking over her glasses": [
+     22,
+     4
+    ],
+    "peering through the telescope": [
+     3,
+     9
+    ],
+    "raising a teacup": [
+     7,
+     1
+    ],
+    "rest -> knitting step 1/3": [
+     0,
+     0
+    ],
+    "rest -> knitting step 2/3": [
+     0,
+     0
+    ],
+    "rest -> knitting step 3/3": [
+     1,
+     2
+    ],
+    "rest -> raising a teacup step 1/3": [
+     0,
+     0
+    ],
+    "rest -> raising a teacup step 2/3": [
+     0,
+     1
+    ],
+    "rest -> raising a teacup step 3/3": [
+     7,
+     1
+    ],
+    "rest -> sit on bench step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sit on bench step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sit on bench step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sit on bench step 4/4": [
+     1,
+     5
+    ],
+    "rest -> sitting at her chair step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sitting at her chair step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sitting at her chair step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sitting at her chair step 4/4": [
+     1,
+     5
+    ],
+    "rest -> walk step step 1/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 2/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 3/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 1/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 2/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 3/3": [
+     6,
+     1
+    ],
+    "seated, hands on knees": [
+     1,
+     5
+    ],
+    "sideways glance": [
+     1,
+     0
+    ],
+    "sit on bench": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 1/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 2/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 3/3": [
+     1,
+     5
+    ],
+    "sitting at her chair": [
+     1,
+     5
+    ],
+    "storytelling, finger raised": [
+     1,
+     0
+    ],
+    "walk step": [
+     0,
+     0
+    ],
+    "wave": [
+     6,
+     1
+    ]
+   },
+   "posed_self_intersections": {
+    "knitting": {
+     "examples": [
+      [
+       1366,
+       1614,
+       [
+        -0.27,
+        0.893,
+        0.07
+       ]
+      ],
+      [
+       1446,
+       2154,
+       [
+        -0.233,
+        0.78,
+        0.074
+       ]
+      ],
+      [
+       1772,
+       2154,
+       [
+        -0.222,
+        0.778,
+        0.039
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 51
+    },
+    "laughing, hands to chest": {
+     "examples": [
+      [
+       706,
+       950,
+       [
+        -0.311,
+        0.903,
+        0.035
+       ]
+      ],
+      [
+       706,
+       1213,
+       [
+        -0.311,
+        0.903,
+        0.035
+       ]
+      ],
+      [
+       858,
+       950,
+       [
+        -0.299,
+        0.911,
+        0.043
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 42
+    },
+    "looking over her glasses": {
+     "examples": [
+      [
+       530,
+       730,
+       [
+        -0.347,
+        0.884,
+        -0.005
+       ]
+      ],
+      [
+       530,
+       779,
+       [
+        -0.347,
+        0.884,
+        -0.005
+       ]
+      ],
+      [
+       584,
+       691,
+       [
+        -0.338,
+        0.903,
+        0.002
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 82
+    },
+    "raising a teacup": {
+     "examples": [
+      [
+       706,
+       928,
+       [
+        -0.311,
+        0.914,
+        0.03
+       ]
+      ],
+      [
+       706,
+       1325,
+       [
+        -0.311,
+        0.914,
+        0.03
+       ]
+      ],
+      [
+       858,
+       928,
+       [
+        -0.299,
+        0.923,
+        0.038
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 42
+    },
+    "rest": {
+     "examples": [],
+     "intersecting_triangle_pairs": 0
+    },
+    "seated, hands on knees": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 184
+    },
+    "sit on bench": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 184
+    },
+    "wave": {
+     "examples": [],
+     "intersecting_triangle_pairs": 0
+    }
+   },
+   "posing_equivalence_knitting": 3.647826485320138e-08,
+   "self_intersections_rest": {
+    "examples": [],
+    "intersecting_pairs": 0,
+    "pairs_tested": 3629
+   },
+   "surface_deviation_source_to_candidate_m": {
+    "max": 0.006776639248656474,
+    "mean": 0.00104490682767289,
+    "p95": 0.003051626199320109
+   },
+   "topology": {
+    "angles_below_5_deg": 78,
+    "boundary_edges": 0,
+    "components": 1,
+    "duplicate_triangles": 0,
+    "edges": 15000,
+    "euler_characteristic": 2,
+    "inconsistent_winding_edges": 0,
+    "min_angle_deg": 0.46405531892240526,
+    "min_area": 5.029101418536721e-07,
+    "nonmanifold_edges": 0,
+    "signed_volume": 0.30868492723444824,
+    "triangles": 10000,
+    "unused_vertices": 0,
+    "vertices_used": 5002,
+    "zero_area_triangles": 0
+   },
+   "topology_native": {
+    "boundary_edges": 0,
+    "components": 1,
+    "faces": 10000,
+    "nonmanifold_edges": 0,
+    "vertices": 5002,
+    "zero_area_faces": 0
+   },
+   "torn_by_zone": {
+    "head nod": {
+     "neck": 1
+    },
+    "head turn": {
+     "neck": 3
+    },
+    "knitting": {
+     "elbow_r back": 1
+    },
+    "laughing, hands to chest": {
+     "elbow_r back": 3
+    },
+    "looking over her glasses": {
+     "elbow_r back": 22
+    },
+    "peering through the telescope": {
+     "hip_l back": 1,
+     "hip_r back": 2
+    },
+    "proxy: sip from a cup": {
+     "elbow_l back": 5,
+     "elbow_r back": 7
+    },
+    "proxy: wrist flex": {
+     "wrist_l back": 10,
+     "wrist_r back": 4
+    },
+    "proxy: wrist twist": {
+     "wrist_l front": 6,
+     "wrist_r front": 9
+    },
+    "raising a teacup": {
+     "elbow_r back": 7
+    },
+    "seated, hands on knees": {
+     "hip_r back": 1
+    },
+    "sideways glance": {
+     "neck": 1
+    },
+    "sit on bench": {
+     "hip_r back": 1
+    },
+    "sitting at her chair": {
+     "hip_r back": 1
+    },
+    "storytelling, finger raised": {
+     "elbow_r back": 1
+    },
+    "wave": {
+     "elbow_r back": 1,
+     "elbow_r side": 4,
+     "shoulder_r back": 1
+    }
+   },
+   "workshop_replay": {
+    "baseline_report_id": "1eab9badb8b214eb9d06081c01edfea48bc52c3877974b946ae70b027cc3b2c6",
+    "exit_code": 0,
+    "motions": {
+     "arm forward (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "arm raise (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "arm to body (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "elbow bend": [
+      0,
+      2,
+      true
+     ],
+     "head nod": [
+      1,
+      0,
+      true
+     ],
+     "head tilt": [
+      0,
+      0,
+      true
+     ],
+     "head turn": [
+      3,
+      0,
+      true
+     ],
+     "hip back": [
+      0,
+      0,
+      true
+     ],
+     "hip forward": [
+      0,
+      0,
+      true
+     ],
+     "hip out": [
+      0,
+      0,
+      true
+     ],
+     "knee bend": [
+      0,
+      0,
+      true
+     ],
+     "knitting": [
+      1,
+      2,
+      true
+     ],
+     "laughing, hands to chest": [
+      3,
+      2,
+      true
+     ],
+     "lift rod (both hands)": [
+      0,
+      0,
+      true
+     ],
+     "looking over her glasses": [
+      22,
+      4,
+      true
+     ],
+     "peering through the telescope": [
+      3,
+      9,
+      true
+     ],
+     "raising a teacup": [
+      7,
+      1,
+      true
+     ],
+     "seated, hands on knees": [
+      1,
+      5,
+      true
+     ],
+     "sideways glance": [
+      1,
+      0,
+      true
+     ],
+     "sit on bench": [
+      1,
+      5,
+      true
+     ],
+     "sitting at her chair": [
+      1,
+      5,
+      true
+     ],
+     "storytelling, finger raised": [
+      1,
+      0,
+      true
+     ],
+     "walk step": [
+      0,
+      0,
+      true
+     ],
+     "wave": [
+      6,
+      1,
+      true
+     ]
+    },
+    "newly_failed": [],
+    "report_id": "8daf1325a85d5e7c98c27d08a4cd7f9b8e2e25149e7e1f2dc461ba62cb98c520",
+    "same_samples": true,
+    "status": "pass",
+    "structure_checks": [
+     {
+      "check": "triangles within 8000-15000",
+      "detail": 10000,
+      "pass": true
+     },
+     {
+      "check": "rigged with skin weights",
+      "pass": true
+     },
+     {
+      "check": "at least 20 bones",
+      "detail": 24,
+      "pass": true
+     },
+     {
+      "check": "bones rest unrotated (the game animates from identity)",
+      "detail": [],
+      "pass": true
+     },
+     {
+      "check": "no textures or images (the game supplies all colour)",
+      "pass": true
+     },
+     {
+      "check": "no vertex colours",
+      "pass": true
+     },
+     {
+      "check": "file under 2500000 bytes",
+      "detail": 365372,
+      "pass": true
+     },
+     {
+      "check": "face appears to point +Z (confirm on the renders)",
+      "detail": "check: the +Z end sits lower than the -Z end",
+      "pass": false,
+      "warn": true
+     }
+    ],
+    "summary": {
+     "failed_motions": {},
+     "failed_transitions": [],
+     "motions": 24,
+     "ok": true,
+     "steps": 23,
+     "transitions": 7
+    },
+    "transitions": {
+     "rest -> knitting": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       1,
+       2,
+       true
+      ]
+     ],
+     "rest -> raising a teacup": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       7,
+       1,
+       true
+      ]
+     ],
+     "rest -> sit on bench": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> sitting at her chair": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> walk step": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ]
+     ],
+     "rest -> wave": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       6,
+       1,
+       true
+      ]
+     ],
+     "sit on bench -> seated, hands on knees": [
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ]
+    }
+   },
+   "wrist_proxies": {
+    "proxy: sip from a cup": [
+     12,
+     2
+    ],
+    "proxy: wrist deviation": [
+     0,
+     0
+    ],
+    "proxy: wrist extend": [
+     0,
+     2
+    ],
+    "proxy: wrist flex": [
+     14,
+     2
+    ],
+    "proxy: wrist twist": [
+     15,
+     5
+    ]
+   }
+  },
+  "C3": {
+   "hashes": {
+    "bind_plan_sha256": "2de2fa6d21a53077fcea7301866e8f475238a8a9b62c787551b67f5dbb98b96e",
+    "body-unrigged.glb": "ccb8f17a8dbdb40f1d3be78894cf8117c08718b354899700303f2848895a8dbf",
+    "body.glb": "851aae678e54837c40abf62a04cfee7eb17960121bdd9b201ea4a075acbb6c0d",
+    "bytes": 365372
+   },
+   "identical_to_B": {
+    "JOINTS_0": false,
+    "NORMAL": false,
+    "POSITION": false,
+    "WEIGHTS_0": false,
+    "indices": true,
+    "skeleton_nodes_and_inverse_binds": true
+   },
+   "joint_collapse_proxy": {
+    "elbow in looking over her glasses": {
+     "min_ratio": 0.7106059848076229,
+     "p5_ratio": 0.7566606246503563
+    },
+    "elbow in raising a teacup": {
+     "min_ratio": 0.7671761907457517,
+     "p5_ratio": 0.8106621340481506
+    },
+    "hip in sit on bench": {
+     "min_ratio": 0.784135777969873,
+     "p5_ratio": 0.7903425856880145
+    },
+    "knee in sit on bench": {
+     "min_ratio": 0.7761454897370278,
+     "p5_ratio": 0.7937981141868511
+    },
+    "shoulder in wave": {
+     "min_ratio": 0.7614356530969615,
+     "p5_ratio": 0.8610815536162308
+    },
+    "wrist in proxy: wrist flex": {
+     "min_ratio": 0.8365675118074426,
+     "p5_ratio": 0.9374296865887142
+    },
+    "wrist in proxy: wrist twist": {
+     "min_ratio": 0.9008212791724804,
+     "p5_ratio": 0.9034848842546831
+    }
+   },
+   "local_predicates_equal_workshop_motion_counts": true,
+   "local_suite": {
+    "arm forward (shoulder)": [
+     0,
+     0
+    ],
+    "arm raise (shoulder)": [
+     0,
+     0
+    ],
+    "arm to body (shoulder)": [
+     0,
+     0
+    ],
+    "elbow bend": [
+     0,
+     0
+    ],
+    "head nod": [
+     1,
+     0
+    ],
+    "head tilt": [
+     0,
+     0
+    ],
+    "head turn": [
+     3,
+     0
+    ],
+    "hip back": [
+     0,
+     0
+    ],
+    "hip forward": [
+     0,
+     0
+    ],
+    "hip out": [
+     0,
+     0
+    ],
+    "knee bend": [
+     0,
+     0
+    ],
+    "knitting": [
+     0,
+     0
+    ],
+    "laughing, hands to chest": [
+     0,
+     2
+    ],
+    "lift rod (both hands)": [
+     0,
+     0
+    ],
+    "looking over her glasses": [
+     1,
+     1
+    ],
+    "peering through the telescope": [
+     3,
+     7
+    ],
+    "raising a teacup": [
+     0,
+     3
+    ],
+    "rest -> knitting step 1/3": [
+     0,
+     0
+    ],
+    "rest -> knitting step 2/3": [
+     0,
+     1
+    ],
+    "rest -> knitting step 3/3": [
+     0,
+     0
+    ],
+    "rest -> raising a teacup step 1/3": [
+     0,
+     0
+    ],
+    "rest -> raising a teacup step 2/3": [
+     0,
+     0
+    ],
+    "rest -> raising a teacup step 3/3": [
+     0,
+     3
+    ],
+    "rest -> sit on bench step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sit on bench step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sit on bench step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sit on bench step 4/4": [
+     1,
+     5
+    ],
+    "rest -> sitting at her chair step 1/4": [
+     0,
+     0
+    ],
+    "rest -> sitting at her chair step 2/4": [
+     0,
+     1
+    ],
+    "rest -> sitting at her chair step 3/4": [
+     0,
+     2
+    ],
+    "rest -> sitting at her chair step 4/4": [
+     1,
+     5
+    ],
+    "rest -> walk step step 1/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 2/3": [
+     0,
+     0
+    ],
+    "rest -> walk step step 3/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 1/3": [
+     0,
+     0
+    ],
+    "rest -> wave step 2/3": [
+     1,
+     0
+    ],
+    "rest -> wave step 3/3": [
+     5,
+     0
+    ],
+    "seated, hands on knees": [
+     1,
+     5
+    ],
+    "sideways glance": [
+     1,
+     0
+    ],
+    "sit on bench": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 1/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 2/3": [
+     1,
+     5
+    ],
+    "sit on bench -> seated, hands on knees step 3/3": [
+     1,
+     5
+    ],
+    "sitting at her chair": [
+     1,
+     5
+    ],
+    "storytelling, finger raised": [
+     0,
+     1
+    ],
+    "walk step": [
+     0,
+     0
+    ],
+    "wave": [
+     5,
+     0
+    ]
+   },
+   "posed_self_intersections": {
+    "knitting": {
+     "examples": [
+      [
+       1446,
+       2154,
+       [
+        -0.233,
+        0.778,
+        0.072
+       ]
+      ],
+      [
+       1772,
+       2154,
+       [
+        -0.222,
+        0.777,
+        0.039
+       ]
+      ],
+      [
+       1772,
+       2171,
+       [
+        -0.222,
+        0.777,
+        0.039
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 46
+    },
+    "laughing, hands to chest": {
+     "examples": [
+      [
+       1366,
+       1614,
+       [
+        -0.277,
+        0.892,
+        0.056
+       ]
+      ],
+      [
+       1614,
+       1752,
+       [
+        -0.264,
+        0.882,
+        0.06
+       ]
+      ],
+      [
+       7641,
+       7654,
+       [
+        0.198,
+        0.833,
+        0.034
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 3
+    },
+    "looking over her glasses": {
+     "examples": [
+      [
+       706,
+       928,
+       [
+        -0.311,
+        0.906,
+        0.024
+       ]
+      ],
+      [
+       706,
+       1325,
+       [
+        -0.311,
+        0.906,
+        0.024
+       ]
+      ],
+      [
+       858,
+       928,
+       [
+        -0.299,
+        0.916,
+        0.031
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 33
+    },
+    "raising a teacup": {
+     "examples": [
+      [
+       1366,
+       1614,
+       [
+        -0.277,
+        0.907,
+        0.053
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 1
+    },
+    "rest": {
+     "examples": [],
+     "intersecting_triangle_pairs": 0
+    },
+    "seated, hands on knees": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 185
+    },
+    "sit on bench": {
+     "examples": [
+      [
+       1765,
+       1882,
+       [
+        -0.246,
+        0.446,
+        0.161
+       ]
+      ],
+      [
+       1882,
+       1935,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ],
+      [
+       1882,
+       2131,
+       [
+        -0.234,
+        0.454,
+        0.168
+       ]
+      ]
+     ],
+     "intersecting_triangle_pairs": 184
+    },
+    "wave": {
+     "examples": [],
+     "intersecting_triangle_pairs": 0
+    }
+   },
+   "posing_equivalence_knitting": 3.647826485320138e-08,
+   "self_intersections_rest": {
+    "examples": [],
+    "intersecting_pairs": 0,
+    "pairs_tested": 3629
+   },
+   "surface_deviation_source_to_candidate_m": {
+    "max": 0.006776639248656474,
+    "mean": 0.00104490682767289,
+    "p95": 0.003051626199320109
+   },
+   "topology": {
+    "angles_below_5_deg": 78,
+    "boundary_edges": 0,
+    "components": 1,
+    "duplicate_triangles": 0,
+    "edges": 15000,
+    "euler_characteristic": 2,
+    "inconsistent_winding_edges": 0,
+    "min_angle_deg": 0.46405531892240526,
+    "min_area": 5.029101418536721e-07,
+    "nonmanifold_edges": 0,
+    "signed_volume": 0.30868492723444824,
+    "triangles": 10000,
+    "unused_vertices": 0,
+    "vertices_used": 5002,
+    "zero_area_triangles": 0
+   },
+   "topology_native": {
+    "boundary_edges": 0,
+    "components": 1,
+    "faces": 10000,
+    "nonmanifold_edges": 0,
+    "vertices": 5002,
+    "zero_area_faces": 0
+   },
+   "torn_by_zone": {
+    "head nod": {
+     "neck": 1
+    },
+    "head turn": {
+     "neck": 3
+    },
+    "looking over her glasses": {
+     "elbow_r back": 1
+    },
+    "peering through the telescope": {
+     "hip_l back": 1,
+     "hip_r back": 2
+    },
+    "seated, hands on knees": {
+     "hip_r back": 1
+    },
+    "sideways glance": {
+     "neck": 1
+    },
+    "sit on bench": {
+     "hip_r back": 1
+    },
+    "sitting at her chair": {
+     "hip_r back": 1
+    },
+    "wave": {
+     "elbow_r back": 2,
+     "elbow_r side": 2,
+     "shoulder_r back": 1
+    }
+   },
+   "weights_changed": {
+    "bones_touched": [
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "max_row_l1": 0.1643897454417862,
+    "rows": 732
+   },
+   "workshop_replay": {
+    "baseline_report_id": "1eab9badb8b214eb9d06081c01edfea48bc52c3877974b946ae70b027cc3b2c6",
+    "exit_code": 0,
+    "motions": {
+     "arm forward (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "arm raise (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "arm to body (shoulder)": [
+      0,
+      0,
+      true
+     ],
+     "elbow bend": [
+      0,
+      0,
+      true
+     ],
+     "head nod": [
+      1,
+      0,
+      true
+     ],
+     "head tilt": [
+      0,
+      0,
+      true
+     ],
+     "head turn": [
+      3,
+      0,
+      true
+     ],
+     "hip back": [
+      0,
+      0,
+      true
+     ],
+     "hip forward": [
+      0,
+      0,
+      true
+     ],
+     "hip out": [
+      0,
+      0,
+      true
+     ],
+     "knee bend": [
+      0,
+      0,
+      true
+     ],
+     "knitting": [
+      0,
+      0,
+      true
+     ],
+     "laughing, hands to chest": [
+      0,
+      2,
+      true
+     ],
+     "lift rod (both hands)": [
+      0,
+      0,
+      true
+     ],
+     "looking over her glasses": [
+      1,
+      1,
+      true
+     ],
+     "peering through the telescope": [
+      3,
+      7,
+      true
+     ],
+     "raising a teacup": [
+      0,
+      3,
+      true
+     ],
+     "seated, hands on knees": [
+      1,
+      5,
+      true
+     ],
+     "sideways glance": [
+      1,
+      0,
+      true
+     ],
+     "sit on bench": [
+      1,
+      5,
+      true
+     ],
+     "sitting at her chair": [
+      1,
+      5,
+      true
+     ],
+     "storytelling, finger raised": [
+      0,
+      1,
+      true
+     ],
+     "walk step": [
+      0,
+      0,
+      true
+     ],
+     "wave": [
+      5,
+      0,
+      true
+     ]
+    },
+    "newly_failed": [],
+    "report_id": "cbaf347f53d5f37904e94562c9f51686ab96a11514babcf46dab2dd38b5c811d",
+    "same_samples": true,
+    "status": "pass",
+    "structure_checks": [
+     {
+      "check": "triangles within 8000-15000",
+      "detail": 10000,
+      "pass": true
+     },
+     {
+      "check": "rigged with skin weights",
+      "pass": true
+     },
+     {
+      "check": "at least 20 bones",
+      "detail": 24,
+      "pass": true
+     },
+     {
+      "check": "bones rest unrotated (the game animates from identity)",
+      "detail": [],
+      "pass": true
+     },
+     {
+      "check": "no textures or images (the game supplies all colour)",
+      "pass": true
+     },
+     {
+      "check": "no vertex colours",
+      "pass": true
+     },
+     {
+      "check": "file under 2500000 bytes",
+      "detail": 365372,
+      "pass": true
+     },
+     {
+      "check": "face appears to point +Z (confirm on the renders)",
+      "detail": "check: the +Z end sits lower than the -Z end",
+      "pass": false,
+      "warn": true
+     }
+    ],
+    "summary": {
+     "failed_motions": {},
+     "failed_transitions": [],
+     "motions": 24,
+     "ok": true,
+     "steps": 23,
+     "transitions": 7
+    },
+    "transitions": {
+     "rest -> knitting": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ]
+     ],
+     "rest -> raising a teacup": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       3,
+       true
+      ]
+     ],
+     "rest -> sit on bench": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> sitting at her chair": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       1,
+       true
+      ],
+      [
+       0,
+       2,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ],
+     "rest -> walk step": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       0,
+       0,
+       true
+      ]
+     ],
+     "rest -> wave": [
+      [
+       0,
+       0,
+       true
+      ],
+      [
+       1,
+       0,
+       true
+      ],
+      [
+       5,
+       0,
+       true
+      ]
+     ],
+     "sit on bench -> seated, hands on knees": [
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ],
+      [
+       1,
+       5,
+       true
+      ]
+     ]
+    }
+   },
+   "wrist_proxies": {
+    "proxy: sip from a cup": [
+     0,
+     7
+    ],
+    "proxy: wrist deviation": [
+     0,
+     0
+    ],
+    "proxy: wrist extend": [
+     0,
+     0
+    ],
+    "proxy: wrist flex": [
+     0,
+     0
+    ],
+    "proxy: wrist twist": [
+     0,
+     7
+    ]
+   }
+  }
+ },
+ "tests_not_run": [
+  "device or runtime shading",
+  "client felt shader",
+  "held props",
+  "garment fit",
+  "corrective morphs (none authored)"
+ ],
+ "tests_run": [
+  "C1: full pinned suite (24 motions, 7 transitions) via characterforge.candidate; five wrist proxies; topology; rest and posed intersections; collapse proxy",
+  "C1b: full pinned suite (24 motions, 7 transitions) via characterforge.candidate; five wrist proxies; topology; rest and posed intersections; collapse proxy",
+  "C2: full pinned suite (24 motions, 7 transitions) via characterforge.candidate; five wrist proxies; topology; rest and posed intersections; collapse proxy",
+  "C3: full pinned suite (24 motions, 7 transitions) via characterforge.candidate; five wrist proxies; topology; rest and posed intersections; collapse proxy"
+ ],
+ "version": "cf05b-hybrid-surface-refinement-0.1"
+}

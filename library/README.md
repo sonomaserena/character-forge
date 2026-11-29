@@ -4,6 +4,8 @@ Owner-approved direction, 2026-11-29. The library extends the engineering tools 
 
 **Status, 2026-11-29 (CF-04 feasibility milestone).** The owner-approved [CF-01-P reference](references/README.md) is registered and verified. An original parametric [master body and modular clothed prototype](master-body/README.md) pass the pinned Birdsong suite (24 motions, 7 transitions), both bare and dressed. The new opt-in `attach-shells` operation weights detached cuffs and trims without adding torn edges on the CC0 donor ([evidence](evidence/cross-shell-weighting-2026-11-29.json)). All of it is isolated, non-shipping and unapproved.
 
+**Status, 2026-11-29 (CF-05B refinement).** The [refined hybrid body C3](hybrid-surface-refinement/README.md) has smoother shading, clear armpits and wider forearm bands. It passes the pinned suite with a worst of 5 torn edges, and every wrist proxy is clean. It still has no face.
+
 **Status, 2026-11-29 (CF-05A hybrid experiment).** A reduced copy of the owner's Meshy master doll, bound to the client rig, [passes the pinned Birdsong suite](hybrid-master-body/README.md) at 10,000 triangles. It keeps the silhouette but loses the baked face. The experiment is isolated and unapproved.
 
 **Status, 2026-11-29 (second milestone).** All 48 cataloged artifacts were acquired, verified and measured. The results, the donor experiment and the recommended construction route for Mrs. Birdsong are in [acquisition-and-analysis.md](acquisition-and-analysis.md). The [first checkpoint](donor-checkpoint.md) records the earlier blocked attempt.
@@ -25,6 +27,7 @@ Owner-approved direction, 2026-11-29. The library extends the engineering tools 
 | [master_body_eval.py](master_body_eval.py) | Cuff policy study, pinned Workshop replay, per-part equivalence, exposure proxy, renders, reference measurements. |
 | [hybrid_master_body.py](hybrid_master_body.py) | CF-05A: normalize, measure landmarks, reduce (meshoptimizer via a locally built library), weight and bind the Meshy master surface. |
 | [hybrid_master_body_eval.py](hybrid_master_body_eval.py) | CF-05A topology, fidelity, silhouette, replay, transfer comparison, renders and evidence. |
+| [hybrid_surface_refinement.py](hybrid_surface_refinement.py) | CF-05B: staged normals, armpit relaxation and forearm-band refinement of CF-05A candidate B, with evaluation. |
 | [cross_shell_benchmark.py](cross_shell_benchmark.py) | CF-04 A: naive, artist and explicit cross-shell weightings of the donor sleeve on identical geometry, 30 samples. |
 | [render.py](render.py) | Deterministic numpy software renderer for review images. |
 

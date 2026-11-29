@@ -7,7 +7,7 @@ from +X so the character faces image-left (the CF-01-P profile convention),
 rounded felt silhouette reads; it is a review proxy, not the client shader.
 
 Each mesh is (positions Nx3, faces Mx3, rgb) or (positions, faces, per-face Mx3
-colours). Output is an RGB uint8 array; compose with Pillow.
+colours), optionally followed by vertex normals Nx3 (otherwise area-weighted face normals). Output is an RGB uint8 array; compose with Pillow.
 """
 import numpy as np
 
@@ -52,11 +52,14 @@ def render(meshes, view='front', size=(512, 768), bounds=None, background=BACKGR
         if col.ndim == 1:
             col = np.broadcast_to(col, (len(Fc), 3))
         V = np.stack([(P @ r - cx) * scale + W / 2, H / 2 - (P @ u - cy) * scale, P @ f], 1)
-        vn = np.zeros_like(P)
-        n = np.cross(P[Fc[:, 1]] - P[Fc[:, 0]], P[Fc[:, 2]] - P[Fc[:, 0]])
-        for k in range(3):
-            np.add.at(vn, Fc[:, k], n)
-        vn /= np.maximum(np.linalg.norm(vn, axis=1, keepdims=True), 1e-12)
+        if len(m) > 3 and m[3] is not None:  # supplied vertex normals (e.g. the GLB's own NORMAL attribute)
+            vn = np.asarray(m[3], float) / np.maximum(np.linalg.norm(m[3], axis=1, keepdims=True), 1e-12)
+        else:
+            vn = np.zeros_like(P)
+            n = np.cross(P[Fc[:, 1]] - P[Fc[:, 0]], P[Fc[:, 2]] - P[Fc[:, 0]])
+            for k in range(3):
+                np.add.at(vn, Fc[:, k], n)
+            vn /= np.maximum(np.linalg.norm(vn, axis=1, keepdims=True), 1e-12)
         VN = np.stack([vn @ r, vn @ u, vn @ f], 1)
         for fi in range(len(Fc)):
             a, b, c = Fc[fi]
