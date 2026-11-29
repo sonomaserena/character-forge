@@ -2,6 +2,8 @@
 
 Owner-approved direction, 2026-11-29. The library extends the engineering tools on d305acc. It does not replace their contracts or alter Astral Bloom. No Blender installation, Meshy credits, GPU or new dependency is assumed or used. Any assistant with Python 3.10+ can run every command here. Network access is needed only for acquisition.
 
+**Status, 2026-11-29 (CF-04 feasibility milestone).** The owner-approved [CF-01-P reference](references/README.md) is registered and verified. An original parametric [master body and modular clothed prototype](master-body/README.md) pass the pinned Birdsong suite (24 motions, 7 transitions), both bare and dressed. The new opt-in `attach-shells` operation weights detached cuffs and trims without adding torn edges on the CC0 donor ([evidence](evidence/cross-shell-weighting-2026-11-29.json)). All of it is isolated, non-shipping and unapproved.
+
 **Status, 2026-11-29 (second milestone).** All 48 cataloged artifacts were acquired, verified and measured. The results, the donor experiment and the recommended construction route for Mrs. Birdsong are in [acquisition-and-analysis.md](acquisition-and-analysis.md). The [first checkpoint](donor-checkpoint.md) records the earlier blocked attempt.
 
 ## What exists
@@ -17,6 +19,10 @@ Owner-approved direction, 2026-11-29. The library extends the engineering tools 
 | [meshopt.py](meshopt.py) | Pure-Python `EXT_meshopt_compression` decoder for the compressed Mesh2Motion clips. |
 | [assemble.py](assemble.py) | Normalizes any readable glTF into the plain GLB CharacterForge's tools accept, and assembles modular parts into one skinned mesh. |
 | [garment_eval.py](garment_eval.py) | Garment weighting evaluation under explicit poses or sampled clip frames. |
+| [master_body.py](master_body.py) | CF-04 parametric Celestial Folkcraft master body and clothed slot prototype (numpy). |
+| [master_body_eval.py](master_body_eval.py) | Cuff policy study, pinned Workshop replay, per-part equivalence, exposure proxy, renders, reference measurements. |
+| [cross_shell_benchmark.py](cross_shell_benchmark.py) | CF-04 A: naive, artist and explicit cross-shell weightings of the donor sleeve on identical geometry, 30 samples. |
+| [render.py](render.py) | Deterministic numpy software renderer for review images. |
 
 ## Commands
 
@@ -54,4 +60,4 @@ Quaternius serves its free tiers through itch.io's name-your-own-price flow. The
 
 **Done:** acquisition, provenance and license review of every cataloged artifact; deep inspection; skeleton families; role maps; one donor garment experiment with real clips. Real pinned-client replay and the 11 client-isolation tests also ran for the first time (see the report).
 
-**Open:** an original Celestial Folkcraft master body, garment authoring for Mrs. Birdsong, a client replay path for multi-primitive assemblies, cross-component seeding in `transfer-weights`, UV/material tests on a UV-capable sample, visual and device review.
+**Open:** Mrs. Birdsong's own face, hair and outfit identity on the master body; the elbow-fold and socket-crease defects listed in [master-body/README.md](master-body/README.md#defects-and-limits); wrist motions, which the client suite lacks; a client-side multi-primitive replay path (the merged evaluation mesh stands in, with proven per-part equivalence); UV/material tests; visual and device review. Cross-shell seeding now exists as the separate `attach-shells` operation.

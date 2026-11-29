@@ -1,0 +1,1304 @@
+{
+ "attachments": {
+  "hand_grip_l": {
+   "at": [
+    0.5088,
+    0.6212,
+    0.0
+   ],
+   "joint": "LeftHand"
+  },
+  "hand_grip_r": {
+   "at": [
+    -0.5088,
+    0.6212,
+    0.0
+   ],
+   "joint": "RightHand"
+  },
+  "head_top": {
+   "at": [
+    0.0,
+    1.7,
+    0.0
+   ],
+   "joint": "Head"
+  },
+  "headfront": {
+   "at": [
+    0.0,
+    1.115,
+    0.1664
+   ],
+   "joint": "Head"
+  },
+  "note": "glasses, teacup and telescope attachment tests are reserved for the full character"
+ },
+ "body_parts": [
+  {
+   "faces": [
+    0,
+    2808
+   ],
+   "part": "torso",
+   "vertices": [
+    0,
+    1406
+   ]
+  },
+  {
+   "faces": [
+    2808,
+    4608
+   ],
+   "part": "head",
+   "vertices": [
+    1406,
+    2308
+   ]
+  },
+  {
+   "faces": [
+    4608,
+    4824
+   ],
+   "part": "ear_l",
+   "vertices": [
+    2308,
+    2418
+   ]
+  },
+  {
+   "faces": [
+    4824,
+    5040
+   ],
+   "part": "ear_r",
+   "vertices": [
+    2418,
+    2528
+   ]
+  },
+  {
+   "faces": [
+    5040,
+    5180
+   ],
+   "part": "nose",
+   "vertices": [
+    2528,
+    2600
+   ]
+  },
+  {
+   "faces": [
+    5180,
+    6580
+   ],
+   "part": "arm_l",
+   "vertices": [
+    2600,
+    3302
+   ]
+  },
+  {
+   "faces": [
+    6580,
+    6720
+   ],
+   "part": "thumb_l",
+   "vertices": [
+    3302,
+    3374
+   ]
+  },
+  {
+   "faces": [
+    6720,
+    7776
+   ],
+   "part": "leg_l",
+   "vertices": [
+    3374,
+    3904
+   ]
+  },
+  {
+   "faces": [
+    7776,
+    8216
+   ],
+   "part": "foot_l",
+   "vertices": [
+    3904,
+    4126
+   ]
+  },
+  {
+   "faces": [
+    8216,
+    9616
+   ],
+   "part": "arm_r",
+   "vertices": [
+    4126,
+    4828
+   ]
+  },
+  {
+   "faces": [
+    9616,
+    9756
+   ],
+   "part": "thumb_r",
+   "vertices": [
+    4828,
+    4900
+   ]
+  },
+  {
+   "faces": [
+    9756,
+    10812
+   ],
+   "part": "leg_r",
+   "vertices": [
+    4900,
+    5430
+   ]
+  },
+  {
+   "faces": [
+    10812,
+    11252
+   ],
+   "part": "foot_r",
+   "vertices": [
+    5430,
+    5652
+   ]
+  }
+ ],
+ "construction": "ball-socket shells at shoulders and hips (sphere centred on the pivot, rigid to the limb); continuous graded skin along limbs, torso and neck; rigid head, ears, nose, thumbs, feet (toe blend), hair",
+ "counts": {
+  "body_glb_bytes": 411160,
+  "body_triangles": 11252,
+  "clothed_draw_calls": 10,
+  "clothed_eval_glb_bytes": 542824,
+  "clothed_glb_bytes": 551268,
+  "clothed_visible_triangles": 14752
+ },
+ "derived": {
+  "head": {
+   "chin_y": 1.08406,
+   "definition": "head envelope = top of skull to chin on the bare head (no hair), measured on the generated geometry",
+   "depth": 0.65739,
+   "ears_and_nose": "excluded from the envelope; rigid to Head",
+   "envelope": 0.61594,
+   "heads_tall": 2.76,
+   "ratio_applied": 1.04348,
+   "reference_envelope_at_2.88": 0.59028,
+   "target_envelope": 0.61594,
+   "top_y": 1.7,
+   "total_height": 1.7,
+   "width": 0.62713
+  },
+  "joints": {
+   "Head": [
+    0.0,
+    1.115,
+    0.0
+   ],
+   "Hips": [
+    0.0,
+    0.6,
+    0.0
+   ],
+   "LeftArm": [
+    0.18,
+    0.95,
+    0.0
+   ],
+   "LeftFoot": [
+    0.152,
+    0.11,
+    0.0
+   ],
+   "LeftForeArm": [
+    0.32496,
+    0.80504,
+    0.0
+   ],
+   "LeftHand": [
+    0.45577,
+    0.67423,
+    0.0
+   ],
+   "LeftLeg": [
+    0.152,
+    0.292,
+    0.0
+   ],
+   "LeftShoulder": [
+    0.06,
+    0.95,
+    0.0
+   ],
+   "LeftToeBase": [
+    0.152,
+    0.04,
+    0.14
+   ],
+   "LeftUpLeg": [
+    0.152,
+    0.548,
+    0.0
+   ],
+   "RightArm": [
+    -0.18,
+    0.95,
+    0.0
+   ],
+   "RightFoot": [
+    -0.152,
+    0.11,
+    0.0
+   ],
+   "RightForeArm": [
+    -0.32496,
+    0.80504,
+    0.0
+   ],
+   "RightHand": [
+    -0.45577,
+    0.67423,
+    0.0
+   ],
+   "RightLeg": [
+    -0.152,
+    0.292,
+    0.0
+   ],
+   "RightShoulder": [
+    -0.06,
+    0.95,
+    0.0
+   ],
+   "RightToeBase": [
+    -0.152,
+    0.04,
+    0.14
+   ],
+   "RightUpLeg": [
+    -0.152,
+    0.548,
+    0.0
+   ],
+   "Spine": [
+    0.0,
+    0.9,
+    0.0
+   ],
+   "Spine01": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "Spine02": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "head_end": [
+    0.0,
+    1.7,
+    0.0
+   ],
+   "headfront": [
+    0.0,
+    1.115,
+    0.16636
+   ],
+   "neck": [
+    0.0,
+    1.035,
+    0.0
+   ]
+  },
+  "parents": {
+   "Head": "neck",
+   "Hips": null,
+   "LeftArm": "LeftShoulder",
+   "LeftFoot": "LeftLeg",
+   "LeftForeArm": "LeftArm",
+   "LeftHand": "LeftForeArm",
+   "LeftLeg": "LeftUpLeg",
+   "LeftShoulder": "Spine",
+   "LeftToeBase": "LeftFoot",
+   "LeftUpLeg": "Hips",
+   "RightArm": "RightShoulder",
+   "RightFoot": "RightLeg",
+   "RightForeArm": "RightArm",
+   "RightHand": "RightForeArm",
+   "RightLeg": "RightUpLeg",
+   "RightShoulder": "Spine",
+   "RightToeBase": "RightFoot",
+   "RightUpLeg": "Hips",
+   "Spine": "Spine01",
+   "Spine01": "Spine02",
+   "Spine02": "Hips",
+   "head_end": "Head",
+   "headfront": "Head",
+   "neck": "Spine"
+  },
+  "section_scale_below_neck": 0.976015
+ },
+ "evaluation_mesh_map": [
+  {
+   "faces": [
+    0,
+    1800
+   ],
+   "part": "head",
+   "slot": "body",
+   "vertices": [
+    0,
+    902
+   ]
+  },
+  {
+   "faces": [
+    1800,
+    2016
+   ],
+   "part": "ear_l",
+   "slot": "body",
+   "vertices": [
+    902,
+    1012
+   ]
+  },
+  {
+   "faces": [
+    2016,
+    2232
+   ],
+   "part": "ear_r",
+   "slot": "body",
+   "vertices": [
+    1012,
+    1122
+   ]
+  },
+  {
+   "faces": [
+    2232,
+    2372
+   ],
+   "part": "nose",
+   "slot": "body",
+   "vertices": [
+    1122,
+    1194
+   ]
+  },
+  {
+   "faces": [
+    2372,
+    2952
+   ],
+   "part": "arm_l",
+   "slot": "body",
+   "vertices": [
+    1194,
+    1495
+   ]
+  },
+  {
+   "faces": [
+    2952,
+    3092
+   ],
+   "part": "thumb_l",
+   "slot": "body",
+   "vertices": [
+    1495,
+    1567
+   ]
+  },
+  {
+   "faces": [
+    3092,
+    3672
+   ],
+   "part": "arm_r",
+   "slot": "body",
+   "vertices": [
+    1567,
+    1868
+   ]
+  },
+  {
+   "faces": [
+    3672,
+    3812
+   ],
+   "part": "thumb_r",
+   "slot": "body",
+   "vertices": [
+    1868,
+    1940
+   ]
+  },
+  {
+   "faces": [
+    3812,
+    5828
+   ],
+   "part": "sweater",
+   "slot": "sweater_torso",
+   "vertices": [
+    1940,
+    2984
+   ]
+  },
+  {
+   "faces": [
+    5828,
+    6764
+   ],
+   "part": "collar",
+   "slot": "collar",
+   "vertices": [
+    2984,
+    3452
+   ]
+  },
+  {
+   "faces": [
+    6764,
+    7624
+   ],
+   "part": "sleeve_l",
+   "slot": "sleeve_l",
+   "vertices": [
+    3452,
+    3893
+   ]
+  },
+  {
+   "faces": [
+    7624,
+    8064
+   ],
+   "part": "cuff_l",
+   "slot": "cuff_l",
+   "vertices": [
+    3893,
+    4113
+   ]
+  },
+  {
+   "faces": [
+    8064,
+    8924
+   ],
+   "part": "sleeve_r",
+   "slot": "sleeve_r",
+   "vertices": [
+    4113,
+    4554
+   ]
+  },
+  {
+   "faces": [
+    8924,
+    9364
+   ],
+   "part": "cuff_r",
+   "slot": "cuff_r",
+   "vertices": [
+    4554,
+    4774
+   ]
+  },
+  {
+   "faces": [
+    9364,
+    10480
+   ],
+   "part": "trousers_pelvis",
+   "slot": "trousers",
+   "vertices": [
+    4774,
+    5351
+   ]
+  },
+  {
+   "faces": [
+    10480,
+    11382
+   ],
+   "part": "trousers_l",
+   "slot": "trousers",
+   "vertices": [
+    5351,
+    5814
+   ]
+  },
+  {
+   "faces": [
+    11382,
+    12284
+   ],
+   "part": "trousers_r",
+   "slot": "trousers",
+   "vertices": [
+    5814,
+    6277
+   ]
+  },
+  {
+   "faces": [
+    12284,
+    12724
+   ],
+   "part": "boot_l",
+   "slot": "boots",
+   "vertices": [
+    6277,
+    6499
+   ]
+  },
+  {
+   "faces": [
+    12724,
+    13032
+   ],
+   "part": "boot_shaft_l",
+   "slot": "boots",
+   "vertices": [
+    6499,
+    6653
+   ]
+  },
+  {
+   "faces": [
+    13032,
+    13472
+   ],
+   "part": "boot_r",
+   "slot": "boots",
+   "vertices": [
+    6653,
+    6875
+   ]
+  },
+  {
+   "faces": [
+    13472,
+    13780
+   ],
+   "part": "boot_shaft_r",
+   "slot": "boots",
+   "vertices": [
+    6875,
+    7029
+   ]
+  },
+  {
+   "faces": [
+    13780,
+    14428
+   ],
+   "part": "hair_cap",
+   "slot": "hair",
+   "vertices": [
+    7029,
+    7355
+   ]
+  },
+  {
+   "faces": [
+    14428,
+    14752
+   ],
+   "part": "hair_bun",
+   "slot": "hair",
+   "vertices": [
+    7355,
+    7519
+   ]
+  }
+ ],
+ "facial_identity": "missing by design: plain placeholder head with ears and a nose marker; eyes, brows, mouth and cheeks are not modelled",
+ "hashes": {
+  "body-unrigged.glb": "92ed181d4b14e7fd6edc51e61543fe1a2de1b4fda93ffd00c153314a633c2688",
+  "body.glb": "17384da6e8867678fbab7569c0492210c68f2e2e61bd4d92a59e90a9e75a4bcd",
+  "clothed-eval.glb": "53cbd63e5732af02ead384486dc92b5d05e0834bfd6658ed66ca99f4f1c95d8a",
+  "clothed.glb": "7c0135d2c21cd26c85cf3ad3d6ffcdf0e94989ac99b422cb5f70c07a83db5829"
+ },
+ "parameters": {
+  "arm": {
+   "elbow_blend": 0.075,
+   "fore_length": 0.185,
+   "hand_length": 0.15,
+   "mitten_half_thickness": 0.052,
+   "mitten_half_width": 0.08,
+   "pose_angle_deg": 45.0,
+   "radius_elbow": 0.073,
+   "radius_upper": 0.082,
+   "radius_wrist": 0.064,
+   "upper_length": 0.205,
+   "wrist_blend": 0.035
+  },
+  "axes": "+Y up, +Z forward, +X anatomical left; floor y=0; identity rest rotations",
+  "ears": {
+   "center_drop_ref": 0.099,
+   "center_z": -0.015,
+   "embed": 0.03,
+   "half_height": 0.076,
+   "half_thick": 0.06,
+   "half_width": 0.056,
+   "protrusion_ref": 0.1
+  },
+  "foot": {
+   "exponent": 2.6,
+   "half_width": 0.15,
+   "heel_z": -0.17,
+   "height": 0.175,
+   "toe_joint_y": 0.04,
+   "toe_joint_z": 0.14,
+   "toe_z": 0.225
+  },
+  "garment": {
+   "boot_offset": 0.016,
+   "boot_top_y": 0.235,
+   "collar_bottom_y": 1.01,
+   "collar_offset": 0.032,
+   "collar_top_y": 1.112,
+   "cuff_length": 0.055,
+   "cuff_offset": 0.034,
+   "hair_offset": 0.014,
+   "knit_rib_depth": 0.0025,
+   "sleeve_offset": 0.024,
+   "sweater_hem_y_ref": 0.56,
+   "sweater_offset": 0.024,
+   "trouser_hem_y": 0.175,
+   "trouser_offset": 0.012,
+   "trouser_waist_y_ref": 0.74
+  },
+  "head": {
+   "bottom_exponent": 2.4,
+   "center_z": -0.01,
+   "depth_ref": 0.63,
+   "top_exponent": 2.0,
+   "width_ref": 0.601
+  },
+  "head_adjustment": {
+   "definition": "head envelope = top of skull to chin on the bare head (no hair), measured on the generated geometry",
+   "ratio": 1.0434782608695652,
+   "reference_heads_tall": 2.88,
+   "target_heads_tall": 2.76
+  },
+  "height": 1.7,
+  "hip": {
+   "pivot_x": 0.152,
+   "pivot_y": 0.548,
+   "socket_radius": 0.124
+  },
+  "joints_y": {
+   "Head": 1.115,
+   "Hips": 0.6,
+   "Spine": 0.9,
+   "Spine01": 0.8,
+   "Spine02": 0.7,
+   "neck": 1.035
+  },
+  "leg": {
+   "ankle_y": 0.11,
+   "knee_blend": 0.12,
+   "knee_y": 0.292,
+   "radius_ankle": 0.098,
+   "radius_knee": 0.112,
+   "radius_thigh": 0.124
+  },
+  "neck": {
+   "radius": 0.1,
+   "top_y": 1.215
+  },
+  "nose": {
+   "center_drop_ref": 0.088,
+   "radius": 0.034
+  },
+  "reference": {
+   "path": "library/references/CF-01-P-Humanoid-Master-Body-Production-Turnaround.jpeg",
+   "pixels": [
+    1536,
+    768
+   ],
+   "sha256": "6c68b5ee7b7d7c189590bf8351743d65ed44cc2268fbadc0dd661777cc0ea8ab"
+  },
+  "reference_neck_base_y": 1.07,
+  "seat": [
+   [
+    0.47,
+    0.94,
+    0.9
+   ],
+   [
+    0.452,
+    0.78,
+    0.8
+   ],
+   [
+    0.44,
+    0.55,
+    0.62
+   ]
+  ],
+  "shoulder": {
+   "clavicle_x": 0.06,
+   "pivot_x": 0.18,
+   "pivot_y": 0.95,
+   "socket_radius": 0.086
+  },
+  "tessellation": {
+   "arm_segments": 20,
+   "foot_rings": 12,
+   "foot_segments": 20,
+   "head_rings": 26,
+   "head_segments": 36,
+   "leg_segments": 22,
+   "torso_rings": 30,
+   "torso_segments": 36
+  },
+  "thumb": {
+   "base_s": 0.035,
+   "base_v": 0.056,
+   "length": 0.07,
+   "radius": 0.031,
+   "tilt_deg": 52.0
+  },
+  "torso_bottom_y_ref": 0.43,
+  "torso_exponent": 2.25,
+  "torso_ref_rings": [
+   [
+    0.506,
+    0.268,
+    0.15,
+    0.15
+   ],
+   [
+    0.537,
+    0.272,
+    0.184,
+    0.174
+   ],
+   [
+    0.569,
+    0.268,
+    0.207,
+    0.197
+   ],
+   [
+    0.617,
+    0.261,
+    0.225,
+    0.212
+   ],
+   [
+    0.655,
+    0.255,
+    0.236,
+    0.22
+   ],
+   [
+    0.712,
+    0.245,
+    0.24,
+    0.222
+   ],
+   [
+    0.758,
+    0.232,
+    0.24,
+    0.22
+   ],
+   [
+    0.82,
+    0.215,
+    0.228,
+    0.205
+   ],
+   [
+    0.884,
+    0.2,
+    0.2,
+    0.181
+   ],
+   [
+    0.947,
+    0.178,
+    0.173,
+    0.157
+   ],
+   [
+    1.01,
+    0.143,
+    0.139,
+    0.134
+   ],
+   [
+    1.045,
+    0.117,
+    0.118,
+    0.116
+   ],
+   [
+    1.07,
+    0.103,
+    0.104,
+    0.104
+   ]
+  ],
+  "units": "Workshop model units; total height 1.70",
+  "version": "cf04-master-body-0.1"
+ },
+ "reference": {
+  "path": "library/references/CF-01-P-Humanoid-Master-Body-Production-Turnaround.jpeg",
+  "pixels": [
+   1536,
+   768
+  ],
+  "sha256": "6c68b5ee7b7d7c189590bf8351743d65ed44cc2268fbadc0dd661777cc0ea8ab"
+ },
+ "regions": {
+  "arm_l": [
+   "arm",
+   "hand"
+  ],
+  "arm_r": [
+   "arm",
+   "hand"
+  ],
+  "ear_l": [
+   "ear"
+  ],
+  "ear_r": [
+   "ear"
+  ],
+  "foot_l": [
+   "foot"
+  ],
+  "foot_r": [
+   "foot"
+  ],
+  "head": [
+   "head"
+  ],
+  "leg_l": [
+   "leg"
+  ],
+  "leg_r": [
+   "leg"
+  ],
+  "nose": [
+   "nose"
+  ],
+  "thumb_l": [
+   "hand"
+  ],
+  "thumb_r": [
+   "hand"
+  ],
+  "torso": [
+   "torso"
+  ]
+ },
+ "rig": {
+  "bind_tool": "characterforge.rigtools bind-template, every vertex explicitly seeded",
+  "headfront_convention": "Head joint height, on the face surface (pinned replacement convention)",
+  "inverse_binds": "translation only (-head)",
+  "inverse_binds_match_generator": true,
+  "names": [
+   "Hips",
+   "Spine02",
+   "Spine01",
+   "Spine",
+   "neck",
+   "Head",
+   "head_end",
+   "headfront",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "nondeforming": [
+   "head_end",
+   "headfront"
+  ],
+  "rest_rotations": "identity"
+ },
+ "slots": [
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      1800
+     ],
+     "part": "head",
+     "slot": "body",
+     "vertices": [
+      0,
+      902
+     ]
+    },
+    {
+     "faces": [
+      1800,
+      2016
+     ],
+     "part": "ear_l",
+     "slot": "body",
+     "vertices": [
+      902,
+      1012
+     ]
+    },
+    {
+     "faces": [
+      2016,
+      2232
+     ],
+     "part": "ear_r",
+     "slot": "body",
+     "vertices": [
+      1012,
+      1122
+     ]
+    },
+    {
+     "faces": [
+      2232,
+      2372
+     ],
+     "part": "nose",
+     "slot": "body",
+     "vertices": [
+      1122,
+      1194
+     ]
+    },
+    {
+     "faces": [
+      2372,
+      2952
+     ],
+     "part": "arm_l",
+     "slot": "body",
+     "vertices": [
+      1194,
+      1495
+     ]
+    },
+    {
+     "faces": [
+      2952,
+      3092
+     ],
+     "part": "thumb_l",
+     "slot": "body",
+     "vertices": [
+      1495,
+      1567
+     ]
+    },
+    {
+     "faces": [
+      3092,
+      3672
+     ],
+     "part": "arm_r",
+     "slot": "body",
+     "vertices": [
+      1567,
+      1868
+     ]
+    },
+    {
+     "faces": [
+      3672,
+      3812
+     ],
+     "part": "thumb_r",
+     "slot": "body",
+     "vertices": [
+      1868,
+      1940
+     ]
+    }
+   ],
+   "slot": "body"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      2016
+     ],
+     "part": "sweater",
+     "slot": "sweater_torso",
+     "vertices": [
+      0,
+      1044
+     ]
+    }
+   ],
+   "slot": "sweater_torso"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      936
+     ],
+     "part": "collar",
+     "slot": "collar",
+     "vertices": [
+      0,
+      468
+     ]
+    }
+   ],
+   "slot": "collar"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      860
+     ],
+     "part": "sleeve_l",
+     "slot": "sleeve_l",
+     "vertices": [
+      0,
+      441
+     ]
+    }
+   ],
+   "slot": "sleeve_l"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      860
+     ],
+     "part": "sleeve_r",
+     "slot": "sleeve_r",
+     "vertices": [
+      0,
+      441
+     ]
+    }
+   ],
+   "slot": "sleeve_r"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      440
+     ],
+     "part": "cuff_l",
+     "slot": "cuff_l",
+     "vertices": [
+      0,
+      220
+     ]
+    }
+   ],
+   "slot": "cuff_l"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      440
+     ],
+     "part": "cuff_r",
+     "slot": "cuff_r",
+     "vertices": [
+      0,
+      220
+     ]
+    }
+   ],
+   "slot": "cuff_r"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      1116
+     ],
+     "part": "trousers_pelvis",
+     "slot": "trousers",
+     "vertices": [
+      0,
+      577
+     ]
+    },
+    {
+     "faces": [
+      1116,
+      2018
+     ],
+     "part": "trousers_l",
+     "slot": "trousers",
+     "vertices": [
+      577,
+      1040
+     ]
+    },
+    {
+     "faces": [
+      2018,
+      2920
+     ],
+     "part": "trousers_r",
+     "slot": "trousers",
+     "vertices": [
+      1040,
+      1503
+     ]
+    }
+   ],
+   "slot": "trousers"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      440
+     ],
+     "part": "boot_l",
+     "slot": "boots",
+     "vertices": [
+      0,
+      222
+     ]
+    },
+    {
+     "faces": [
+      440,
+      748
+     ],
+     "part": "boot_shaft_l",
+     "slot": "boots",
+     "vertices": [
+      222,
+      376
+     ]
+    },
+    {
+     "faces": [
+      748,
+      1188
+     ],
+     "part": "boot_r",
+     "slot": "boots",
+     "vertices": [
+      376,
+      598
+     ]
+    },
+    {
+     "faces": [
+      1188,
+      1496
+     ],
+     "part": "boot_shaft_r",
+     "slot": "boots",
+     "vertices": [
+      598,
+      752
+     ]
+    }
+   ],
+   "slot": "boots"
+  },
+  {
+   "parts": [
+    {
+     "faces": [
+      0,
+      648
+     ],
+     "part": "hair_cap",
+     "slot": "hair",
+     "vertices": [
+      0,
+      326
+     ]
+    },
+    {
+     "faces": [
+      648,
+      972
+     ],
+     "part": "hair_bun",
+     "slot": "hair",
+     "vertices": [
+      326,
+      490
+     ]
+    }
+   ],
+   "slot": "hair"
+  }
+ ],
+ "status": "isolated feasibility candidate; not production, not approved",
+ "version": "cf04-master-body-0.1",
+ "visibility_mask": {
+  "hidden_faces": {
+   "arm_l": 820,
+   "arm_r": 820,
+   "ear_l": 0,
+   "ear_r": 0,
+   "foot_l": 440,
+   "foot_r": 440,
+   "head": 0,
+   "leg_l": 1056,
+   "leg_r": 1056,
+   "nose": 0,
+   "thumb_l": 0,
+   "thumb_r": 0,
+   "torso": 2808
+  },
+  "rule": "hide torso/neck, legs, feet and arm faces with every vertex before s = upper+fore-cuff_length+0.02 (inside the cuff)"
+ }
+}

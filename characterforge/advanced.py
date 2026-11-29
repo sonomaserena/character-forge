@@ -212,6 +212,249 @@ def transfer(g,plan):
     return {'matched':len(seeds),'inpainted':len(free),'coverage':coverage,'matches':matches,'triangle_tests':budget-counter[0],'iterations':iteration+1,'residual':residual,'max_discarded_weight':discarded,'method':'normal/distance-filtered barycentric seeds and graph-harmonic inpainting'}
 
 
+SIDES={'left':1,'right':-1}
+
+
+def positions_digest(pos,ids):
+    """SHA-256 of the float32 rest positions of ids, in the given order: binds an ID list to geometry."""
+    return sha(b''.join(struct.pack('<3f',*pos[i]) for i in ids))
+
+
+def skin_rows(g,p,palette,n):
+    require(not any(k.startswith(('JOINTS_','WEIGHTS_')) and k not in ('JOINTS_0','WEIGHTS_0') for k in p['attributes']),'more than four influences unsupported')
+    js=g.rows(p['attributes']['JOINTS_0'],'VEC4',[5121,5123]); ws=g.rows(p['attributes']['WEIGHTS_0'],'VEC4',[5126])
+    require(len(js)==len(ws)==n,'skin row mismatch')
+    rows=[]
+    for j,w in zip(js,ws):
+        require(all(0<=k<palette for k in j) and abs(sum(w)-1)<1e-4 and all(math.isfinite(x) and x>=0 for x in w),'invalid skin row')
+        row=defaultdict(float)
+        for k,x in zip(j,w): row[k]+=x
+        rows.append(normalize(row))
+    return js,ws,rows
+
+
+def joint_heads(g,skin):
+    """World rest position of every skin joint, recovered from its inverse bind matrix."""
+    a=g.doc['accessors'][skin['inverseBindMatrices']]; v=g.doc['bufferViews'][a['bufferView']]
+    require(a['type']=='MAT4' and a['componentType']==5126 and 'sparse' not in a,'unsupported inverse bind accessor')
+    start=v.get('byteOffset',0)+a.get('byteOffset',0); out=[]
+    for k in range(a['count']):
+        m=struct.unpack_from('<16f',g.data,start+64*k)
+        out.append(solve3([[m[0],m[4],m[8]],[m[1],m[5],m[9]],[m[2],m[6],m[10]]],(-m[12],-m[13],-m[14])))
+    return out
+
+
+def attach_shells(g,plan):
+    """Opt-in, explicit cross-shell weighting. Default transfer-weights behaviour is untouched.
+
+    Every vertex set is named by explicit IDs and bound to its rest positions by SHA-256. Parents keep
+    their weights (artist/template). Each attached shell is weighted either by 'project' (closest
+    barycentric projection onto explicitly paired parent faces, bounded distance, joint-role restriction,
+    then harmonic diffusion confined to the shell) or by 'ring' (a weight field that depends only on the
+    axial coordinate between two named joints, anchored to the measured parent seam and to a named
+    neighbouring region). Rows outside the attached shells are copied unchanged and verified.
+    """
+    p,pos,faces=g.primitive(plan)
+    skins={n.get('skin') for n in g.doc['nodes'] if n.get('mesh')==plan['mesh']}
+    require(len(skins)==1 and None not in skins,'shared unambiguous skin required'); skin=g.doc['skins'][skins.pop()]
+    palette=len(skin['joints']); names=[g.doc['nodes'][j].get('name') for j in skin['joints']]
+    require(len(set(names))==palette and all(isinstance(n,str) and n for n in names),'joint names must be unique')
+    index={n:i for i,n in enumerate(names)}
+    js,ws,rows=skin_rows(g,p,palette,len(pos))
+    axis=plan.get('side_axis',0); require(axis in (0,1,2),'invalid side axis')
+    sets={}; owner={}
+    def register(spec,kind):
+        sid=spec['id']; require(isinstance(sid,str) and sid and sid not in sets,'duplicate or invalid set id')
+        ids=spec['vertices']; require(ids and all(type(i) is int and 0<=i<len(pos) for i in ids) and len(set(ids))==len(ids),'empty set or unknown vertex ID: '+sid)
+        require(positions_digest(pos,ids)==spec['positions_sha256'],'rest positions differ from plan hash: '+sid)
+        side=spec.get('side'); require(side in SIDES,'side must be left or right: '+sid)
+        require(all(pos[i][axis]*SIDES[side]>0 for i in ids),'mixed-side or wrong-side set: '+sid)
+        for i in ids:
+            require(i not in owner,'overlapping assignment: vertex %d in %s and %s'%(i,owner.get(i),sid)); owner[i]=sid
+        sets[sid]=dict(spec,kind=kind,ids=ids)
+    for s in plan.get('parents',[]): register(s,'parent')
+    for s in plan.get('protected',[]): register(s,'protected')
+    for s in plan['shells']: register(s,'shell')
+    shells=[s for s in sets.values() if s['kind']=='shell']; require(shells,'no shells to attach')
+    # A shell must be closed under face connectivity: no triangle may join it to anything else.
+    for s in shells:
+        ids=set(s['ids'])
+        require(all(set(f)<=ids or not set(f)&ids for f in faces),'shell shares a face with another region: '+s['id'])
+    # Pieces welded by coincident rest positions must be weighted as one shell: splitting them across shells
+    # (or chaining one shell's result into another) would crack the weld or cascade dependencies.
+    where={}
+    for sh in shells:
+        for i in sh['ids']:
+            other=where.setdefault(pos[i],sh['id'])
+            require(other==sh['id'],'welded pieces split across shells %s and %s; list them as one shell'%(other,sh['id']))
+    shell_ids={i for sh in shells for i in sh['ids']}
+    fixed_at=defaultdict(list)
+    for j,x in enumerate(pos):
+        if j not in shell_ids: fixed_at[x].append(j)
+    heads=joint_heads(g,skin); new=list(rows); report={}
+    done=set()
+    for s in shells:
+        parent=sets.get(s.get('parent')); require(parent is not None and parent['kind']=='parent','shell needs an explicit parent set: '+s['id'])
+        require(parent['side']==s['side'],'parent on the other side: '+s['id'])
+        allowed=[index[n] for n in s['allowed_joints']] if all(n in index for n in s['allowed_joints']) else None
+        require(allowed,'unknown or empty allowed joint list: '+s['id']); allowed=set(allowed)
+        pf=s['parent_faces']; pset=set(parent['ids'])
+        require(pf and all(type(i) is int and 0<=i<len(faces) and set(faces[i])<=pset for i in pf),'parent faces must lie wholly inside the parent set: '+s['id'])
+        dist=float(s['max_distance']); require(math.isfinite(dist) and 0<dist<=0.1,'invalid projection distance')
+        min_dot=s.get('min_normal_dot')
+        require(min_dot is None or (isinstance(min_dot,(int,float)) and 0<=min_dot<=1),'invalid normal filter')
+        records=[]
+        for i in sorted(pf):
+            tri=tuple(pos[j] for j in faces[i]); n=cross(sub(tri[1],tri[0]),sub(tri[2],tri[0]))
+            if norm(n)>1e-12: records.append((i,tri,tuple(min(v[k] for v in tri) for k in range(3)),tuple(max(v[k] for v in tri) for k in range(3)),unit(n)))
+        require(records,'no nondegenerate parent faces'); tree=BVH(records); counter=[plan.get('max_triangle_tests',2_000_000)]
+        ids=s['ids']; idset=set(ids)
+        normals={i:(0.,0.,0.) for i in ids}
+        for f in faces:
+            if f[0] in idset:
+                n=cross(sub(pos[f[1]],pos[f[0]]),sub(pos[f[2]],pos[f[0]]))
+                for i in f: normals[i]=add(normals[i],n)
+        seeds={}; seed_d=[]; role_loss=0.
+        for i in ids:
+            if min_dot is not None and norm(normals[i])<=1e-12: continue
+            m=tree.query(pos[i],unit(normals[i]) if min_dot is not None else (0.,0.,0.),dist**2,float(min_dot) if min_dot is not None else -1.,counter)
+            if m is None: continue
+            d2,f,bary=m; row=defaultdict(float)
+            for v,b in zip(faces[f],bary):
+                for k,w in new[v].items(): row[k]+=b*w
+            kept={k:w for k,w in row.items() if k in allowed}; loss=1-sum(kept.values()) if kept else 1.
+            role_loss=max(role_loss,loss)
+            if kept: seeds[i]=normalize(kept); seed_d.append(math.sqrt(d2))
+        require(role_loss<=float(s.get('max_role_discard',0.05)),'parent weights outside the allowed roles exceed the discard limit: '+s['id'])
+        # Diffusion graph: index adjacency inside the shell plus coincident rest positions inside the shell
+        # (UV seams), so a seam cannot crack. Nothing outside the shell is a neighbour.
+        adj={i:set() for i in ids}
+        for f in faces:
+            if f[0] in idset:
+                for a,b in ((f[0],f[1]),(f[1],f[2]),(f[2],f[0])):
+                    if a!=b: adj[a].add(b); adj[b].add(a)
+        at=defaultdict(list)
+        for i in ids: at[pos[i]].append(i)
+        for group in at.values():
+            for a in group: adj[a].update(x for x in group if x!=a)
+        unseen=set(ids); pieces=[]
+        while unseen:
+            stack=[min(unseen)]; unseen.discard(stack[0]); piece=[]
+            while stack:
+                i=stack.pop(); piece.append(i); more=adj[i]&unseen; unseen-=more; stack.extend(sorted(more))
+            pieces.append(sorted(piece))
+        min_cov=float(s.get('min_piece_coverage',0.0))
+        coverage=[]
+        for piece in pieces:
+            k=sum(1 for i in piece if i in seeds); coverage.append([len(piece),k])
+            if s['policy']=='project': require(k>0 and k/len(piece)>=min_cov,'unseeded or insufficiently matched shell piece in '+s['id'])
+        if s['policy']=='project': require(seeds,'unseeded shell: no vertex reaches its paired parent faces: '+s['id'])
+        # Welded anchors: a shell vertex sharing its exact rest position with any vertex that this operation does
+        # not rewrite (parent, protected or unlisted) takes that row verbatim, so the weld cannot crack.
+        anchors={}
+        for i in ids:
+            js_=fixed_at.get(pos[i])
+            if js_:
+                rows_=[new[j] for j in js_]
+                require(all(r==rows_[0] for r in rows_),'coincident fixed vertices disagree: '+s['id'])
+                anchors[i]=dict(rows_[0])
+        # Solve on welded positions: every group of coincident shell vertices is one node, so copies across UV
+        # seams receive one identical row by construction.
+        groups=list(at.values()); gid={i:k for k,grp in enumerate(groups) for i in grp}
+        gadj=[set() for _ in groups]
+        for k,grp in enumerate(groups):
+            for i in grp:
+                gadj[k].update(gid[j] for j in adj[i] if gid[j]!=k)
+        def pinned(source):
+            out={}
+            for k,grp in enumerate(groups):
+                hit=[source[i] for i in grp if i in source]
+                if hit:
+                    row=defaultdict(float)
+                    for r in hit:
+                        for q,x in r.items(): row[q]+=x/len(hit)
+                    out[k]=normalize(row)
+            return out
+        def relax(wg,free,limit=5000,tol=1e-7):
+            residual=0.; it=0
+            for it in range(1,limit+1):
+                residual=0.; upd={}
+                for k in free:
+                    if not gadj[k]: continue
+                    row=defaultdict(float)
+                    for m in sorted(gadj[k]):
+                        for q,x in wg[m].items(): row[q]+=x/len(gadj[k])
+                    row=normalize(row); residual=max(residual,sum(abs(row.get(q,0)-wg[k].get(q,0)) for q in row.keys()|wg[k].keys())); upd[k]=row
+                wg.update(upd)
+                if residual<tol: break
+            return it,residual
+        if s['policy']=='project':
+            fixed=pinned({**seeds,**anchors}); wg={}
+            for piece in pieces:
+                ks=sorted({gid[i] for i in piece}); have=[k for k in ks if k in fixed]; mean=defaultdict(float)
+                for k in have:
+                    for q,x in fixed[k].items(): mean[q]+=x/len(have)
+                for k in ks: wg[k]=dict(fixed[k]) if k in fixed else dict(mean)
+            free=sorted(k for k in range(len(groups)) if k not in fixed)
+            it,residual=relax(wg,free)
+            require(residual<1e-7,'shell diffusion did not converge: '+s['id'])
+            w={i:wg[gid[i]] for i in ids}
+            detail={'policy':'project','seeded':len(seeds),'diffused':sum(len(groups[k]) for k in free),'iterations':it,'residual':residual}
+        elif s['policy']=='ring':
+            a_name,b_name=s['axis_joints']; require(a_name in index and b_name in index and index[a_name] in allowed and index[b_name] in allowed,'ring axis joints must be allowed roles')
+            A=heads[index[a_name]]; B=heads[index[b_name]]; d=sub(B,A); dd=dot(d,d); require(dd>1e-12,'degenerate ring axis')
+            t={i:dot(sub(pos[i],A),d)/dd for i in ids}
+            ia,ib=index[a_name],index[b_name]
+            def frac(row):
+                x,y=row.get(ia,0.),row.get(ib,0.); return y/(x+y) if x+y>0 else None
+            # Seam value from the parent itself: the distal end ring of the paired parent faces.
+            pv=sorted({v for f in pf for v in faces[f]},key=lambda v:-dot(sub(pos[v],A),d))
+            ring=pv[:max(3,len(pv)//10)]; fr=[(dot(sub(pos[v],A),d)/dd,frac(new[v])) for v in ring]
+            fr=[(x,y) for x,y in fr if y is not None]; require(fr,'parent end ring carries neither ring role: '+s['id'])
+            t0=sum(x for x,_ in fr)/len(fr); w0=sum(y for _,y in fr)/len(fr)
+            nxt=sets.get(s.get('ring_end_region')); require(nxt is not None and nxt['side']==s['side'],'ring needs an explicit end region on the same side: '+s['id'])
+            # End value from the end region's proximal ring, so every shell between the parent seam and the
+            # end region evaluates one shared axial field across the wrist.
+            tn={i:dot(sub(pos[i],A),d)/dd for i in nxt['ids']}; beyond=[x for x in tn.values() if x>t0]
+            require(beyond,'end region does not lie beyond the parent seam: '+s['id'])
+            t1=min(beyond); band=float(s.get('ring_end_band',0.02))/math.sqrt(dd)
+            ends=[frac(new[i]) for i in nxt['ids'] if t0<tn[i]<=t1+band and frac(new[i]) is not None]
+            require(ends,'no end-region vertices within the ring end band: '+s['id']); w1=sum(ends)/len(ends)
+            require(min(t.values())>=t0-0.25 and max(t.values())<=t1+0.25,'shell extends far outside the seam-to-end span: '+s['id'])
+            wg={}
+            for k,grp in enumerate(groups):
+                u=min(1.,max(0.,(t[grp[0]]-t0)/(t1-t0))); u=u*u*(3-2*u); y=w0+(w1-w0)*u
+                wg[k]=normalize({q:v for q,v in ((ia,1-y),(ib,y)) if v>0})
+            fixed=pinned(anchors); it=0
+            if fixed:  # welded seams: pin anchors, relax only the rings next to them inside the shell
+                wg.update(fixed); near=set(); frontier=set(fixed)
+                for _ in range(int(s.get('anchor_relax_rings',2))):
+                    frontier={m for k in frontier for m in gadj[k]}-set(fixed)-near; near|=frontier
+                it,_=relax(wg,sorted(near),limit=200,tol=0.)
+            w={i:wg[gid[i]] for i in ids}
+            detail={'policy':'ring','axis':[a_name,b_name],'seam_ring_vertices':len(fr),'seam_t':t0,'seam_fraction':w0,'end_t':t1,'end_fraction':w1,'end_region':nxt['id']}
+        else: require(False,'unknown policy: '+str(s['policy']))
+        for i in ids: new[i]=w[i]; done.add(i)
+        grad=0.
+        for i in ids:
+            for j in adj[i]:
+                l=math.dist(pos[i],pos[j])
+                if l>1e-9: grad=max(grad,sum(abs(w[i].get(k,0)-w[j].get(k,0)) for k in w[i].keys()|w[j].keys())/l)
+        detail.update(welded_anchors=len(anchors),pieces=len(pieces),piece_coverage=coverage,seed_distance_max=max(seed_d,default=None),max_role_discard=role_loss,max_weight_gradient_per_unit=grad,
+                      normal_filter=('min_normal_dot %.3f'%min_dot) if min_dot is not None else 'omitted for this scoped shell: '+str(s.get('normal_filter_note','reason required')))
+        require(min_dot is not None or s.get('normal_filter_note'),'omitting the normal filter needs a recorded reason')
+        report[s['id']]=detail
+    outj=list(js); outw=list(ws); discarded=0.
+    for i in sorted(done):
+        top=sorted(new[i].items(),key=lambda kv:(-kv[1],kv[0]))[:4]; discarded=max(discarded,max(0.,1-sum(x for _,x in top)))
+        row=normalize(dict(top)); outj[i]=tuple([k for k,_ in top]+[0]*(4-len(top))); outw[i]=tuple([row[k] for k,_ in top]+[0.]*(4-len(top)))
+    require(discarded<=.05,'top-four truncation exceeds 5%')
+    require(all(outj[i]==js[i] and outw[i]==ws[i] for i in range(len(pos)) if i not in done),'rows outside the attached shells changed')
+    p['attributes']['JOINTS_0']=g.append(outj,'VEC4',5123,34962); p['attributes']['WEIGHTS_0']=g.append(outw,'VEC4',5126,34962)
+    return {'shells':report,'changed_vertices':len(done),'unchanged_rows_verified':len(pos)-len(done),'max_discarded_weight':discarded,
+            'protected':{k:len(v['ids']) for k,v in sets.items() if v['kind']=='protected'},'method':'explicit hash-bound shell attachment; parents and protected rows preserved'}
+
+
 def solve3(matrix,b):
     require(len(matrix)==3,'expected 3x3 matrix')
     a=[list(vec(r))+[v] for r,v in zip(matrix,vec(b))]
@@ -264,7 +507,7 @@ def ik(plan):
     return {'root':root,'joint':elbow,'end':end,'target_error':norm(sub(target,end)),'reachable':abs(d-reach)<1e-9,'segment_lengths':[norm(sub(elbow,root)),norm(sub(end,elbow))],'scope':'position proposal only; joint limits, rotations and runtime unverified'}
 
 
-OPS={'patch-faces':patch,'transfer-weights':transfer,'add-corrective':corrective}
+OPS={'patch-faces':patch,'transfer-weights':transfer,'attach-shells':attach_shells,'add-corrective':corrective}
 
 
 def execute(operation,plan,source=None,expected=None,output=None):

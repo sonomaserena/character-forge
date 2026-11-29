@@ -26,6 +26,10 @@ The [advanced tools guide](docs/advanced-tools.md) documents native topology ana
 
 The [asset library](library/README.md) pins 48 CC0 artifacts from KayKit, Quaternius, Mesh2Motion and Poly Haven (bodies, modular garments, hair, skeletons, clips and knit materials) by exact hash, with license evidence for each. It measures their skeletons, weights, topology and proportions, and records a donor garment experiment run with the existing transfer and retarget tools. Results and the recommended construction route for Mrs. Birdsong are in [library/acquisition-and-analysis.md](library/acquisition-and-analysis.md). Binaries stay in a private cache, and nothing in the library is production-approved.
 
+## CF-04 master body feasibility
+
+The [master-body milestone](library/master-body/README.md) builds an original, parametric Celestial Folkcraft humanoid from the owner-approved [CF-01-P turnaround](library/references/README.md), with the head adjusted to 2.76 heads. It is bound to the client's exact 24-bone rig, and a ten-slot clothed prototype sits on the same skeleton. Both pass the pinned Birdsong suite (24 motions, 7 transitions; the baseline replacement fails 11 motions). The milestone adds `attach-shells` ([guide](docs/advanced-tools.md#explicit-cross-shell-attachment-opt-in)), an opt-in, hash-bound weighting for detached cuffs and trims. Everything is an isolated candidate. Nothing is approved for production.
+
 ## Specialized agent skills
 
 Six canonical workflows are available for explicit use through repository access or supported skill discovery. Read [shared operating rules and capability ledger](docs/skill-runtime.md).

@@ -1,0 +1,6211 @@
+{
+ "evidence_id": "cf04-cross-shell-weighting-2026-11-29",
+ "inputs": {
+  "assembly_sha256": "cd4d5fe634b6496a4a09b1b37ba9145fe8dac6e756fd198e2fdacf394c4182c3",
+  "body": "library/assets/quaternius-superhero-female-fullbody/Superhero_Female_FullBody.gltf",
+  "clips": {
+   "consume": "93ff67295f91ade0954c02a23633d34668a18153f968e770d4541ca18b19b202",
+   "greeting": "abf286fad0374970d78e72f1d0d8ce190d4b6d976adf58d8bbd6072d873b88bf",
+   "sitting-idle": "f727f07d89165bba6baf07eaf93ddb0e68606845c20feaa239f9dac08aa2dc6e"
+  },
+  "garment": "library/assets/quaternius-female-peasant-arms/Female_Peasant_Arms.gltf",
+  "reference_with_clips_sha256": "17e4120d2f12b746b65b364927c60609fb7b40da01346806becb1753d6dff4ef"
+ },
+ "limits": "Linear-blend proxy on the donor rig and the three retargeted CC0 clips; torn = edge longer than twice rest (Workshop criterion), crushed = triangle area below 10% of rest. The meshopt decoder used for the clips has internal consistency checks only. Penetration is counted for attached-shell vertices against arm/upper-torso body faces relative to the artist reference. Not the client motion suite.",
+ "pose_definitions": {
+  "arm raise (outward)": [
+   {
+    "degrees": 45,
+    "role": "upperarm.l",
+    "toward": "up"
+   },
+   {
+    "degrees": 45,
+    "role": "upperarm.r",
+    "toward": "up"
+   }
+  ],
+  "arms down (inward, armpit compression)": [
+   {
+    "degrees": 70,
+    "role": "upperarm.l",
+    "toward": "down"
+   },
+   {
+    "degrees": 70,
+    "role": "upperarm.r",
+    "toward": "down"
+   }
+  ],
+  "hands to chest (laughing)": [
+   {
+    "degrees": 65,
+    "role": "upperarm.l",
+    "toward": "down"
+   },
+   {
+    "degrees": 20,
+    "role": "upperarm.l",
+    "toward": "forward"
+   },
+   {
+    "degrees": 130,
+    "role": "forearm.l",
+    "toward": "inward"
+   },
+   {
+    "degrees": 65,
+    "role": "upperarm.r",
+    "toward": "down"
+   },
+   {
+    "degrees": 20,
+    "role": "upperarm.r",
+    "toward": "forward"
+   },
+   {
+    "degrees": 130,
+    "role": "forearm.r",
+    "toward": "inward"
+   }
+  ],
+  "knitting (arms down-forward, elbows flexed)": [
+   {
+    "degrees": 60,
+    "role": "upperarm.l",
+    "toward": "down"
+   },
+   {
+    "degrees": 35,
+    "role": "upperarm.l",
+    "toward": "forward"
+   },
+   {
+    "degrees": 95,
+    "role": "forearm.l",
+    "toward": "inward"
+   },
+   {
+    "degrees": 60,
+    "role": "upperarm.r",
+    "toward": "down"
+   },
+   {
+    "degrees": 35,
+    "role": "upperarm.r",
+    "toward": "forward"
+   },
+   {
+    "degrees": 95,
+    "role": "forearm.r",
+    "toward": "inward"
+   }
+  ],
+  "rest (T)": [],
+  "wave (right arm up, elbow flexed)": [
+   {
+    "degrees": 20,
+    "role": "upperarm.r",
+    "toward": "up"
+   },
+   {
+    "degrees": 90,
+    "role": "forearm.r",
+    "toward": "up"
+   },
+   {
+    "degrees": 70,
+    "role": "upperarm.l",
+    "toward": "down"
+   }
+  ]
+ },
+ "production_approved": false,
+ "question": "Can explicit, hash-bound cross-shell attachment weight a detached cuff/trim garment without adding torn edges versus the artist weights?",
+ "region_rule": "Index pieces of primitive 1 split by side (x sign, +X anatomical left). sleeve = piece with most upperarm-dominant vertices; hand (protected) = pieces position-welded to the sleeve shell containing any digit-dominant vertex; cuff = other welded pieces sharing a rest position with the sleeve; wraps = remaining welded pieces; trims = pieces not position-welded to the sleeve shell.",
+ "regions": {
+  "left": {
+   "counts": {
+    "cuff": 51,
+    "hand": 977,
+    "sleeve": 333,
+    "trims": 966,
+    "wraps": 391
+   },
+   "ids_sha256": {
+    "cuff": "6a6de4f9e5f80fe619560f99d0064e7e06ba65826d56f8cea2fc7436da1f1199",
+    "hand": "8e8b053756204c32728871a370d9a09f3339f7bbeb01e216705c2fa7ce2a58ac",
+    "sleeve": "2b4ad007314d1a185522d8d6617554cf5ac1ade5806ad9bd9e4232a329a075b7",
+    "trims": "7402539847f02b6a5accd757ab2485587a70b82b14a3abe7a8010b5de41188d2",
+    "wraps": "066f87ca979ecfe1833b1ecdb27718c94af0c802c81c5d214c303d449bf3b925"
+   },
+   "index_pieces": {
+    "cuff": 1,
+    "hand": 2,
+    "sleeve": 1,
+    "trims": 112,
+    "wraps": 11
+   },
+   "welded_components": {
+    "detached trims": 10,
+    "sleeve+cuff+wraps+hand": 1
+   }
+  },
+  "right": {
+   "counts": {
+    "cuff": 51,
+    "hand": 977,
+    "sleeve": 333,
+    "trims": 966,
+    "wraps": 391
+   },
+   "ids_sha256": {
+    "cuff": "696495a7b2d57a7250a05c86a7b48b435d2b0ea051e70ddab320f59187bb2c71",
+    "hand": "86d1a4007a6a2950b1d45ac74d706ca5ed52c3ce4e341cfb2b0539ef5c8c4e42",
+    "sleeve": "e3bfaead1ed8627b909aa0a4780804906b14a7e700dd9451019499302c79b4ee",
+    "trims": "57777a04acf4f7006b85dc85d6ae78c5dbe638008bd0ff53ad9b27a1da93f06f",
+    "wraps": "f4ebfa6b5760303e1274eb2b9e8f57266552fe9503260615cf1705849c9167a3"
+   },
+   "index_pieces": {
+    "cuff": 1,
+    "hand": 2,
+    "sleeve": 1,
+    "trims": 112,
+    "wraps": 11
+   },
+   "welded_components": {
+    "detached trims": 10,
+    "sleeve+cuff+wraps+hand": 1
+   }
+  }
+ },
+ "sample_count": 30,
+ "schema_version": 1,
+ "variants": {
+  "A+B cuff projected, wraps+trims ring (expected refusal: welded pieces split)": {
+   "operation": "attach-shells",
+   "parameters": {
+    "max_distance": 0.02,
+    "per_group": {
+     "trims": "ring",
+     "wraps": "ring"
+    },
+    "policy": "project",
+    "scope": "all"
+   },
+   "plan_sha256": "524ac682e8cc63ce4a741187aebbad2224c60f33d61f69c7bedf8f89b7270242",
+   "reason": "welded pieces split across shells cuff_l and wraps_l; list them as one shell",
+   "status": "refused"
+  },
+  "A-project cuff only, 2 cm": {
+   "candidate_sha256": "32cf19752ecbf1461a4e622003e14974c8617177ee4edfea20c41a453c45da8a",
+   "candidate_with_clips_sha256": "9deca800ca9b3d82e5243c7d09edc0b7a38afd2de16561b9acbef8a4774d96f8",
+   "coverage": {
+    "cuff": 0,
+    "hand": 0,
+    "sleeve": 0,
+    "trims": 0,
+    "wraps": 0
+   },
+   "detail": {
+    "changed_vertices": 102,
+    "max_discarded_weight": 0.0,
+    "method": "explicit hash-bound shell attachment; parents and protected rows preserved",
+    "protected": {
+     "hand_l": 977,
+     "hand_r": 977
+    },
+    "shells": {
+     "cuff_l": {
+      "diffused": 0,
+      "iterations": 1,
+      "max_role_discard": 0.027877348887224707,
+      "max_weight_gradient_per_unit": 6.005259421919099,
+      "normal_filter": "omitted for this scoped shell: scoped cuff/trim projection: these shells are double-sided garment cards whose normals point both toward and away from the sleeve, so a normal test would reject the inner face of every band; the projection is restricted instead to explicitly paired distal sleeve faces, one side, two roles, bounded distance",
+      "piece_coverage": [
+       [
+        51,
+        34
+       ]
+      ],
+      "pieces": 1,
+      "policy": "project",
+      "residual": 0.0,
+      "seed_distance_max": 0.009308910322070275,
+      "seeded": 34,
+      "welded_anchors": 34
+     },
+     "cuff_r": {
+      "diffused": 0,
+      "iterations": 1,
+      "max_role_discard": 0.027877352508663744,
+      "max_weight_gradient_per_unit": 6.00526020203922,
+      "normal_filter": "omitted for this scoped shell: scoped cuff/trim projection: these shells are double-sided garment cards whose normals point both toward and away from the sleeve, so a normal test would reject the inner face of every band; the projection is restricted instead to explicitly paired distal sleeve faces, one side, two roles, bounded distance",
+      "piece_coverage": [
+       [
+        51,
+        34
+       ]
+      ],
+      "pieces": 1,
+      "policy": "project",
+      "residual": 0.0,
+      "seed_distance_max": 0.009308910322070275,
+      "seeded": 34,
+      "welded_anchors": 34
+     }
+    },
+    "unchanged_rows_verified": 5334
+   },
+   "digit_mass_on_fabric_max": 0.13906,
+   "identity": {
+    "hand_rows_identical": true,
+    "sleeve_rows_identical": true
+   },
+   "operation": "attach-shells",
+   "parameters": {
+    "max_distance": 0.02,
+    "policy": "project",
+    "scope": "cuff"
+   },
+   "plan_sha256": "b8b9dd7df871f0bbe0f01d804f1a4a9ad792b0a863ad8d4ccb84fbdaaade5248",
+   "promotable": true,
+   "promotion_rule": "zero additional torn edges versus artist in every matched sample, no additional crushed triangles, protected hand identical, and no welded seam opening wider than the artist reference (tolerance 0.1 mm)",
+   "samples": {
+    "arm raise (outward)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "arms down (inward, armpit compression)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.18s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 9,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 9,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.37s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 91,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.55s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 91,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.74s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 11,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 11,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.92s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 91,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=1.11s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 91,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=1.29s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=0.70s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=1.40s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 17,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 17,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=2.11s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=2.81s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=3.51s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 93,
+      "reference": 93
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=4.21s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=4.92s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.29s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.58s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.88s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.17s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.46s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.75s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=2.04s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "hands to chest (laughing)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 6,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 240,
+      "reference": 240
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 6,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "knitting (arms down-forward, elbows flexed)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 184,
+      "reference": 184
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "rest (T)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "wave (right arm up, elbow flexed)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 91,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    }
+   },
+   "seam_crack_increase_max_m": 0.0,
+   "shell_penetration_increase_max": 0,
+   "status": "candidate-unvalidated",
+   "summary": {
+    "max_additional_torn_in_a_sample": 0,
+    "samples": 30,
+    "samples_with_additional_crushed": [],
+    "samples_with_additional_torn_edges": [],
+    "torn_candidate_total": 181,
+    "torn_reference_total": 181
+   },
+   "torso_drag_max_on_fabric": 0.0
+  },
+  "A-project welded band (cuff+wraps) + trims, 2 cm": {
+   "operation": "attach-shells",
+   "parameters": {
+    "max_distance": 0.02,
+    "policy": "project",
+    "scope": "band+trims"
+   },
+   "plan_sha256": "8746d951a345e9d6649d15f505d573db2787def2fbc3572a5b52eceef00c2392",
+   "reason": "unseeded or insufficiently matched shell piece in trims_l",
+   "status": "refused"
+  },
+  "A-project welded band (cuff+wraps) + trims, 6 cm": {
+   "operation": "attach-shells",
+   "parameters": {
+    "max_distance": 0.06,
+    "policy": "project",
+    "scope": "band+trims"
+   },
+   "plan_sha256": "87d8913debbaf1d53c4c2eba29c2f0a2c2f6108889b1bbcd54220274024bbe9a",
+   "reason": "unseeded or insufficiently matched shell piece in trims_l",
+   "status": "refused"
+  },
+  "B-ring split cuff/wraps/trims shells (expected refusal: welded pieces split)": {
+   "operation": "attach-shells",
+   "parameters": {
+    "max_distance": 0.02,
+    "policy": "ring",
+    "scope": "all"
+   },
+   "plan_sha256": "2098199dceef09b24889bd92d6f8d3c89bde8a5450934abda677f020d151bbca",
+   "reason": "welded pieces split across shells cuff_l and wraps_l; list them as one shell",
+   "status": "refused"
+  },
+  "B-ring welded band (cuff+wraps) + trims, sleeve seam to hand skin": {
+   "candidate_sha256": "fe6582bdc2be61e70c6f16ec8e6142afd92b7b04bb6a0a5ae6f3e0977139f652",
+   "candidate_with_clips_sha256": "adac16fe0626fce03b97f37dd12b11d7c5a5e536f81068732a28ef0382f9fb85",
+   "coverage": {
+    "cuff": 68,
+    "hand": 0,
+    "sleeve": 0,
+    "trims": 1932,
+    "wraps": 748
+   },
+   "detail": {
+    "changed_vertices": 2816,
+    "max_discarded_weight": 1.1102230246251565e-16,
+    "method": "explicit hash-bound shell attachment; parents and protected rows preserved",
+    "protected": {
+     "hand_l": 977,
+     "hand_r": 977
+    },
+    "shells": {
+     "band_l": {
+      "axis": [
+       "lowerarm_l",
+       "hand_l"
+      ],
+      "end_fraction": 0.03510005634538834,
+      "end_region": "hand_l",
+      "end_t": 0.852091245412711,
+      "max_role_discard": 0.027877348887224707,
+      "max_weight_gradient_per_unit": 28.590534371802935,
+      "normal_filter": "omitted for this scoped shell: scoped cuff/trim projection: these shells are double-sided garment cards whose normals point both toward and away from the sleeve, so a normal test would reject the inner face of every band; the projection is restricted instead to explicitly paired distal sleeve faces, one side, two roles, bounded distance",
+      "piece_coverage": [
+       [
+        442,
+        46
+       ]
+      ],
+      "pieces": 1,
+      "policy": "ring",
+      "seam_fraction": 0.0,
+      "seam_ring_vertices": 14,
+      "seam_t": 0.28398881846370616,
+      "seed_distance_max": 0.019390380382143003,
+      "welded_anchors": 34
+     },
+     "band_r": {
+      "axis": [
+       "lowerarm_r",
+       "hand_r"
+      ],
+      "end_fraction": 0.03510005597513614,
+      "end_region": "hand_r",
+      "end_t": 0.852091245412711,
+      "max_role_discard": 0.027877352508663744,
+      "max_weight_gradient_per_unit": 28.590536489887906,
+      "normal_filter": "omitted for this scoped shell: scoped cuff/trim projection: these shells are double-sided garment cards whose normals point both toward and away from the sleeve, so a normal test would reject the inner face of every band; the projection is restricted instead to explicitly paired distal sleeve faces, one side, two roles, bounded distance",
+      "piece_coverage": [
+       [
+        442,
+        46
+       ]
+      ],
+      "pieces": 1,
+      "policy": "ring",
+      "seam_fraction": 0.0,
+      "seam_ring_vertices": 14,
+      "seam_t": 0.28398881846370616,
+      "seed_distance_max": 0.019390380382143003,
+      "welded_anchors": 34
+     },
+     "trims_l": {
+      "axis": [
+       "lowerarm_l",
+       "hand_l"
+      ],
+      "end_fraction": 0.03510005634538834,
+      "end_region": "hand_l",
+      "end_t": 0.852091245412711,
+      "max_role_discard": 0.0,
+      "max_weight_gradient_per_unit": 0.7411226352873204,
+      "normal_filter": "omitted for this scoped shell: scoped cuff/trim projection: these shells are double-sided garment cards whose normals point both toward and away from the sleeve, so a normal test would reject the inner face of every band; the projection is restricted instead to explicitly paired distal sleeve faces, one side, two roles, bounded distance",
+      "piece_coverage": [
+       [
+        183,
+        0
+       ],
+       [
+        92,
+        0
+       ],
+       [
+        104,
+        0
+       ],
+       [
+        80,
+        0
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        183,
+        0
+       ],
+       [
+        92,
+        0
+       ],
+       [
+        104,
+        0
+       ],
+       [
+        80,
+        0
+       ],
+       [
+        24,
+        0
+       ]
+      ],
+      "pieces": 10,
+      "policy": "ring",
+      "seam_fraction": 0.0,
+      "seam_ring_vertices": 14,
+      "seam_t": 0.28398881846370616,
+      "seed_distance_max": null,
+      "welded_anchors": 0
+     },
+     "trims_r": {
+      "axis": [
+       "lowerarm_r",
+       "hand_r"
+      ],
+      "end_fraction": 0.03510005597513614,
+      "end_region": "hand_r",
+      "end_t": 0.852091245412711,
+      "max_role_discard": 0.0,
+      "max_weight_gradient_per_unit": 0.7411226274696161,
+      "normal_filter": "omitted for this scoped shell: scoped cuff/trim projection: these shells are double-sided garment cards whose normals point both toward and away from the sleeve, so a normal test would reject the inner face of every band; the projection is restricted instead to explicitly paired distal sleeve faces, one side, two roles, bounded distance",
+      "piece_coverage": [
+       [
+        183,
+        0
+       ],
+       [
+        92,
+        0
+       ],
+       [
+        104,
+        0
+       ],
+       [
+        80,
+        0
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        183,
+        0
+       ],
+       [
+        92,
+        0
+       ],
+       [
+        104,
+        0
+       ],
+       [
+        80,
+        0
+       ],
+       [
+        24,
+        0
+       ]
+      ],
+      "pieces": 10,
+      "policy": "ring",
+      "seam_fraction": 0.0,
+      "seam_ring_vertices": 14,
+      "seam_t": 0.28398881846370616,
+      "seed_distance_max": null,
+      "welded_anchors": 0
+     }
+    },
+    "unchanged_rows_verified": 2620
+   },
+   "digit_mass_on_fabric_max": 0.13906,
+   "identity": {
+    "hand_rows_identical": true,
+    "sleeve_rows_identical": true
+   },
+   "operation": "attach-shells",
+   "parameters": {
+    "max_distance": 0.02,
+    "policy": "ring",
+    "scope": "band+trims"
+   },
+   "plan_sha256": "318b5260592cc23ec46086ecb3c7000ff43d727d5b46e33046d2bf9f17736fab",
+   "promotable": true,
+   "promotion_rule": "zero additional torn edges versus artist in every matched sample, no additional crushed triangles, protected hand identical, and no welded seam opening wider than the artist reference (tolerance 0.1 mm)",
+   "samples": {
+    "arm raise (outward)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "arms down (inward, armpit compression)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0008,
+       "p95_m": 0.00053
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00087,
+       "p95_m": 0.00079
+      },
+      "wraps": {
+       "max_m": 0.00071,
+       "p95_m": 0.00069
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 70,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.18s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 9,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00166,
+       "p95_m": 0.00094
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00173,
+       "p95_m": 0.00145
+      },
+      "wraps": {
+       "max_m": 0.00107,
+       "p95_m": 0.00085
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 75,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 9,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.37s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00174,
+       "p95_m": 0.00094
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00302,
+       "p95_m": 0.00248
+      },
+      "wraps": {
+       "max_m": 0.00168,
+       "p95_m": 0.00126
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 88,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.55s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00168,
+       "p95_m": 0.00088
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00319,
+       "p95_m": 0.0027
+      },
+      "wraps": {
+       "max_m": 0.00216,
+       "p95_m": 0.00143
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.74s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 11,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00167,
+       "p95_m": 0.00087
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00306,
+       "p95_m": 0.00261
+      },
+      "wraps": {
+       "max_m": 0.00225,
+       "p95_m": 0.00156
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 93,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 11,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.92s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00172,
+       "p95_m": 0.00091
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00312,
+       "p95_m": 0.00265
+      },
+      "wraps": {
+       "max_m": 0.00221,
+       "p95_m": 0.00151
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 89,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=1.11s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00182,
+       "p95_m": 0.00105
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00247,
+       "p95_m": 0.00206
+      },
+      "wraps": {
+       "max_m": 0.00143,
+       "p95_m": 0.00103
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 81,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=1.29s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00083,
+       "p95_m": 0.00057
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00073,
+       "p95_m": 0.00069
+      },
+      "wraps": {
+       "max_m": 0.00059,
+       "p95_m": 0.00058
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 68,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00136,
+       "p95_m": 0.00076
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00328,
+       "p95_m": 0.00274
+      },
+      "wraps": {
+       "max_m": 0.003,
+       "p95_m": 0.00255
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 115,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=0.70s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00207,
+       "p95_m": 0.00126
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00264,
+       "p95_m": 0.0023
+      },
+      "wraps": {
+       "max_m": 0.00179,
+       "p95_m": 0.00151
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 89,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=1.40s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 17,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00204,
+       "p95_m": 0.00126
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0027,
+       "p95_m": 0.00226
+      },
+      "wraps": {
+       "max_m": 0.00164,
+       "p95_m": 0.0013
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 90,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 17,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=2.11s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00224,
+       "p95_m": 0.00146
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00331,
+       "p95_m": 0.00259
+      },
+      "wraps": {
+       "max_m": 0.00221,
+       "p95_m": 0.00188
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 83,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=2.81s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00226,
+       "p95_m": 0.00146
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00319,
+       "p95_m": 0.0025
+      },
+      "wraps": {
+       "max_m": 0.0021,
+       "p95_m": 0.00178
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 84,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=3.51s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00236,
+       "p95_m": 0.0015
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00315,
+       "p95_m": 0.00244
+      },
+      "wraps": {
+       "max_m": 0.00225,
+       "p95_m": 0.00189
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 82,
+      "reference": 93
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=4.21s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00179,
+       "p95_m": 0.00092
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00142,
+       "p95_m": 0.00125
+      },
+      "wraps": {
+       "max_m": 0.00096,
+       "p95_m": 0.00081
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 91,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=4.92s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00136,
+       "p95_m": 0.00076
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00328,
+       "p95_m": 0.00274
+      },
+      "wraps": {
+       "max_m": 0.003,
+       "p95_m": 0.00255
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 115,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00157,
+       "p95_m": 0.00114
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.0026
+      },
+      "wraps": {
+       "max_m": 0.00213,
+       "p95_m": 0.00185
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.29s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00157,
+       "p95_m": 0.00115
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.0026
+      },
+      "wraps": {
+       "max_m": 0.00213,
+       "p95_m": 0.00185
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.58s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00158,
+       "p95_m": 0.00115
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.00261
+      },
+      "wraps": {
+       "max_m": 0.00214,
+       "p95_m": 0.00184
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.88s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00158,
+       "p95_m": 0.00115
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.00262
+      },
+      "wraps": {
+       "max_m": 0.00215,
+       "p95_m": 0.00184
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.17s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00158,
+       "p95_m": 0.00115
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.00263
+      },
+      "wraps": {
+       "max_m": 0.00215,
+       "p95_m": 0.00184
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.46s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00158,
+       "p95_m": 0.00114
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.00262
+      },
+      "wraps": {
+       "max_m": 0.00214,
+       "p95_m": 0.00184
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.75s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00157,
+       "p95_m": 0.00115
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.0026
+      },
+      "wraps": {
+       "max_m": 0.00214,
+       "p95_m": 0.00185
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=2.04s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00157,
+       "p95_m": 0.00115
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.00307,
+       "p95_m": 0.0026
+      },
+      "wraps": {
+       "max_m": 0.00213,
+       "p95_m": 0.00185
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 74,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "hands to chest (laughing)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 6,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0025,
+       "p95_m": 0.00151
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.00152,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 240,
+      "reference": 240
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 6,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "knitting (arms down-forward, elbows flexed)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00205,
+       "p95_m": 0.00122
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.00122,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 184,
+      "reference": 184
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "rest (T)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "wave (right arm up, elbow flexed)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00196,
+       "p95_m": 0.00096
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.00119,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 91,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    }
+   },
+   "seam_crack_increase_max_m": 0.0,
+   "shell_penetration_increase_max": 23,
+   "status": "candidate-unvalidated",
+   "summary": {
+    "max_additional_torn_in_a_sample": 0,
+    "samples": 30,
+    "samples_with_additional_crushed": [],
+    "samples_with_additional_torn_edges": [],
+    "torn_candidate_total": 181,
+    "torn_reference_total": 181
+   },
+   "torso_drag_max_on_fabric": 0.0
+  },
+  "naive-transfer (existing transfer-weights, 8 cm, no normal filter)": {
+   "candidate_sha256": "116039f0ed6d8b88ad358789728d47e175a78af6569b8da752bc156b6eb018ef",
+   "candidate_with_clips_sha256": "ec585e2101de07f52a0133ffd0a1eacf4d4a068bd2a52ef6692f3e8202ff41f9",
+   "coverage": {
+    "cuff": 66,
+    "hand": 1902,
+    "sleeve": 560,
+    "trims": 466,
+    "wraps": 224
+   },
+   "detail": {
+    "inpainted": 0,
+    "matched": 5436,
+    "max_discarded_weight": 0.040629345592381405
+   },
+   "digit_mass_on_fabric_max": 0.22272,
+   "identity": {
+    "hand_rows_identical": false,
+    "sleeve_rows_identical": false
+   },
+   "matches_recorded_naive_candidate": true,
+   "operation": "transfer-weights",
+   "parameters": null,
+   "plan_sha256": "b2be6b2de16d72138285fd182c81a69709a11a195f09d8210b690db0fbfd5fe3",
+   "promotable": false,
+   "promotion_rule": "zero additional torn edges versus artist in every matched sample, no additional crushed triangles, protected hand identical, and no welded seam opening wider than the artist reference (tolerance 0.1 mm)",
+   "samples": {
+    "arm raise (outward)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.01269,
+       "p95_m": 0.00601
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "arms down (inward, armpit compression)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.01901,
+       "p95_m": 0.00902
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00311,
+      "torn": {
+       "cuff": 0,
+       "hand": 22,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0021,
+       "p95_m": 0.00134
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00988
+      },
+      "sleeve": {
+       "max_m": 0.02134,
+       "p95_m": 0.00864
+      },
+      "trims": {
+       "max_m": 0.00311,
+       "p95_m": 0.00069
+      },
+      "wraps": {
+       "max_m": 0.00118,
+       "p95_m": 0.00035
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.18s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00997,
+      "torn": {
+       "cuff": 0,
+       "hand": 13,
+       "sleeve": 3,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00353,
+       "p95_m": 0.00273
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00882
+      },
+      "sleeve": {
+       "max_m": 0.02023,
+       "p95_m": 0.00925
+      },
+      "trims": {
+       "max_m": 0.00997,
+       "p95_m": 0.00148
+      },
+      "wraps": {
+       "max_m": 0.00201,
+       "p95_m": 0.00046
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 9,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.37s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01694,
+      "torn": {
+       "cuff": 0,
+       "hand": 11,
+       "sleeve": 1,
+       "trims": 2,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00285,
+       "p95_m": 0.00203
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00594
+      },
+      "sleeve": {
+       "max_m": 0.01913,
+       "p95_m": 0.00728
+      },
+      "trims": {
+       "max_m": 0.01694,
+       "p95_m": 0.00241
+      },
+      "wraps": {
+       "max_m": 0.00144,
+       "p95_m": 0.00065
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.55s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01822,
+      "torn": {
+       "cuff": 0,
+       "hand": 11,
+       "sleeve": 1,
+       "trims": 3,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00264,
+       "p95_m": 0.00191
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00559
+      },
+      "sleeve": {
+       "max_m": 0.01866,
+       "p95_m": 0.00733
+      },
+      "trims": {
+       "max_m": 0.01822,
+       "p95_m": 0.00275
+      },
+      "wraps": {
+       "max_m": 0.00127,
+       "p95_m": 0.00065
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 7,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.74s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01769,
+      "torn": {
+       "cuff": 0,
+       "hand": 22,
+       "sleeve": 1,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00261,
+       "p95_m": 0.00189
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00988
+      },
+      "sleeve": {
+       "max_m": 0.01853,
+       "p95_m": 0.00712
+      },
+      "trims": {
+       "max_m": 0.01769,
+       "p95_m": 0.00275
+      },
+      "wraps": {
+       "max_m": 0.00131,
+       "p95_m": 0.00065
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 11,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=0.92s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01792,
+      "torn": {
+       "cuff": 0,
+       "hand": 22,
+       "sleeve": 1,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00269,
+       "p95_m": 0.00197
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00988
+      },
+      "sleeve": {
+       "max_m": 0.01879,
+       "p95_m": 0.00735
+      },
+      "trims": {
+       "max_m": 0.01792,
+       "p95_m": 0.00275
+      },
+      "wraps": {
+       "max_m": 0.00126,
+       "p95_m": 0.00065
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=1.11s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01392,
+      "torn": {
+       "cuff": 0,
+       "hand": 22,
+       "sleeve": 3,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00354,
+       "p95_m": 0.00277
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00988
+      },
+      "sleeve": {
+       "max_m": 0.02017,
+       "p95_m": 0.00801
+      },
+      "trims": {
+       "max_m": 0.01392,
+       "p95_m": 0.00206
+      },
+      "wraps": {
+       "max_m": 0.00199,
+       "p95_m": 0.00061
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip consume t=1.29s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00249,
+      "torn": {
+       "cuff": 0,
+       "hand": 22,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0021,
+       "p95_m": 0.00146
+      },
+      "hand": {
+       "max_m": 0.02152,
+       "p95_m": 0.00988
+      },
+      "sleeve": {
+       "max_m": 0.02129,
+       "p95_m": 0.00852
+      },
+      "trims": {
+       "max_m": 0.00249,
+       "p95_m": 0.00061
+      },
+      "wraps": {
+       "max_m": 0.00118,
+       "p95_m": 0.00034
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 6,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 10,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00987,
+      "torn": {
+       "cuff": 0,
+       "hand": 9,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00279,
+       "p95_m": 0.00227
+      },
+      "hand": {
+       "max_m": 0.02315,
+       "p95_m": 0.00461
+      },
+      "sleeve": {
+       "max_m": 0.01933,
+       "p95_m": 0.01111
+      },
+      "trims": {
+       "max_m": 0.00987,
+       "p95_m": 0.00189
+      },
+      "wraps": {
+       "max_m": 0.00211,
+       "p95_m": 0.00079
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=0.70s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 4,
+       "sleeve": 1,
+       "trims": 2,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01575,
+      "torn": {
+       "cuff": 0,
+       "hand": 13,
+       "sleeve": 3,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00361,
+       "p95_m": 0.00297
+      },
+      "hand": {
+       "max_m": 0.02049,
+       "p95_m": 0.00691
+      },
+      "sleeve": {
+       "max_m": 0.01856,
+       "p95_m": 0.01072
+      },
+      "trims": {
+       "max_m": 0.01575,
+       "p95_m": 0.00247
+      },
+      "wraps": {
+       "max_m": 0.00214,
+       "p95_m": 0.00063
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=1.40s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01591,
+      "torn": {
+       "cuff": 0,
+       "hand": 17,
+       "sleeve": 4,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00341,
+       "p95_m": 0.00289
+      },
+      "hand": {
+       "max_m": 0.02329,
+       "p95_m": 0.00574
+      },
+      "sleeve": {
+       "max_m": 0.03058,
+       "p95_m": 0.01211
+      },
+      "trims": {
+       "max_m": 0.01591,
+       "p95_m": 0.00237
+      },
+      "wraps": {
+       "max_m": 0.00202,
+       "p95_m": 0.00072
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 17,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=2.11s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 4,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01814,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 4,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00362,
+       "p95_m": 0.003
+      },
+      "hand": {
+       "max_m": 0.02338,
+       "p95_m": 0.00586
+      },
+      "sleeve": {
+       "max_m": 0.02705,
+       "p95_m": 0.01206
+      },
+      "trims": {
+       "max_m": 0.01814,
+       "p95_m": 0.00243
+      },
+      "wraps": {
+       "max_m": 0.00215,
+       "p95_m": 0.00081
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=2.81s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 4,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01761,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 4,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00369,
+       "p95_m": 0.00303
+      },
+      "hand": {
+       "max_m": 0.02353,
+       "p95_m": 0.00579
+      },
+      "sleeve": {
+       "max_m": 0.02725,
+       "p95_m": 0.01207
+      },
+      "trims": {
+       "max_m": 0.01761,
+       "p95_m": 0.00237
+      },
+      "wraps": {
+       "max_m": 0.00219,
+       "p95_m": 0.00079
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=3.51s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 4,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01712,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 4,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0039,
+       "p95_m": 0.0032
+      },
+      "hand": {
+       "max_m": 0.02372,
+       "p95_m": 0.00579
+      },
+      "sleeve": {
+       "max_m": 0.02647,
+       "p95_m": 0.01239
+      },
+      "trims": {
+       "max_m": 0.01712,
+       "p95_m": 0.00226
+      },
+      "wraps": {
+       "max_m": 0.00231,
+       "p95_m": 0.00086
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 93,
+      "reference": 93
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 18,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=4.21s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 4,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0062,
+      "torn": {
+       "cuff": 0,
+       "hand": 13,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00341,
+       "p95_m": 0.00277
+      },
+      "hand": {
+       "max_m": 0.02162,
+       "p95_m": 0.00529
+      },
+      "sleeve": {
+       "max_m": 0.01678,
+       "p95_m": 0.00986
+      },
+      "trims": {
+       "max_m": 0.0062,
+       "p95_m": 0.00115
+      },
+      "wraps": {
+       "max_m": 0.00202,
+       "p95_m": 0.00042
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 2,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 12,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip greeting t=4.92s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 3,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00987,
+      "torn": {
+       "cuff": 0,
+       "hand": 9,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00279,
+       "p95_m": 0.00227
+      },
+      "hand": {
+       "max_m": 0.02315,
+       "p95_m": 0.00461
+      },
+      "sleeve": {
+       "max_m": 0.01933,
+       "p95_m": 0.01111
+      },
+      "trims": {
+       "max_m": 0.00987,
+       "p95_m": 0.00189
+      },
+      "wraps": {
+       "max_m": 0.00211,
+       "p95_m": 0.00079
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 5,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.00s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01554,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00298,
+       "p95_m": 0.0024
+      },
+      "hand": {
+       "max_m": 0.00749,
+       "p95_m": 0.0017
+      },
+      "sleeve": {
+       "max_m": 0.01978,
+       "p95_m": 0.01078
+      },
+      "trims": {
+       "max_m": 0.01554,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.0017,
+       "p95_m": 0.00097
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.29s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01556,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00298,
+       "p95_m": 0.00241
+      },
+      "hand": {
+       "max_m": 0.00736,
+       "p95_m": 0.00162
+      },
+      "sleeve": {
+       "max_m": 0.01968,
+       "p95_m": 0.01077
+      },
+      "trims": {
+       "max_m": 0.01556,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.0017,
+       "p95_m": 0.00096
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.58s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0156,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.003,
+       "p95_m": 0.00244
+      },
+      "hand": {
+       "max_m": 0.0071,
+       "p95_m": 0.0016
+      },
+      "sleeve": {
+       "max_m": 0.01947,
+       "p95_m": 0.01074
+      },
+      "trims": {
+       "max_m": 0.0156,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.00171,
+       "p95_m": 0.00095
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=0.88s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01564,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00301,
+       "p95_m": 0.00246
+      },
+      "hand": {
+       "max_m": 0.00685,
+       "p95_m": 0.00158
+      },
+      "sleeve": {
+       "max_m": 0.01926,
+       "p95_m": 0.01066
+      },
+      "trims": {
+       "max_m": 0.01564,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.00172,
+       "p95_m": 0.00096
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.17s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01565,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00301,
+       "p95_m": 0.00246
+      },
+      "hand": {
+       "max_m": 0.00681,
+       "p95_m": 0.00157
+      },
+      "sleeve": {
+       "max_m": 0.01918,
+       "p95_m": 0.01062
+      },
+      "trims": {
+       "max_m": 0.01565,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.00172,
+       "p95_m": 0.00096
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.46s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01562,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.003,
+       "p95_m": 0.00244
+      },
+      "hand": {
+       "max_m": 0.00701,
+       "p95_m": 0.00162
+      },
+      "sleeve": {
+       "max_m": 0.01935,
+       "p95_m": 0.0107
+      },
+      "trims": {
+       "max_m": 0.01562,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.00171,
+       "p95_m": 0.00095
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=1.75s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01557,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00299,
+       "p95_m": 0.00242
+      },
+      "hand": {
+       "max_m": 0.00731,
+       "p95_m": 0.00166
+      },
+      "sleeve": {
+       "max_m": 0.01961,
+       "p95_m": 0.01076
+      },
+      "trims": {
+       "max_m": 0.01557,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.0017,
+       "p95_m": 0.00096
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "clip sitting-idle t=2.04s": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 1,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.01554,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 1,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00298,
+       "p95_m": 0.0024
+      },
+      "hand": {
+       "max_m": 0.00748,
+       "p95_m": 0.0017
+      },
+      "sleeve": {
+       "max_m": 0.01977,
+       "p95_m": 0.01078
+      },
+      "trims": {
+       "max_m": 0.01554,
+       "p95_m": 0.00319
+      },
+      "wraps": {
+       "max_m": 0.0017,
+       "p95_m": 0.00097
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "hands to chest (laughing)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00222,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00439,
+       "p95_m": 0.00391
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.01734,
+       "p95_m": 0.01097
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.00263,
+       "p95_m": 0.00014
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 240,
+      "reference": 240
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 6,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "knitting (arms down-forward, elbows flexed)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 2,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00177,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00345,
+       "p95_m": 0.0031
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.02139,
+       "p95_m": 0.00966
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0021,
+       "p95_m": 0.00012
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 184,
+      "reference": 184
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "rest (T)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 92
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    },
+    "wave (right arm up, elbow flexed)": {
+     "candidate": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.00177,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      }
+     },
+     "deviation": {
+      "cuff": {
+       "max_m": 0.00353,
+       "p95_m": 0.00283
+      },
+      "hand": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "sleeve": {
+       "max_m": 0.01901,
+       "p95_m": 0.00707
+      },
+      "trims": {
+       "max_m": 0.0,
+       "p95_m": 0.0
+      },
+      "wraps": {
+       "max_m": 0.00208,
+       "p95_m": 0.0
+      }
+     },
+     "inside_body_shells": {
+      "candidate": 92,
+      "reference": 91
+     },
+     "reference": {
+      "crushed": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 1,
+       "trims": 0,
+       "wraps": 0
+      },
+      "seam_crack_max_m": 0.0,
+      "torn": {
+       "cuff": 0,
+       "hand": 0,
+       "sleeve": 0,
+       "trims": 0,
+       "wraps": 0
+      }
+     }
+    }
+   },
+   "seam_crack_increase_max_m": 0.01822,
+   "shell_penetration_increase_max": 1,
+   "status": "candidate-unvalidated",
+   "summary": {
+    "max_additional_torn_in_a_sample": 15,
+    "samples": 30,
+    "samples_with_additional_crushed": [
+     "knitting (arms down-forward, elbows flexed)",
+     "clip greeting t=0.70s",
+     "clip greeting t=1.40s",
+     "clip greeting t=2.11s",
+     "clip greeting t=2.81s",
+     "clip greeting t=3.51s",
+     "clip greeting t=4.21s",
+     "clip sitting-idle t=0.00s",
+     "clip sitting-idle t=0.29s",
+     "clip sitting-idle t=0.58s",
+     "clip sitting-idle t=0.88s",
+     "clip sitting-idle t=1.17s",
+     "clip sitting-idle t=1.46s",
+     "clip sitting-idle t=1.75s",
+     "clip sitting-idle t=2.04s",
+     "clip consume t=0.92s"
+    ],
+    "samples_with_additional_torn_edges": [
+     "hands to chest (laughing)",
+     "wave (right arm up, elbow flexed)",
+     "clip greeting t=0.00s",
+     "clip greeting t=0.70s",
+     "clip greeting t=1.40s",
+     "clip greeting t=2.11s",
+     "clip greeting t=2.81s",
+     "clip greeting t=3.51s",
+     "clip greeting t=4.21s",
+     "clip greeting t=4.92s",
+     "clip sitting-idle t=0.00s",
+     "clip sitting-idle t=0.29s",
+     "clip sitting-idle t=0.58s",
+     "clip sitting-idle t=0.88s",
+     "clip sitting-idle t=1.17s",
+     "clip sitting-idle t=1.46s",
+     "clip sitting-idle t=1.75s",
+     "clip sitting-idle t=2.04s",
+     "clip consume t=0.00s",
+     "clip consume t=0.18s",
+     "clip consume t=0.37s",
+     "clip consume t=0.55s",
+     "clip consume t=0.74s",
+     "clip consume t=0.92s",
+     "clip consume t=1.11s",
+     "clip consume t=1.29s"
+    ],
+    "torn_candidate_total": 330,
+    "torn_reference_total": 181
+   },
+   "torso_drag_max_on_fabric": 0.0
+  }
+ }
+}

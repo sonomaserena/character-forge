@@ -1,0 +1,227 @@
+{
+ "arm": {
+  "elbow_blend": 0.075,
+  "fore_length": 0.185,
+  "hand_length": 0.15,
+  "mitten_half_thickness": 0.052,
+  "mitten_half_width": 0.08,
+  "pose_angle_deg": 45.0,
+  "radius_elbow": 0.073,
+  "radius_upper": 0.082,
+  "radius_wrist": 0.064,
+  "upper_length": 0.205,
+  "wrist_blend": 0.035
+ },
+ "axes": "+Y up, +Z forward, +X anatomical left; floor y=0; identity rest rotations",
+ "ears": {
+  "center_drop_ref": 0.099,
+  "center_z": -0.015,
+  "embed": 0.03,
+  "half_height": 0.076,
+  "half_thick": 0.06,
+  "half_width": 0.056,
+  "protrusion_ref": 0.1
+ },
+ "foot": {
+  "exponent": 2.6,
+  "half_width": 0.15,
+  "heel_z": -0.17,
+  "height": 0.175,
+  "toe_joint_y": 0.04,
+  "toe_joint_z": 0.14,
+  "toe_z": 0.225
+ },
+ "garment": {
+  "boot_offset": 0.016,
+  "boot_top_y": 0.235,
+  "collar_bottom_y": 1.01,
+  "collar_offset": 0.032,
+  "collar_top_y": 1.112,
+  "cuff_length": 0.055,
+  "cuff_offset": 0.034,
+  "hair_offset": 0.014,
+  "knit_rib_depth": 0.0025,
+  "sleeve_offset": 0.024,
+  "sweater_hem_y_ref": 0.56,
+  "sweater_offset": 0.024,
+  "trouser_hem_y": 0.175,
+  "trouser_offset": 0.012,
+  "trouser_waist_y_ref": 0.74
+ },
+ "head": {
+  "bottom_exponent": 2.4,
+  "center_z": -0.01,
+  "depth_ref": 0.63,
+  "top_exponent": 2.0,
+  "width_ref": 0.601
+ },
+ "head_adjustment": {
+  "definition": "head envelope = top of skull to chin on the bare head (no hair), measured on the generated geometry",
+  "ratio": 1.0434782608695652,
+  "reference_heads_tall": 2.88,
+  "target_heads_tall": 2.76
+ },
+ "height": 1.7,
+ "hip": {
+  "pivot_x": 0.152,
+  "pivot_y": 0.548,
+  "socket_radius": 0.124
+ },
+ "joints_y": {
+  "Head": 1.115,
+  "Hips": 0.6,
+  "Spine": 0.9,
+  "Spine01": 0.8,
+  "Spine02": 0.7,
+  "neck": 1.035
+ },
+ "leg": {
+  "ankle_y": 0.11,
+  "knee_blend": 0.12,
+  "knee_y": 0.292,
+  "radius_ankle": 0.098,
+  "radius_knee": 0.112,
+  "radius_thigh": 0.124
+ },
+ "neck": {
+  "radius": 0.1,
+  "top_y": 1.215
+ },
+ "nose": {
+  "center_drop_ref": 0.088,
+  "radius": 0.034
+ },
+ "reference": {
+  "path": "library/references/CF-01-P-Humanoid-Master-Body-Production-Turnaround.jpeg",
+  "pixels": [
+   1536,
+   768
+  ],
+  "sha256": "6c68b5ee7b7d7c189590bf8351743d65ed44cc2268fbadc0dd661777cc0ea8ab"
+ },
+ "reference_neck_base_y": 1.07,
+ "seat": [
+  [
+   0.47,
+   0.94,
+   0.9
+  ],
+  [
+   0.452,
+   0.78,
+   0.8
+  ],
+  [
+   0.44,
+   0.55,
+   0.62
+  ]
+ ],
+ "shoulder": {
+  "clavicle_x": 0.06,
+  "pivot_x": 0.18,
+  "pivot_y": 0.95,
+  "socket_radius": 0.086
+ },
+ "tessellation": {
+  "arm_segments": 20,
+  "foot_rings": 12,
+  "foot_segments": 20,
+  "head_rings": 26,
+  "head_segments": 36,
+  "leg_segments": 22,
+  "torso_rings": 30,
+  "torso_segments": 36
+ },
+ "thumb": {
+  "base_s": 0.035,
+  "base_v": 0.056,
+  "length": 0.07,
+  "radius": 0.031,
+  "tilt_deg": 52.0
+ },
+ "torso_bottom_y_ref": 0.43,
+ "torso_exponent": 2.25,
+ "torso_ref_rings": [
+  [
+   0.506,
+   0.268,
+   0.15,
+   0.15
+  ],
+  [
+   0.537,
+   0.272,
+   0.184,
+   0.174
+  ],
+  [
+   0.569,
+   0.268,
+   0.207,
+   0.197
+  ],
+  [
+   0.617,
+   0.261,
+   0.225,
+   0.212
+  ],
+  [
+   0.655,
+   0.255,
+   0.236,
+   0.22
+  ],
+  [
+   0.712,
+   0.245,
+   0.24,
+   0.222
+  ],
+  [
+   0.758,
+   0.232,
+   0.24,
+   0.22
+  ],
+  [
+   0.82,
+   0.215,
+   0.228,
+   0.205
+  ],
+  [
+   0.884,
+   0.2,
+   0.2,
+   0.181
+  ],
+  [
+   0.947,
+   0.178,
+   0.173,
+   0.157
+  ],
+  [
+   1.01,
+   0.143,
+   0.139,
+   0.134
+  ],
+  [
+   1.045,
+   0.117,
+   0.118,
+   0.116
+  ],
+  [
+   1.07,
+   0.103,
+   0.104,
+   0.104
+  ]
+ ],
+ "units": "Workshop model units; total height 1.70",
+ "version": "cf04-master-body-0.1"
+}

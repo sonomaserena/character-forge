@@ -26,6 +26,36 @@ Separate indexed donor and target primitives within one skinned mesh share coord
 
 Original constrained-transfer baseline, not the published Robust Skin Weights Transfer solver. No automatic anatomy, cross-file/transformed-mesh transfer or fused garment separation. Verify correspondence and both inward/outward motions. Current Workshop body replay cannot validate a whole multi-primitive assembly; use appropriate client-specific checks.
 
+## Explicit cross-shell attachment (opt-in)
+
+    python -m characterforge.advanced attach-shells --source assembly.glb --sha256 SOURCE_SHA --plan attach.json --output staging/attached.glb
+
+    {"mesh":0,"primitive":1,"side_axis":0,
+     "parents":[{"id":"sleeve_l","side":"left","vertices":[...],"positions_sha256":"..."}],
+     "protected":[{"id":"hand_l","side":"left","vertices":[...],"positions_sha256":"..."}],
+     "shells":[{"id":"cuff_l","side":"left","parent":"sleeve_l","vertices":[...],"positions_sha256":"...",
+                "parent_faces":[...],"allowed_joints":["lowerarm_l","hand_l"],"max_distance":0.02,"max_role_discard":0.05,
+                "policy":"project","min_normal_dot":null,"normal_filter_note":"why the normal test is omitted for this shell"}]}
+
+This operation weights a garment shell that is a separate connected piece, such as a cuff, a band or a trim, from the shell it belongs to. It is a separate operation from `transfer-weights`, whose behaviour is unchanged. Every vertex set is named by explicit IDs and bound to its rest positions by `positions_sha256` (SHA-256 of the float32 positions in the listed order; `advanced.positions_digest`). The tool refuses when:
+
+- sets overlap;
+- a set is empty, mixed-side or on the wrong side (sign of the `side_axis` coordinate, +X anatomical left);
+- a shell shares a triangle with anything outside itself;
+- parent faces lie outside the parent set;
+- joints are unknown;
+- parent weight outside the allowed roles exceeds `max_role_discard`;
+- the normal filter is omitted without a recorded reason.
+
+Parents and protected sets keep their rows. The tool checks every unlisted row against the decoded original before writing.
+
+Two policies:
+
+- **`project`**: closest barycentric projection of each shell vertex onto the explicitly paired parent faces, within `max_distance`, restricted to `allowed_joints`. Matched vertices become Dirichlet seeds, and harmonic diffusion runs only inside the shell. The diffusion graph is index adjacency plus coincident rest positions inside the shell, so UV seams cannot crack. Every piece of the shell must receive a seed (`min_piece_coverage`), and diffusion must converge, or the tool refuses. Proximity never crosses into a shell that the plan does not name.
+- **`ring`**: a stiff band's weights depend only on its axial coordinate `t` between two named joints (`axis_joints`). The field starts at the parent's own distal end ring, which is measured from the parent's weights, and ends at the proximal ring of a named `ring_end_region`, which is also measured. In between it uses a smoothstep. Every shell that shares the parent and the end region therefore evaluates one continuous field across the wrist, and each ring of a band carries one weight, so it stays round.
+
+Output keeps four normalized influences with the 5% pruning refusal, and reports per-shell seeds, coverage, maximum seed distance, role discard, maximum weight gradient and the normal-filter decision. Results so far are in [cross-shell-weighting-2026-11-29.json](../library/evidence/cross-shell-weighting-2026-11-29.json) and [the master-body cuff study](../library/master-body/README.md#cuff-weighting). On the CC0 donor, ring and projection-plus-ring added zero torn edges against the artist weights in all 30 matched samples. On the prototype's short cuff, projection beat ring under wrist twist. Neither result promotes a policy in general. Validate each garment in its own motions.
+
 ## Native skeletal binding
 
     python -m characterforge.rigtools bind-template --source unrigged.glb --sha256 SOURCE_SHA --plan bind.json --output staging/bound.glb
