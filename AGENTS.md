@@ -4,7 +4,7 @@ CharacterForge serves technical artists and coding assistants. First identify th
 
 ## Executable milestone
 
-The owner approved the foundation at `b28cfd1`. Use the [shared skill](.agents/skills/character-engineering/SKILL.md) for read-only inspection and motion evaluation. Keep client operations local and preserve the Workshop's production gates.
+The owner approved the foundation at `b28cfd1`. Use the [shared operating rules](docs/skill-runtime.md) and select the smallest applicable specialist from the [skill directory](README.md#specialized-agent-skills). Use the [character-engineering coordinator](.agents/skills/character-engineering/SKILL.md) for multi-specialty assignments. Keep client operations local and preserve the Workshop's production gates.
 
 ## Working on a case
 

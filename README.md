@@ -18,6 +18,21 @@ Each command emits report v1 as JSON. The optional private cache stores complete
 
 The [engineering tools guide](docs/engineering-tools.md) documents two native GLB operations (degenerate-face cleanup and region-constrained weight diffusion) with five synthetic regression tests, plus an optional Blender background adapter for template binding, unrigged cleanup and garment weight transfer. Blender execution is not yet verified. Candidate outputs are unvalidated; no live asset changes are authorized by these tools.
 
+## Specialized agent skills
+
+Six canonical workflows are available for explicit use through repository access or supported skill discovery. Read [shared operating rules and capability ledger](docs/skill-runtime.md).
+
+| Skill | Use |
+|---|---|
+| [Character engineering](.agents/skills/character-engineering/SKILL.md) | Coordinate a complete engineering assignment |
+| [Mesh topology](.agents/skills/mesh-topology/SKILL.md) | Diagnose connectivity, repair and retopology |
+| [Rigging and skinning](.agents/skills/rigging-and-skinning/SKILL.md) | Fit skeletons and correct weights |
+| [Garment deformation](.agents/skills/garment-deformation/SKILL.md) | Diagnose clothing and choose transfer methods |
+| [Animation engineering](.agents/skills/animation-engineering/SKILL.md) | Correctives, contacts, retargeting and motion |
+| [Character validation](.agents/skills/character-validation/SKILL.md) | Full motion suite, parts, export and runtime review |
+
+Example: "Use CharacterForge's garment-deformation skill to diagnose this sleeve; do not change the live asset." An assistant with no runner must use stored evidence or describe the missing capability. No new host installation, backend or automatic activation is implied. [Frozen skill evaluation scenarios](tests/skills/scenarios.json).
+
 ## Approved foundation · 29 November 2026
 
 Start with the [architectural blueprint](docs/foundation/architecture.md). Mrs. Birdsong supplies a particularly good test. Her replacement meets the file budget and its manifest says `validated`, yet her knitting pose still stretches 35 edges beyond twice their rest length.
