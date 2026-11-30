@@ -1,0 +1,986 @@
+{
+ "assembled": {
+  "bytes": 763688,
+  "draw_calls": 20,
+  "file": "birdsong.glb",
+  "prefix": "the complete C3-face binary buffer is the byte prefix of this file's buffer",
+  "sha256": "117a916ad15b5612799b42d81742ac490630066e664c68e6a295f07c956f91e9",
+  "triangles": 14659
+ },
+ "base": {
+  "C3-body": {
+   "path": "library/hybrid-surface-refinement/C3-body.glb",
+   "sha256": "851aae678e54837c40abf62a04cfee7eb17960121bdd9b201ea4a075acbb6c0d"
+  },
+  "C3-face": {
+   "bytes": 416520,
+   "path": "library/facial-construction/C3-face.glb",
+   "sha256": "f4f1853ccfb03cbb709e52abd13a30c8b4b685076b16db5a001467f74ee59b84"
+  },
+  "facial_clips": 8,
+  "facial_meshes": 7
+ },
+ "body_adaptations": {
+  "geometry": "none",
+  "skeleton": "none",
+  "visibility": {
+   "hidden_face_ids_sha256": "18e5b910cf9a6447151a301170fce1c3375d450b488e2689ace4a5393897a83b",
+   "hidden_faces": 6659,
+   "rule": "faces whose three vertices are covered: hair cap interior, nose cap, trunk under the sweater and collar, arms inside the sleeves, legs and feet inside trousers and boots",
+   "visible_faces": 3341
+  },
+  "weights": "none"
+ },
+ "components": {
+  "boots": {
+   "attachment": "skinned to the 24-joint C3 skeleton, weights transferred from the C3 body",
+   "bytes": 41212,
+   "depends_on": [
+    "C3 feet and lower legs",
+    "trouser hem (shaft clamped inside it)",
+    "24-joint C3 skeleton"
+   ],
+   "file": "components/boots.glb",
+   "parts": {
+    "bootLeft": {
+     "material": "felt-brown",
+     "push_out_max": 0.019372175375322778,
+     "triangles": 420
+    },
+    "bootRight": {
+     "material": "felt-brown",
+     "push_out_max": 0.01811076581793745,
+     "triangles": 420
+    },
+    "soleStitchLeft": {
+     "material": "stitch",
+     "triangles": 40
+    },
+    "soleStitchRight": {
+     "material": "stitch",
+     "triangles": 40
+    }
+   },
+   "role": "brown felt boots with stitched soles",
+   "sha256": "333ff6fa799711c341aee465dd1828e7ce3b67587de9442d93dd81a3e9c89d7a",
+   "triangles": 920,
+   "vertices": 602
+  },
+  "face-accents": {
+   "attachment": "Head (rigid, Head-local)",
+   "bytes": 11524,
+   "depends_on": [
+    "C3-face (CF-06B facial surface)",
+    "Head joint"
+   ],
+   "file": "components/face-accents.glb",
+   "parts": {
+    "cheekLeft": {
+     "material": "blush",
+     "triangles": 140
+    },
+    "cheekRight": {
+     "material": "blush",
+     "triangles": 140
+    },
+    "nose": {
+     "material": "nose",
+     "triangles": 196
+    }
+   },
+   "role": "Birdsong blush cheeks and coral nose cap over the preserved CF-06B face",
+   "sha256": "fbad00d0360c7efa5083a89d5b40a469d2567a5971e4024914e8df984fe88239",
+   "triangles": 476,
+   "vertices": 262
+  },
+  "glasses": {
+   "attachment": "Head (rigid, Head-local)",
+   "bytes": 16976,
+   "depends_on": [
+    "CF-06B eye positions (controls.json)",
+    "C3 face surface",
+    "hair cap (temple tips end inside it)",
+    "Head joint"
+   ],
+   "file": "components/glasses.glb",
+   "parts": {
+    "bridge": {
+     "material": "brass",
+     "triangles": 90
+    },
+    "rimLeft": {
+     "material": "brass",
+     "triangles": 240
+    },
+    "rimRight": {
+     "material": "brass",
+     "triangles": 240
+    },
+    "templeLeft": {
+     "material": "brass",
+     "triangles": 140
+    },
+    "templeRight": {
+     "material": "brass",
+     "triangles": 140
+    }
+   },
+   "role": "round brass glasses: rims, arched bridge, temples tucked into the hair (head-relative, separate)",
+   "sha256": "fc71d08da163024772f6c671b3a3a4307951972d94eb6e918774e00cfc265afd",
+   "triangles": 850,
+   "vertices": 431
+  },
+  "hair": {
+   "attachment": "Head (rigid, Head-local)",
+   "bytes": 78128,
+   "depends_on": [
+    "C3 skull and ears (Head-rigid triangles)",
+    "Head joint"
+   ],
+   "file": "components/hair.glb",
+   "parts": {
+    "bunCoreLeft": {
+     "material": "hair-honey",
+     "triangles": 196
+    },
+    "bunCoreRight": {
+     "material": "hair-honey",
+     "triangles": 196
+    },
+    "bunYarnLeft": {
+     "material": "hair-honey",
+     "triangles": 560
+    },
+    "bunYarnRight": {
+     "material": "hair-honey",
+     "triangles": 560
+    },
+    "hairCapHoney": {
+     "material": "hair-honey",
+     "triangles": 1340
+    },
+    "hairCapSilver": {
+     "material": "hair-silver",
+     "triangles": 496
+    },
+    "tendrilLeft": {
+     "material": "hair-honey-light",
+     "triangles": 240
+    },
+    "tendrilRight": {
+     "material": "hair-honey-light",
+     "triangles": 240
+    }
+   },
+   "role": "honey-and-silver yarn hair: coiled cap, two spiral rosette buns, ear tendrils (head-fixed)",
+   "sha256": "b777b637272005c33c6f17c0250d5d2538e9d8b9d15a050b3f1df4059e07fc3a",
+   "triangles": 3828,
+   "vertices": 2163
+  },
+  "sweater": {
+   "attachment": "skinned to the 24-joint C3 skeleton, weights transferred from the C3 body",
+   "bytes": 119616,
+   "depends_on": [
+    "C3 torso and arm surfaces and weights",
+    "24-joint C3 skeleton"
+   ],
+   "file": "components/sweater.glb",
+   "parts": {
+    "collar": {
+     "material": "rib",
+     "triangles": 480
+    },
+    "cuffLeft": {
+     "material": "rib",
+     "triangles": 200
+    },
+    "cuffRight": {
+     "material": "rib",
+     "triangles": 200
+    },
+    "sleeveLeft": {
+     "material": "knit",
+     "push_out_max": 0.10677506178856497,
+     "triangles": 400
+    },
+    "sleeveRight": {
+     "material": "knit",
+     "push_out_max": 0.10502991161649504,
+     "triangles": 400
+    },
+    "sweaterBody": {
+     "material": "knit",
+     "push_out_max": 0.062100664244790896,
+     "triangles": 1440
+    },
+    "sweaterHem": {
+     "material": "rib",
+     "triangles": 320
+    }
+   },
+   "role": "oversized lavender cable knit: body, sleeves, pale rib hem, cuffs and rolled turtleneck",
+   "sha256": "35bed1e02f7385cec63449fba39fc4a96185985a60a7ed5e5a3cc2b70262019a",
+   "triangles": 3440,
+   "vertices": 1920
+  },
+  "trousers": {
+   "attachment": "skinned to the 24-joint C3 skeleton, weights transferred from the C3 body",
+   "bytes": 53520,
+   "depends_on": [
+    "C3 hip and leg surfaces and weights",
+    "24-joint C3 skeleton"
+   ],
+   "file": "components/trousers.glb",
+   "parts": {
+    "trouserLegLeft": {
+     "material": "felt-sage",
+     "push_out_max": 0.2029588950233865,
+     "triangles": 672
+    },
+    "trouserLegRight": {
+     "material": "felt-sage",
+     "push_out_max": 0.20252477871276517,
+     "triangles": 672
+    },
+    "trouserSeamLeft": {
+     "material": "stitch",
+     "triangles": 20
+    },
+    "trouserSeamRight": {
+     "material": "stitch",
+     "triangles": 20
+    }
+   },
+   "role": "sage felt trousers with stitched outer seams",
+   "sha256": "dd35ba6f229eba57709805eb89cc765f77cedf71b117fd98e957ba93407204c1",
+   "triangles": 1384,
+   "vertices": 800
+  }
+ },
+ "evaluation": {
+  "bytes": 576860,
+  "file": "birdsong-eval.glb",
+  "part_ranges": [
+   {
+    "component": "C3-body",
+    "faces": [
+     0,
+     3341
+    ],
+    "part": "body",
+    "vertices": [
+     0,
+     1779
+    ]
+   },
+   {
+    "component": "cf06b-face",
+    "faces": [
+     3341,
+     3401
+    ],
+    "part": "eyeRight",
+    "vertices": [
+     1779,
+     1820
+    ]
+   },
+   {
+    "component": "cf06b-face",
+    "faces": [
+     3401,
+     3461
+    ],
+    "part": "eyeLeft",
+    "vertices": [
+     1820,
+     1861
+    ]
+   },
+   {
+    "component": "cf06b-face",
+    "faces": [
+     3461,
+     3521
+    ],
+    "part": "glintRight",
+    "vertices": [
+     1861,
+     1902
+    ]
+   },
+   {
+    "component": "cf06b-face",
+    "faces": [
+     3521,
+     3581
+    ],
+    "part": "glintLeft",
+    "vertices": [
+     1902,
+     1943
+    ]
+   },
+   {
+    "component": "cf06b-face",
+    "faces": [
+     3581,
+     3641
+    ],
+    "part": "browRight",
+    "vertices": [
+     1943,
+     1984
+    ]
+   },
+   {
+    "component": "cf06b-face",
+    "faces": [
+     3641,
+     3701
+    ],
+    "part": "browLeft",
+    "vertices": [
+     1984,
+     2025
+    ]
+   },
+   {
+    "component": "cf06b-face",
+    "faces": [
+     3701,
+     3761
+    ],
+    "part": "mouth",
+    "vertices": [
+     2025,
+     2066
+    ]
+   },
+   {
+    "component": "face-accents",
+    "faces": [
+     3761,
+     3901
+    ],
+    "part": "cheekLeft",
+    "vertices": [
+     2066,
+     2147
+    ]
+   },
+   {
+    "component": "face-accents",
+    "faces": [
+     3901,
+     4041
+    ],
+    "part": "cheekRight",
+    "vertices": [
+     2147,
+     2228
+    ]
+   },
+   {
+    "component": "face-accents",
+    "faces": [
+     4041,
+     4237
+    ],
+    "part": "nose",
+    "vertices": [
+     2228,
+     2328
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     4237,
+     5577
+    ],
+    "part": "hairCapHoney",
+    "vertices": [
+     2328,
+     3125
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     5577,
+     6073
+    ],
+    "part": "hairCapSilver",
+    "vertices": [
+     3125,
+     3483
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     6073,
+     6269
+    ],
+    "part": "bunCoreLeft",
+    "vertices": [
+     3483,
+     3583
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     6269,
+     6829
+    ],
+    "part": "bunYarnLeft",
+    "vertices": [
+     3583,
+     3865
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     6829,
+     7025
+    ],
+    "part": "bunCoreRight",
+    "vertices": [
+     3865,
+     3965
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     7025,
+     7585
+    ],
+    "part": "bunYarnRight",
+    "vertices": [
+     3965,
+     4247
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     7585,
+     7825
+    ],
+    "part": "tendrilLeft",
+    "vertices": [
+     4247,
+     4369
+    ]
+   },
+   {
+    "component": "hair",
+    "faces": [
+     7825,
+     8065
+    ],
+    "part": "tendrilRight",
+    "vertices": [
+     4369,
+     4491
+    ]
+   },
+   {
+    "component": "glasses",
+    "faces": [
+     8065,
+     8305
+    ],
+    "part": "rimLeft",
+    "vertices": [
+     4491,
+     4611
+    ]
+   },
+   {
+    "component": "glasses",
+    "faces": [
+     8305,
+     8545
+    ],
+    "part": "rimRight",
+    "vertices": [
+     4611,
+     4731
+    ]
+   },
+   {
+    "component": "glasses",
+    "faces": [
+     8545,
+     8635
+    ],
+    "part": "bridge",
+    "vertices": [
+     4731,
+     4778
+    ]
+   },
+   {
+    "component": "glasses",
+    "faces": [
+     8635,
+     8775
+    ],
+    "part": "templeLeft",
+    "vertices": [
+     4778,
+     4850
+    ]
+   },
+   {
+    "component": "glasses",
+    "faces": [
+     8775,
+     8915
+    ],
+    "part": "templeRight",
+    "vertices": [
+     4850,
+     4922
+    ]
+   },
+   {
+    "component": "sweater",
+    "faces": [
+     8915,
+     10355
+    ],
+    "part": "sweaterBody",
+    "vertices": [
+     4922,
+     5682
+    ]
+   },
+   {
+    "component": "sweater",
+    "faces": [
+     10355,
+     10675
+    ],
+    "part": "sweaterHem",
+    "vertices": [
+     5682,
+     5882
+    ]
+   },
+   {
+    "component": "sweater",
+    "faces": [
+     10675,
+     11155
+    ],
+    "part": "collar",
+    "vertices": [
+     5882,
+     6162
+    ]
+   },
+   {
+    "component": "sweater",
+    "faces": [
+     11155,
+     11555
+    ],
+    "part": "sleeveLeft",
+    "vertices": [
+     6162,
+     6382
+    ]
+   },
+   {
+    "component": "sweater",
+    "faces": [
+     11555,
+     11755
+    ],
+    "part": "cuffLeft",
+    "vertices": [
+     6382,
+     6502
+    ]
+   },
+   {
+    "component": "sweater",
+    "faces": [
+     11755,
+     12155
+    ],
+    "part": "sleeveRight",
+    "vertices": [
+     6502,
+     6722
+    ]
+   },
+   {
+    "component": "sweater",
+    "faces": [
+     12155,
+     12355
+    ],
+    "part": "cuffRight",
+    "vertices": [
+     6722,
+     6842
+    ]
+   },
+   {
+    "component": "trousers",
+    "faces": [
+     12355,
+     13027
+    ],
+    "part": "trouserLegLeft",
+    "vertices": [
+     6842,
+     7202
+    ]
+   },
+   {
+    "component": "trousers",
+    "faces": [
+     13027,
+     13047
+    ],
+    "part": "trouserSeamLeft",
+    "vertices": [
+     7202,
+     7242
+    ]
+   },
+   {
+    "component": "trousers",
+    "faces": [
+     13047,
+     13719
+    ],
+    "part": "trouserLegRight",
+    "vertices": [
+     7242,
+     7602
+    ]
+   },
+   {
+    "component": "trousers",
+    "faces": [
+     13719,
+     13739
+    ],
+    "part": "trouserSeamRight",
+    "vertices": [
+     7602,
+     7642
+    ]
+   },
+   {
+    "component": "boots",
+    "faces": [
+     13739,
+     14159
+    ],
+    "part": "bootLeft",
+    "vertices": [
+     7642,
+     7863
+    ]
+   },
+   {
+    "component": "boots",
+    "faces": [
+     14159,
+     14199
+    ],
+    "part": "soleStitchLeft",
+    "vertices": [
+     7863,
+     7943
+    ]
+   },
+   {
+    "component": "boots",
+    "faces": [
+     14199,
+     14619
+    ],
+    "part": "bootRight",
+    "vertices": [
+     7943,
+     8164
+    ]
+   },
+   {
+    "component": "boots",
+    "faces": [
+     14619,
+     14659
+    ],
+    "part": "soleStitchRight",
+    "vertices": [
+     8164,
+     8244
+    ]
+   }
+  ],
+  "purpose": "single skinned primitive of every visible triangle for the unchanged Workshop replay",
+  "sha256": "7c2f750f27daef2a92bbd411f1785b303da3e559b5405d14fe713669d0b21a0f",
+  "triangles": 14659
+ },
+ "fit_parameters": {
+  "boots": {
+   "clearance": 0.008,
+   "ease": 0.017,
+   "segments": 20,
+   "stitch_y": 0.03,
+   "top": 0.207,
+   "under_trousers": 0.014
+  },
+  "face": {
+   "cheek_center": [
+    0.218,
+    1.284
+   ],
+   "cheek_lift": 0.0035,
+   "cheek_radii": [
+    0.058,
+    0.054
+   ],
+   "nose_center": [
+    0.0,
+    1.326,
+    0.314
+   ],
+   "nose_radius": 0.041
+  },
+  "glasses": {
+   "rim_radius": 0.097,
+   "rim_segments": 24,
+   "standoff": 0.022,
+   "temple_end": [
+    0.355,
+    1.435,
+    -0.05
+   ],
+   "wire_radius": 0.0062,
+   "wire_sides": 5,
+   "yaw_deg": 9.0
+  },
+  "hair": {
+   "back_bulge": 0.045,
+   "boundary_deg": [
+    [
+     0,
+     55
+    ],
+    [
+     18,
+     58
+    ],
+    [
+     35,
+     64
+    ],
+    [
+     50,
+     76
+    ],
+    [
+     68,
+     96
+    ],
+    [
+     90,
+     121
+    ],
+    [
+     112,
+     123
+    ],
+    [
+     140,
+     125
+    ],
+    [
+     180,
+     128
+    ]
+   ],
+   "bun_core_radii": [
+    0.1,
+    0.152
+   ],
+   "bun_direction": [
+    0.7,
+    0.7,
+    -0.14
+   ],
+   "bun_offset": 0.08,
+   "bun_samples": 56,
+   "bun_sides": 5,
+   "bun_turns": 3.4,
+   "bun_yarn_radius": 0.028,
+   "center": [
+    0.0,
+    1.4,
+    -0.02
+   ],
+   "coil_relief": 0.011,
+   "coils": 10,
+   "ear_cover": 0.016,
+   "segments": 36,
+   "silver_back": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "silver_front": [
+    0,
+    2,
+    3
+   ],
+   "tendril_length": 0.15,
+   "tendril_radius": 0.012,
+   "tendril_turns": 2.5,
+   "thickness_crown": 0.03,
+   "thickness_side": 0.05,
+   "wave_lobes": 6,
+   "wave_rad": 0.06
+  },
+  "sweater": {
+   "cable_columns": 10,
+   "cable_relief": 0.014,
+   "clearance": 0.012,
+   "collar_head_share": 0.45,
+   "cuff": [
+    0.204,
+    0.268
+   ],
+   "cuff_extra": 0.014,
+   "ease": 0.04,
+   "hand_zone": [
+    0.55,
+    0.8
+   ],
+   "hem_bottom": 0.505,
+   "junction_s": [
+    -0.02,
+    0.09
+   ],
+   "junction_share": 0.5,
+   "rib_top": 0.582,
+   "segments": 40,
+   "side_ease": 0.028,
+   "sleeve_end": 0.232,
+   "sleeve_radius": [
+    0.138,
+    0.128,
+    0.116
+   ],
+   "sleeve_segments": 20,
+   "sleeve_start": -0.03,
+   "top": 1.05
+  },
+  "trousers": {
+   "clearance": 0.008,
+   "ease": 0.022,
+   "hem": 0.19,
+   "inner_gap": 0.01,
+   "segments": 24,
+   "top": 0.66
+  },
+  "units": "C3 rest model units (height 1.70); +Y up, +Z front, +X character left",
+  "version": "cf08-birdsong-1"
+ },
+ "id": "CF-08",
+ "palette_srgb": {
+  "blush": [
+   236,
+   136,
+   118
+  ],
+  "brass": [
+   198,
+   152,
+   72
+  ],
+  "felt-brown": [
+   148,
+   84,
+   42
+  ],
+  "felt-sage": [
+   138,
+   140,
+   84
+  ],
+  "hair-honey": [
+   212,
+   146,
+   80
+  ],
+  "hair-honey-light": [
+   226,
+   170,
+   108
+  ],
+  "hair-silver": [
+   208,
+   192,
+   180
+  ],
+  "knit": [
+   152,
+   98,
+   150
+  ],
+  "nose": [
+   234,
+   134,
+   104
+  ],
+  "rib": [
+   222,
+   182,
+   206
+  ],
+  "skin": [
+   246,
+   194,
+   146
+  ],
+  "stitch": [
+   222,
+   166,
+   78
+  ]
+ },
+ "references": {
+  "CH-02": "9e590a51f140efdf7a971609adc04f73840317331f4260e28f2d3904f4ddff7f",
+  "CH-02-A2": "d58bb4f43f19a1f4affdeae8b891c2656b4586101f3cfa4ded400611043cae0e",
+  "CH-02-P": "cc7cc5c947894b4679bcb9bd5c1e225ca0e340f64cf06120c241d837c096a638"
+ },
+ "reproduce": "python library/birdsong_reconstruction.py --out library/birdsong",
+ "status": "isolated dressed review candidate; not production approved; no client integration",
+ "upgrade_contract": {
+  "not_transferable_automatically": [
+   "changed topology or vertex order (hidden-face mask is by face index)",
+   "changed proportions (garments refit by measurement, but visual review is required)",
+   "new corrective morphs (garments carry no morphs)",
+   "head joint relocation (head components are stored in Head space)"
+  ],
+  "pins": "C3 body and CF-06B face by SHA-256; refuse other bytes",
+  "refit": "a new master body is a new pinned input; re-run this command against it, then rerun the full review (birdsong_review.py) before acceptance",
+  "rollback": "this manifest and the committed GLBs are the last reviewed build",
+  "separation": "body bytes untouched; component geometry, weights, attachment space and fit parameters live in the component files and this manifest"
+ },
+ "version": "cf08-birdsong-1"
+}
