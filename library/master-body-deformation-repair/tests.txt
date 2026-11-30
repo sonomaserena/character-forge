@@ -1,0 +1,7 @@
+test_frozen_inputs_and_export_identity (test_master_body_deformation_repair.RepairEvidence.test_frozen_inputs_and_export_identity) ... ok
+test_replay_and_closed_surface (test_master_body_deformation_repair.RepairEvidence.test_replay_and_closed_surface) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.392s
+
+OK

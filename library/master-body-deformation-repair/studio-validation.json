@@ -1,0 +1,362 @@
+{
+  "method": "Playwright Chromium SwiftShader; exact-byte hash-registered test instance; unchanged lights and unknown-file checks",
+  "records": [
+    {
+      "name": "C3",
+      "path": "library/facial-construction/C3-face.glb",
+      "sha256": "f4f1853ccfb03cbb709e52abd13a30c8b4b685076b16db5a001467f74ee59b84",
+      "fixture_viewer_sha256": "596bc8146b6a9185bb256d2515d45062a9afef7dcb4ac0fae52c0729a5acfe7d",
+      "clips": [
+        "Expression study",
+        "Blink",
+        "Wink",
+        "Neutral",
+        "Happy",
+        "Surprise",
+        "Curious",
+        "Sleepy"
+      ],
+      "samples": [
+        {
+          "clip": "Expression study",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              0.7692307974459868,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Blink",
+          "time": 0.35,
+          "values": {
+            "eyeLeft": [
+              0.9999999574252586,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0.9999999574252586,
+              0,
+              0
+            ],
+            "mouth": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Wink",
+          "time": 0.4,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              1,
+              0,
+              0
+            ],
+            "mouth": [
+              0.41999998688697815,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Neutral",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Happy",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Surprise",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "clip": "Curious",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0.6499999761581421,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0.6499999761581421,
+              0
+            ],
+            "mouth": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Sleepy",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0.7599999904632568,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0.7599999904632568,
+              0,
+              0
+            ],
+            "mouth": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "D2",
+      "path": "library/master-body-deformation-repair/D2-face.glb",
+      "sha256": "f6f3f0ca2a1ce2a1eeb56be8d5b829184d6c5bb47438da8fdfb687c4cded615d",
+      "fixture_viewer_sha256": "f2823d9da52f8b5a888af1501870f5067c97e4725a18ff53f319e64557aedb53",
+      "clips": [
+        "Expression study",
+        "Blink",
+        "Wink",
+        "Neutral",
+        "Happy",
+        "Surprise",
+        "Curious",
+        "Sleepy"
+      ],
+      "samples": [
+        {
+          "clip": "Expression study",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              0.7692307974459868,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Blink",
+          "time": 0.35,
+          "values": {
+            "eyeLeft": [
+              0.9999999574252586,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0.9999999574252586,
+              0,
+              0
+            ],
+            "mouth": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Wink",
+          "time": 0.4,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              1,
+              0,
+              0
+            ],
+            "mouth": [
+              0.41999998688697815,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Neutral",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Happy",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Surprise",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0,
+              0
+            ],
+            "mouth": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "clip": "Curious",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0,
+              0.6499999761581421,
+              0
+            ],
+            "eyeRight": [
+              0,
+              0.6499999761581421,
+              0
+            ],
+            "mouth": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "Sleepy",
+          "time": 0.5,
+          "values": {
+            "eyeLeft": [
+              0.7599999904632568,
+              0,
+              0
+            ],
+            "eyeRight": [
+              0.7599999904632568,
+              0,
+              0
+            ],
+            "mouth": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

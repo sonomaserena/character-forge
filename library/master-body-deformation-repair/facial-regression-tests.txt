@@ -1,0 +1,9 @@
+test_exported_keys_match_authoring_poses (test_facial_construction.FaceExport.test_exported_keys_match_authoring_poses) ... ok
+test_protected_body_and_budget (test_facial_construction.FaceExport.test_protected_body_and_budget) ... ok
+test_wink_and_closure (test_facial_construction.FaceExport.test_wink_and_closure) ... ok
+test_wink_clip_keeps_forward_gaze_and_relaxed_brows (test_facial_construction.FaceExport.test_wink_clip_keeps_forward_gaze_and_relaxed_brows) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.030s
+
+OK

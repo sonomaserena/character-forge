@@ -1,0 +1,2932 @@
+{
+  "base_commit": "b79fbef",
+  "client_revision": "4ef6a3095f365208345fa358f4ac4c450b7a6ae8",
+  "id": "cf07b-2026-11-30",
+  "production_approved": false,
+  "stages": {
+    "C3": {
+      "bytes": 365372,
+      "collapse": {
+        "elbow in looking over her glasses": {
+          "min_ratio": 0.7106059848076229,
+          "p5_ratio": 0.7566606246503563
+        },
+        "elbow in raising a teacup": {
+          "min_ratio": 0.7671761907457517,
+          "p5_ratio": 0.8106621340481506
+        },
+        "hip in sit on bench": {
+          "min_ratio": 0.784135777969873,
+          "p5_ratio": 0.7903425856880145
+        },
+        "knee in sit on bench": {
+          "min_ratio": 0.7761454897370278,
+          "p5_ratio": 0.7937981141868511
+        },
+        "shoulder in wave": {
+          "min_ratio": 0.7614356530969615,
+          "p5_ratio": 0.8610815536162308
+        },
+        "wrist in proxy: sip from a cup": {
+          "min_ratio": 0.7252041090177996,
+          "p5_ratio": 0.8752394322535243
+        },
+        "wrist in proxy: wrist flex": {
+          "min_ratio": 0.8365675118074426,
+          "p5_ratio": 0.9374296865887142
+        },
+        "wrist in proxy: wrist twist": {
+          "min_ratio": 0.9008212791724804,
+          "p5_ratio": 0.9034848842546831
+        }
+      },
+      "intersections": {
+        "knitting": 46,
+        "laughing, hands to chest": 3,
+        "looking over her glasses": 33,
+        "proxy: sip from a cup": 2,
+        "proxy: wrist deviation": 0,
+        "proxy: wrist extend": 1,
+        "proxy: wrist flex": 1,
+        "proxy: wrist twist": 5,
+        "raising a teacup": 1,
+        "rest": 0,
+        "seated, hands on knees": 185,
+        "sit on bench": 184,
+        "wave": 0
+      },
+      "local_suite": {
+        "arm forward (shoulder)": [
+          0,
+          0
+        ],
+        "arm raise (shoulder)": [
+          0,
+          0
+        ],
+        "arm to body (shoulder)": [
+          0,
+          0
+        ],
+        "elbow bend": [
+          0,
+          0
+        ],
+        "head nod": [
+          1,
+          0
+        ],
+        "head tilt": [
+          0,
+          0
+        ],
+        "head turn": [
+          3,
+          0
+        ],
+        "hip back": [
+          0,
+          0
+        ],
+        "hip forward": [
+          0,
+          0
+        ],
+        "hip out": [
+          0,
+          0
+        ],
+        "knee bend": [
+          0,
+          0
+        ],
+        "knitting": [
+          0,
+          0
+        ],
+        "laughing, hands to chest": [
+          0,
+          2
+        ],
+        "lift rod (both hands)": [
+          0,
+          0
+        ],
+        "looking over her glasses": [
+          1,
+          1
+        ],
+        "peering through the telescope": [
+          3,
+          7
+        ],
+        "raising a teacup": [
+          0,
+          3
+        ],
+        "rest -> knitting step 1/3": [
+          0,
+          0
+        ],
+        "rest -> knitting step 2/3": [
+          0,
+          1
+        ],
+        "rest -> knitting step 3/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 1/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 2/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 3/3": [
+          0,
+          3
+        ],
+        "rest -> sit on bench step 1/4": [
+          0,
+          0
+        ],
+        "rest -> sit on bench step 2/4": [
+          0,
+          1
+        ],
+        "rest -> sit on bench step 3/4": [
+          0,
+          2
+        ],
+        "rest -> sit on bench step 4/4": [
+          1,
+          5
+        ],
+        "rest -> sitting at her chair step 1/4": [
+          0,
+          0
+        ],
+        "rest -> sitting at her chair step 2/4": [
+          0,
+          1
+        ],
+        "rest -> sitting at her chair step 3/4": [
+          0,
+          2
+        ],
+        "rest -> sitting at her chair step 4/4": [
+          1,
+          5
+        ],
+        "rest -> walk step step 1/3": [
+          0,
+          0
+        ],
+        "rest -> walk step step 2/3": [
+          0,
+          0
+        ],
+        "rest -> walk step step 3/3": [
+          0,
+          0
+        ],
+        "rest -> wave step 1/3": [
+          0,
+          0
+        ],
+        "rest -> wave step 2/3": [
+          1,
+          0
+        ],
+        "rest -> wave step 3/3": [
+          5,
+          0
+        ],
+        "seated, hands on knees": [
+          1,
+          5
+        ],
+        "sideways glance": [
+          1,
+          0
+        ],
+        "sit on bench": [
+          1,
+          5
+        ],
+        "sit on bench -> seated, hands on knees step 1/3": [
+          1,
+          5
+        ],
+        "sit on bench -> seated, hands on knees step 2/3": [
+          1,
+          5
+        ],
+        "sit on bench -> seated, hands on knees step 3/3": [
+          1,
+          5
+        ],
+        "sitting at her chair": [
+          1,
+          5
+        ],
+        "storytelling, finger raised": [
+          0,
+          1
+        ],
+        "walk step": [
+          0,
+          0
+        ],
+        "wave": [
+          5,
+          0
+        ]
+      },
+      "replay": {
+        "comparison": {
+          "changed_samples": [
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -23
+              },
+              "sample": [
+                "motion",
+                "arm forward (shoulder)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -47
+              },
+              "sample": [
+                "motion",
+                "arm raise (shoulder)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "motion",
+                "elbow bend",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": -10
+              },
+              "sample": [
+                "motion",
+                "head nod",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -2
+              },
+              "sample": [
+                "motion",
+                "head tilt",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -25
+              },
+              "sample": [
+                "motion",
+                "head turn",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": -2
+              },
+              "sample": [
+                "motion",
+                "hip back",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 0
+              },
+              "sample": [
+                "motion",
+                "hip forward",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -5
+              },
+              "sample": [
+                "motion",
+                "hip out",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -35
+              },
+              "sample": [
+                "motion",
+                "knitting",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -38
+              },
+              "sample": [
+                "motion",
+                "laughing, hands to chest",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -48
+              },
+              "sample": [
+                "motion",
+                "lift rod (both hands)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -48
+              },
+              "sample": [
+                "motion",
+                "looking over her glasses",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 7,
+                "stretched": -49
+              },
+              "sample": [
+                "motion",
+                "peering through the telescope",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -30
+              },
+              "sample": [
+                "motion",
+                "raising a teacup",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -34
+              },
+              "sample": [
+                "motion",
+                "seated, hands on knees",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -7
+              },
+              "sample": [
+                "motion",
+                "sideways glance",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -1
+              },
+              "sample": [
+                "motion",
+                "sit on bench",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -1
+              },
+              "sample": [
+                "motion",
+                "sitting at her chair",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -28
+              },
+              "sample": [
+                "motion",
+                "storytelling, finger raised",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "motion",
+                "walk step",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -65
+              },
+              "sample": [
+                "motion",
+                "wave",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -3
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -13
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -35
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -6
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -30
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -2
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -14
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -1
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                4
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -2
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -14
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -1
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                4
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": 0
+              },
+              "sample": [
+                "transition",
+                "rest -> walk step",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "transition",
+                "rest -> walk step",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -6
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -22
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -65
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -20
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -34
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                3
+              ]
+            }
+          ],
+          "extra": [],
+          "missing": [],
+          "newly_failed": [],
+          "newly_passed": [
+            [
+              "motion",
+              "arm raise (shoulder)",
+              0
+            ],
+            [
+              "motion",
+              "head turn",
+              0
+            ],
+            [
+              "motion",
+              "knitting",
+              0
+            ],
+            [
+              "motion",
+              "laughing, hands to chest",
+              0
+            ],
+            [
+              "motion",
+              "lift rod (both hands)",
+              0
+            ],
+            [
+              "motion",
+              "looking over her glasses",
+              0
+            ],
+            [
+              "motion",
+              "peering through the telescope",
+              0
+            ],
+            [
+              "motion",
+              "raising a teacup",
+              0
+            ],
+            [
+              "motion",
+              "seated, hands on knees",
+              0
+            ],
+            [
+              "motion",
+              "storytelling, finger raised",
+              0
+            ],
+            [
+              "motion",
+              "wave",
+              0
+            ],
+            [
+              "transition",
+              "rest -> knitting",
+              3
+            ],
+            [
+              "transition",
+              "rest -> raising a teacup",
+              3
+            ],
+            [
+              "transition",
+              "rest -> wave",
+              3
+            ],
+            [
+              "transition",
+              "sit on bench -> seated, hands on knees",
+              3
+            ]
+          ],
+          "same_samples": true,
+          "scope": "pose/transition counts and pass flags; inspect complete attachments and props in the replay"
+        },
+        "exit_code": 0,
+        "report_id": "cbaf347f53d5f37904e94562c9f51686ab96a11514babcf46dab2dd38b5c811d",
+        "status": "pass",
+        "summary": {
+          "failed_motions": {},
+          "failed_transitions": [],
+          "motions": 24,
+          "ok": true,
+          "steps": 23,
+          "transitions": 7
+        }
+      },
+      "sha256": "851aae678e54837c40abf62a04cfee7eb17960121bdd9b201ea4a075acbb6c0d",
+      "topology": {
+        "angles_below_5_deg": 78,
+        "boundary_edges": 0,
+        "components": 1,
+        "duplicate_triangles": 0,
+        "edges": 15000,
+        "euler_characteristic": 2,
+        "inconsistent_winding_edges": 0,
+        "min_angle_deg": 0.46405531892240526,
+        "min_area": 5.029101418536721e-07,
+        "nonmanifold_edges": 0,
+        "signed_volume": 0.30868492723444824,
+        "triangles": 10000,
+        "unused_vertices": 0,
+        "vertices_used": 5002,
+        "zero_area_triangles": 0
+      },
+      "triangles": 10000,
+      "vertices": 5002,
+      "wrist_proxies": {
+        "proxy: sip from a cup": [
+          0,
+          7
+        ],
+        "proxy: wrist deviation": [
+          0,
+          0
+        ],
+        "proxy: wrist extend": [
+          0,
+          0
+        ],
+        "proxy: wrist flex": [
+          0,
+          0
+        ],
+        "proxy: wrist twist": [
+          0,
+          7
+        ]
+      }
+    },
+    "D1-rejected": {
+      "bytes": 485684,
+      "change": {
+        "changed_rows": 939,
+        "geometry_deviation_m": 0,
+        "hip_mask_vertices": 516,
+        "hip_power": 1.4,
+        "max_row_l1": 0.24373671409317965,
+        "p95_changed_row_l1": 0.2117668924181955,
+        "position_movement_max_m": 0,
+        "position_movement_p95_m": 0,
+        "wrist_mask_vertices": 423,
+        "wrist_power": 1.15
+      },
+      "collapse": {
+        "elbow in looking over her glasses": {
+          "min_ratio": 0.7106059848076229,
+          "p5_ratio": 0.7566606246503563
+        },
+        "elbow in raising a teacup": {
+          "min_ratio": 0.7671761907457517,
+          "p5_ratio": 0.8106621340481506
+        },
+        "hip in sit on bench": {
+          "min_ratio": 0.784135777969873,
+          "p5_ratio": 0.7903425856880145
+        },
+        "knee in sit on bench": {
+          "min_ratio": 0.7845372113243456,
+          "p5_ratio": 0.8066803669008874
+        },
+        "shoulder in wave": {
+          "min_ratio": 0.7614356530969615,
+          "p5_ratio": 0.8610815536162308
+        },
+        "wrist in proxy: sip from a cup": {
+          "min_ratio": 0.7252041090177996,
+          "p5_ratio": 0.8752394322535243
+        },
+        "wrist in proxy: wrist flex": {
+          "min_ratio": 0.8365675118074426,
+          "p5_ratio": 0.9374296865887142
+        },
+        "wrist in proxy: wrist twist": {
+          "min_ratio": 0.9009412587632122,
+          "p5_ratio": 0.9039589639173669
+        }
+      },
+      "face_export": {
+        "bytes": 536840,
+        "sha256": "27a6c9a71f39b26b2e48c69dec08d1c066adddf4eba746902208bf2d632dd615",
+        "triangles": 10420
+      },
+      "intersections": {
+        "knitting": 46,
+        "laughing, hands to chest": 3,
+        "looking over her glasses": 33,
+        "proxy: sip from a cup": 2,
+        "proxy: wrist deviation": 0,
+        "proxy: wrist extend": 1,
+        "proxy: wrist flex": 1,
+        "proxy: wrist twist": 66,
+        "raising a teacup": 1,
+        "rest": 0,
+        "seated, hands on knees": 210,
+        "sit on bench": 209,
+        "wave": 0
+      },
+      "local_suite": {
+        "arm forward (shoulder)": [
+          0,
+          0
+        ],
+        "arm raise (shoulder)": [
+          0,
+          0
+        ],
+        "arm to body (shoulder)": [
+          0,
+          0
+        ],
+        "elbow bend": [
+          0,
+          0
+        ],
+        "head nod": [
+          1,
+          0
+        ],
+        "head tilt": [
+          0,
+          0
+        ],
+        "head turn": [
+          3,
+          0
+        ],
+        "hip back": [
+          0,
+          0
+        ],
+        "hip forward": [
+          0,
+          0
+        ],
+        "hip out": [
+          0,
+          0
+        ],
+        "knee bend": [
+          0,
+          0
+        ],
+        "knitting": [
+          0,
+          0
+        ],
+        "laughing, hands to chest": [
+          0,
+          2
+        ],
+        "lift rod (both hands)": [
+          0,
+          0
+        ],
+        "looking over her glasses": [
+          1,
+          1
+        ],
+        "peering through the telescope": [
+          3,
+          10
+        ],
+        "raising a teacup": [
+          0,
+          3
+        ],
+        "rest -> knitting step 1/3": [
+          0,
+          0
+        ],
+        "rest -> knitting step 2/3": [
+          0,
+          0
+        ],
+        "rest -> knitting step 3/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 1/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 2/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 3/3": [
+          0,
+          3
+        ],
+        "rest -> sit on bench step 1/4": [
+          0,
+          0
+        ],
+        "rest -> sit on bench step 2/4": [
+          0,
+          3
+        ],
+        "rest -> sit on bench step 3/4": [
+          0,
+          5
+        ],
+        "rest -> sit on bench step 4/4": [
+          11,
+          1
+        ],
+        "rest -> sitting at her chair step 1/4": [
+          0,
+          0
+        ],
+        "rest -> sitting at her chair step 2/4": [
+          0,
+          3
+        ],
+        "rest -> sitting at her chair step 3/4": [
+          0,
+          5
+        ],
+        "rest -> sitting at her chair step 4/4": [
+          11,
+          1
+        ],
+        "rest -> walk step step 1/3": [
+          0,
+          0
+        ],
+        "rest -> walk step step 2/3": [
+          0,
+          0
+        ],
+        "rest -> walk step step 3/3": [
+          0,
+          0
+        ],
+        "rest -> wave step 1/3": [
+          0,
+          0
+        ],
+        "rest -> wave step 2/3": [
+          1,
+          0
+        ],
+        "rest -> wave step 3/3": [
+          5,
+          0
+        ],
+        "seated, hands on knees": [
+          11,
+          1
+        ],
+        "sideways glance": [
+          1,
+          0
+        ],
+        "sit on bench": [
+          11,
+          1
+        ],
+        "sit on bench -> seated, hands on knees step 1/3": [
+          11,
+          1
+        ],
+        "sit on bench -> seated, hands on knees step 2/3": [
+          11,
+          1
+        ],
+        "sit on bench -> seated, hands on knees step 3/3": [
+          11,
+          1
+        ],
+        "sitting at her chair": [
+          11,
+          1
+        ],
+        "storytelling, finger raised": [
+          0,
+          1
+        ],
+        "walk step": [
+          0,
+          0
+        ],
+        "wave": [
+          5,
+          0
+        ]
+      },
+      "preservation": {
+        "all_face_components_morphs_clips_equal": true,
+        "geometry_normals_indices_equal": true,
+        "head_weights_equal": true,
+        "influence_support_equal": true,
+        "nodes_skin_inverse_binds_equal": true,
+        "original_binary_prefix_equal": true
+      },
+      "replay": {
+        "comparison": {
+          "changed_samples": [
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -23
+              },
+              "sample": [
+                "motion",
+                "arm forward (shoulder)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -47
+              },
+              "sample": [
+                "motion",
+                "arm raise (shoulder)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "motion",
+                "elbow bend",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": -10
+              },
+              "sample": [
+                "motion",
+                "head nod",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -2
+              },
+              "sample": [
+                "motion",
+                "head tilt",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -25
+              },
+              "sample": [
+                "motion",
+                "head turn",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": -2
+              },
+              "sample": [
+                "motion",
+                "hip back",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 0
+              },
+              "sample": [
+                "motion",
+                "hip forward",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -5
+              },
+              "sample": [
+                "motion",
+                "hip out",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -35
+              },
+              "sample": [
+                "motion",
+                "knitting",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -38
+              },
+              "sample": [
+                "motion",
+                "laughing, hands to chest",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -48
+              },
+              "sample": [
+                "motion",
+                "lift rod (both hands)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -48
+              },
+              "sample": [
+                "motion",
+                "looking over her glasses",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 10,
+                "stretched": -49
+              },
+              "sample": [
+                "motion",
+                "peering through the telescope",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -30
+              },
+              "sample": [
+                "motion",
+                "raising a teacup",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -24
+              },
+              "sample": [
+                "motion",
+                "seated, hands on knees",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -7
+              },
+              "sample": [
+                "motion",
+                "sideways glance",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 9
+              },
+              "sample": [
+                "motion",
+                "sit on bench",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 9
+              },
+              "sample": [
+                "motion",
+                "sitting at her chair",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -28
+              },
+              "sample": [
+                "motion",
+                "storytelling, finger raised",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "motion",
+                "walk step",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -65
+              },
+              "sample": [
+                "motion",
+                "wave",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -3
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -13
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -35
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -6
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -30
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -2
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -14
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 4,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 9
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                4
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -2
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -14
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 4,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 9
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                4
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": 0
+              },
+              "sample": [
+                "transition",
+                "rest -> walk step",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "transition",
+                "rest -> walk step",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -6
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -22
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -65
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 5
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -10
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -24
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                3
+              ]
+            }
+          ],
+          "extra": [],
+          "missing": [],
+          "newly_failed": [],
+          "newly_passed": [
+            [
+              "motion",
+              "arm raise (shoulder)",
+              0
+            ],
+            [
+              "motion",
+              "head turn",
+              0
+            ],
+            [
+              "motion",
+              "knitting",
+              0
+            ],
+            [
+              "motion",
+              "laughing, hands to chest",
+              0
+            ],
+            [
+              "motion",
+              "lift rod (both hands)",
+              0
+            ],
+            [
+              "motion",
+              "looking over her glasses",
+              0
+            ],
+            [
+              "motion",
+              "peering through the telescope",
+              0
+            ],
+            [
+              "motion",
+              "raising a teacup",
+              0
+            ],
+            [
+              "motion",
+              "seated, hands on knees",
+              0
+            ],
+            [
+              "motion",
+              "storytelling, finger raised",
+              0
+            ],
+            [
+              "motion",
+              "wave",
+              0
+            ],
+            [
+              "transition",
+              "rest -> knitting",
+              3
+            ],
+            [
+              "transition",
+              "rest -> raising a teacup",
+              3
+            ],
+            [
+              "transition",
+              "rest -> wave",
+              3
+            ],
+            [
+              "transition",
+              "sit on bench -> seated, hands on knees",
+              3
+            ]
+          ],
+          "same_samples": true,
+          "scope": "pose/transition counts and pass flags; inspect complete attachments and props in the replay"
+        },
+        "exit_code": 0,
+        "report_id": "f88827ae0f48af121e971ec976c9aa3daa5eb350c22dac952fd7de08e28fe2a1",
+        "status": "pass",
+        "summary": {
+          "failed_motions": {},
+          "failed_transitions": [],
+          "motions": 24,
+          "ok": true,
+          "steps": 23,
+          "transitions": 7
+        }
+      },
+      "sha256": "98453438f3f043f4745009bd13cc70d30e443037bc0442b75578c6eb23b8a5c0",
+      "topology": {
+        "angles_below_5_deg": 78,
+        "boundary_edges": 0,
+        "components": 1,
+        "duplicate_triangles": 0,
+        "edges": 15000,
+        "euler_characteristic": 2,
+        "inconsistent_winding_edges": 0,
+        "min_angle_deg": 0.46405531892240526,
+        "min_area": 5.029101418536721e-07,
+        "nonmanifold_edges": 0,
+        "signed_volume": 0.30868492723444824,
+        "triangles": 10000,
+        "unused_vertices": 0,
+        "vertices_used": 5002,
+        "zero_area_triangles": 0
+      },
+      "triangles": 10000,
+      "vertices": 5002,
+      "wrist_proxies": {
+        "proxy: sip from a cup": [
+          0,
+          7
+        ],
+        "proxy: wrist deviation": [
+          0,
+          0
+        ],
+        "proxy: wrist extend": [
+          0,
+          0
+        ],
+        "proxy: wrist flex": [
+          0,
+          0
+        ],
+        "proxy: wrist twist": [
+          3,
+          11
+        ]
+      }
+    },
+    "D2": {
+      "bytes": 485684,
+      "change": {
+        "changed_rows": 939,
+        "geometry_deviation_m": 0,
+        "hip_mask_vertices": 516,
+        "hip_power": 0.8,
+        "max_row_l1": 0.18214003112461433,
+        "p95_changed_row_l1": 0.14547191502322895,
+        "position_movement_max_m": 0,
+        "position_movement_p95_m": 0,
+        "wrist_mask_vertices": 423,
+        "wrist_power": 0.85
+      },
+      "collapse": {
+        "elbow in looking over her glasses": {
+          "min_ratio": 0.7106059848076229,
+          "p5_ratio": 0.7566606246503563
+        },
+        "elbow in raising a teacup": {
+          "min_ratio": 0.7671761907457517,
+          "p5_ratio": 0.8106621340481506
+        },
+        "hip in sit on bench": {
+          "min_ratio": 0.784135777969873,
+          "p5_ratio": 0.7903425856880145
+        },
+        "knee in sit on bench": {
+          "min_ratio": 0.7249490542320481,
+          "p5_ratio": 0.7937981141868511
+        },
+        "shoulder in wave": {
+          "min_ratio": 0.7614356530969615,
+          "p5_ratio": 0.8610815536162308
+        },
+        "wrist in proxy: sip from a cup": {
+          "min_ratio": 0.7252041090177996,
+          "p5_ratio": 0.8752394322535243
+        },
+        "wrist in proxy: wrist flex": {
+          "min_ratio": 0.8365675118074426,
+          "p5_ratio": 0.9374296865887142
+        },
+        "wrist in proxy: wrist twist": {
+          "min_ratio": 0.9007178882427793,
+          "p5_ratio": 0.903272201150913
+        }
+      },
+      "face_export": {
+        "bytes": 536840,
+        "sha256": "f6f3f0ca2a1ce2a1eeb56be8d5b829184d6c5bb47438da8fdfb687c4cded615d",
+        "triangles": 10420
+      },
+      "intersections": {
+        "knitting": 46,
+        "laughing, hands to chest": 3,
+        "looking over her glasses": 33,
+        "proxy: sip from a cup": 2,
+        "proxy: wrist deviation": 0,
+        "proxy: wrist extend": 2,
+        "proxy: wrist flex": 1,
+        "proxy: wrist twist": 2,
+        "raising a teacup": 1,
+        "rest": 0,
+        "seated, hands on knees": 152,
+        "sit on bench": 151,
+        "wave": 0
+      },
+      "local_suite": {
+        "arm forward (shoulder)": [
+          0,
+          0
+        ],
+        "arm raise (shoulder)": [
+          0,
+          0
+        ],
+        "arm to body (shoulder)": [
+          0,
+          0
+        ],
+        "elbow bend": [
+          0,
+          0
+        ],
+        "head nod": [
+          1,
+          0
+        ],
+        "head tilt": [
+          0,
+          0
+        ],
+        "head turn": [
+          3,
+          0
+        ],
+        "hip back": [
+          0,
+          0
+        ],
+        "hip forward": [
+          0,
+          0
+        ],
+        "hip out": [
+          0,
+          0
+        ],
+        "knee bend": [
+          0,
+          0
+        ],
+        "knitting": [
+          0,
+          0
+        ],
+        "laughing, hands to chest": [
+          0,
+          2
+        ],
+        "lift rod (both hands)": [
+          0,
+          0
+        ],
+        "looking over her glasses": [
+          1,
+          1
+        ],
+        "peering through the telescope": [
+          3,
+          7
+        ],
+        "raising a teacup": [
+          0,
+          3
+        ],
+        "rest -> knitting step 1/3": [
+          0,
+          0
+        ],
+        "rest -> knitting step 2/3": [
+          0,
+          0
+        ],
+        "rest -> knitting step 3/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 1/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 2/3": [
+          0,
+          0
+        ],
+        "rest -> raising a teacup step 3/3": [
+          0,
+          3
+        ],
+        "rest -> sit on bench step 1/4": [
+          0,
+          1
+        ],
+        "rest -> sit on bench step 2/4": [
+          0,
+          1
+        ],
+        "rest -> sit on bench step 3/4": [
+          0,
+          4
+        ],
+        "rest -> sit on bench step 4/4": [
+          1,
+          4
+        ],
+        "rest -> sitting at her chair step 1/4": [
+          0,
+          1
+        ],
+        "rest -> sitting at her chair step 2/4": [
+          0,
+          1
+        ],
+        "rest -> sitting at her chair step 3/4": [
+          0,
+          4
+        ],
+        "rest -> sitting at her chair step 4/4": [
+          1,
+          4
+        ],
+        "rest -> walk step step 1/3": [
+          0,
+          0
+        ],
+        "rest -> walk step step 2/3": [
+          0,
+          1
+        ],
+        "rest -> walk step step 3/3": [
+          0,
+          0
+        ],
+        "rest -> wave step 1/3": [
+          0,
+          0
+        ],
+        "rest -> wave step 2/3": [
+          1,
+          0
+        ],
+        "rest -> wave step 3/3": [
+          5,
+          0
+        ],
+        "seated, hands on knees": [
+          1,
+          4
+        ],
+        "sideways glance": [
+          1,
+          0
+        ],
+        "sit on bench": [
+          1,
+          4
+        ],
+        "sit on bench -> seated, hands on knees step 1/3": [
+          1,
+          4
+        ],
+        "sit on bench -> seated, hands on knees step 2/3": [
+          1,
+          4
+        ],
+        "sit on bench -> seated, hands on knees step 3/3": [
+          1,
+          4
+        ],
+        "sitting at her chair": [
+          1,
+          4
+        ],
+        "storytelling, finger raised": [
+          0,
+          1
+        ],
+        "walk step": [
+          0,
+          0
+        ],
+        "wave": [
+          5,
+          0
+        ]
+      },
+      "preservation": {
+        "all_face_components_morphs_clips_equal": true,
+        "geometry_normals_indices_equal": true,
+        "head_weights_equal": true,
+        "influence_support_equal": true,
+        "nodes_skin_inverse_binds_equal": true,
+        "original_binary_prefix_equal": true
+      },
+      "replay": {
+        "comparison": {
+          "changed_samples": [
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -23
+              },
+              "sample": [
+                "motion",
+                "arm forward (shoulder)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -47
+              },
+              "sample": [
+                "motion",
+                "arm raise (shoulder)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "motion",
+                "elbow bend",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": -10
+              },
+              "sample": [
+                "motion",
+                "head nod",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -2
+              },
+              "sample": [
+                "motion",
+                "head tilt",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -25
+              },
+              "sample": [
+                "motion",
+                "head turn",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -2,
+                "stretched": -2
+              },
+              "sample": [
+                "motion",
+                "hip back",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 0
+              },
+              "sample": [
+                "motion",
+                "hip forward",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -5
+              },
+              "sample": [
+                "motion",
+                "hip out",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -35
+              },
+              "sample": [
+                "motion",
+                "knitting",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -38
+              },
+              "sample": [
+                "motion",
+                "laughing, hands to chest",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -48
+              },
+              "sample": [
+                "motion",
+                "lift rod (both hands)",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -48
+              },
+              "sample": [
+                "motion",
+                "looking over her glasses",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 7,
+                "stretched": -49
+              },
+              "sample": [
+                "motion",
+                "peering through the telescope",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -30
+              },
+              "sample": [
+                "motion",
+                "raising a teacup",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -34
+              },
+              "sample": [
+                "motion",
+                "seated, hands on knees",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -7
+              },
+              "sample": [
+                "motion",
+                "sideways glance",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -1
+              },
+              "sample": [
+                "motion",
+                "sit on bench",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -1
+              },
+              "sample": [
+                "motion",
+                "sitting at her chair",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -28
+              },
+              "sample": [
+                "motion",
+                "storytelling, finger raised",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "motion",
+                "walk step",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -65
+              },
+              "sample": [
+                "motion",
+                "wave",
+                0
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -3
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -13
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": -35
+              },
+              "sample": [
+                "transition",
+                "rest -> knitting",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -6
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -30
+              },
+              "sample": [
+                "transition",
+                "rest -> raising a teacup",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -2
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -14
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -1
+              },
+              "sample": [
+                "transition",
+                "rest -> sit on bench",
+                4
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 1,
+                "stretched": -2
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -14
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 3,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -1
+              },
+              "sample": [
+                "transition",
+                "rest -> sitting at her chair",
+                4
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": -1,
+                "stretched": 0
+              },
+              "sample": [
+                "transition",
+                "rest -> walk step",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -4
+              },
+              "sample": [
+                "transition",
+                "rest -> walk step",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -6
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -22
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 0,
+                "stretched": -65
+              },
+              "sample": [
+                "transition",
+                "rest -> wave",
+                3
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -5
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                1
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": true,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -20
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                2
+              ]
+            },
+            {
+              "after_pass": true,
+              "before_pass": false,
+              "count_delta": {
+                "crushed": 2,
+                "stretched": -34
+              },
+              "sample": [
+                "transition",
+                "sit on bench -> seated, hands on knees",
+                3
+              ]
+            }
+          ],
+          "extra": [],
+          "missing": [],
+          "newly_failed": [],
+          "newly_passed": [
+            [
+              "motion",
+              "arm raise (shoulder)",
+              0
+            ],
+            [
+              "motion",
+              "head turn",
+              0
+            ],
+            [
+              "motion",
+              "knitting",
+              0
+            ],
+            [
+              "motion",
+              "laughing, hands to chest",
+              0
+            ],
+            [
+              "motion",
+              "lift rod (both hands)",
+              0
+            ],
+            [
+              "motion",
+              "looking over her glasses",
+              0
+            ],
+            [
+              "motion",
+              "peering through the telescope",
+              0
+            ],
+            [
+              "motion",
+              "raising a teacup",
+              0
+            ],
+            [
+              "motion",
+              "seated, hands on knees",
+              0
+            ],
+            [
+              "motion",
+              "storytelling, finger raised",
+              0
+            ],
+            [
+              "motion",
+              "wave",
+              0
+            ],
+            [
+              "transition",
+              "rest -> knitting",
+              3
+            ],
+            [
+              "transition",
+              "rest -> raising a teacup",
+              3
+            ],
+            [
+              "transition",
+              "rest -> wave",
+              3
+            ],
+            [
+              "transition",
+              "sit on bench -> seated, hands on knees",
+              3
+            ]
+          ],
+          "same_samples": true,
+          "scope": "pose/transition counts and pass flags; inspect complete attachments and props in the replay"
+        },
+        "exit_code": 0,
+        "report_id": "88cf6ac8fbbd91c99923bb1477577e56abec1324503fc8a316fb0debee6cfc26",
+        "status": "pass",
+        "summary": {
+          "failed_motions": {},
+          "failed_transitions": [],
+          "motions": 24,
+          "ok": true,
+          "steps": 23,
+          "transitions": 7
+        }
+      },
+      "sha256": "46f72d83fe2ed4bef548c97dde5171354ee9c0f0bc1947bf53fbdb3682fb7c50",
+      "topology": {
+        "angles_below_5_deg": 78,
+        "boundary_edges": 0,
+        "components": 1,
+        "duplicate_triangles": 0,
+        "edges": 15000,
+        "euler_characteristic": 2,
+        "inconsistent_winding_edges": 0,
+        "min_angle_deg": 0.46405531892240526,
+        "min_area": 5.029101418536721e-07,
+        "nonmanifold_edges": 0,
+        "signed_volume": 0.30868492723444824,
+        "triangles": 10000,
+        "unused_vertices": 0,
+        "vertices_used": 5002,
+        "zero_area_triangles": 0
+      },
+      "triangles": 10000,
+      "vertices": 5002,
+      "wrist_proxies": {
+        "proxy: sip from a cup": [
+          0,
+          7
+        ],
+        "proxy: wrist deviation": [
+          0,
+          0
+        ],
+        "proxy: wrist extend": [
+          0,
+          1
+        ],
+        "proxy: wrist flex": [
+          0,
+          1
+        ],
+        "proxy: wrist twist": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "verdict": {
+    "failed_gate": "knee collapse regression and residual visible overlap",
+    "knee_min_ratio_after": 0.7249490542320481,
+    "knee_min_ratio_before": 0.7761454897370278,
+    "mask_audit": "leg weight sum < 1 without tolerance also selects some lower-leg and foot rows; no third trial",
+    "promote": false,
+    "retain": "C3",
+    "stop": "one trial and one correction exhausted"
+  }
+}
