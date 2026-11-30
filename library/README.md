@@ -2,6 +2,8 @@
 
 Owner-approved direction, 2026-11-29. The library extends the engineering tools on d305acc. It does not replace their contracts or alter Astral Bloom. No Blender installation, Meshy credits, GPU or new dependency is assumed or used. Any assistant with Python 3.10+ can run every command here. Network access is needed only for acquisition.
 
+**Status, 2026-11-30 (CF-08 Mrs. Birdsong).** A [modular dressed review candidate](birdsong/README.md) puts Birdsong's face accents, honey-and-silver yarn hair, brass glasses, lavender knit, sage trousers and brown boots on the untouched C3 body and CF-06B face. It has 14,659 triangles and 764 KB, passes the unchanged pinned suite (24 motions, 7 transitions, worst 4 torn / 9 crushed) and is recorded with Studio comparisons and the glasses readiness checks. It is isolated and not approved; owner visual review is next.
+
 **Status, 2026-11-29 (CF-04 feasibility milestone).** The owner-approved [CF-01-P reference](references/README.md) is registered and verified. An original parametric [master body and modular clothed prototype](master-body/README.md) pass the pinned Birdsong suite (24 motions, 7 transitions), both bare and dressed. The new opt-in `attach-shells` operation weights detached cuffs and trims without adding torn edges on the CC0 donor ([evidence](evidence/cross-shell-weighting-2026-11-29.json)). All of it is isolated, non-shipping and unapproved.
 
 **Status, 2026-11-29 (CF-05B refinement).** The [refined hybrid body C3](hybrid-surface-refinement/README.md) has smoother shading, clear armpits and wider forearm bands. It passes the pinned suite with a worst of 5 torn edges, and every wrist proxy is clean. It still has no face.
@@ -30,6 +32,9 @@ Owner-approved direction, 2026-11-29. The library extends the engineering tools 
 | [hybrid_surface_refinement.py](hybrid_surface_refinement.py) | CF-05B: staged normals, armpit relaxation and forearm-band refinement of CF-05A candidate B, with evaluation. |
 | [cross_shell_benchmark.py](cross_shell_benchmark.py) | CF-04 A: naive, artist and explicit cross-shell weightings of the donor sleeve on identical geometry, 30 samples. |
 | [render.py](render.py) | Deterministic numpy software renderer for review images. |
+| [birdsong_reconstruction.py](birdsong_reconstruction.py) | CF-08: measured, modular Birdsong components on C3; assembled, evaluation and per-component GLBs plus manifest. |
+| [birdsong_review.py](birdsong_review.py) | CF-08 validation: pinned replay, depth-based clipping, glasses readiness, pose fitting, review sheets. |
+| [birdsong_studio.cjs](birdsong_studio.cjs) · [birdsong_studio_sheets.py](birdsong_studio_sheets.py) | CF-08 Studio captures through a hash-registered test fixture, comparison sheets and runtime skinning parity. |
 
 ## Commands
 

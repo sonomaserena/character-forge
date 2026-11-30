@@ -1,0 +1,147 @@
+{
+  "candidate_sha256": "117a916ad15b5612799b42d81742ac490630066e664c68e6a295f07c956f91e9",
+  "three_revision": "149",
+  "clips": [
+    "Expression study",
+    "Blink",
+    "Wink",
+    "Neutral",
+    "Happy",
+    "Surprise",
+    "Curious",
+    "Sleepy"
+  ],
+  "samples": [
+    {
+      "clip": "Blink",
+      "time": 0.35,
+      "weights": {
+        "eyeLeft": [
+          1,
+          0,
+          0
+        ],
+        "eyeRight": [
+          1,
+          0,
+          0
+        ],
+        "mouth": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "clip": "Wink",
+      "time": 0.4,
+      "weights": {
+        "eyeLeft": [
+          0,
+          0,
+          0
+        ],
+        "eyeRight": [
+          1,
+          0,
+          0
+        ],
+        "mouth": [
+          0.42,
+          0
+        ],
+        "browLeft": [
+          0
+        ],
+        "browRight": [
+          0
+        ]
+      }
+    },
+    {
+      "clip": "Neutral",
+      "time": 0.5,
+      "weights": {
+        "mouth": [
+          0,
+          0
+        ],
+        "eyeLeft": [
+          0,
+          0,
+          0
+        ],
+        "eyeRight": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "clip": "Happy",
+      "time": 0.5,
+      "weights": {
+        "mouth": [
+          1,
+          0
+        ],
+        "browLeft": [
+          0.25
+        ],
+        "browRight": [
+          0.25
+        ]
+      }
+    },
+    {
+      "clip": "Surprise",
+      "time": 0.5,
+      "weights": {
+        "mouth": [
+          0,
+          1
+        ],
+        "browLeft": [
+          1
+        ],
+        "browRight": [
+          1
+        ]
+      }
+    },
+    {
+      "clip": "Curious",
+      "time": 0.5,
+      "weights": {
+        "eyeLeft": [
+          0,
+          0.65,
+          0
+        ],
+        "browLeft": [
+          0.8
+        ],
+        "browRight": [
+          0
+        ]
+      }
+    },
+    {
+      "clip": "Sleepy",
+      "time": 0.5,
+      "weights": {
+        "eyeLeft": [
+          0.76,
+          0,
+          0
+        ],
+        "eyeRight": [
+          0.76,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

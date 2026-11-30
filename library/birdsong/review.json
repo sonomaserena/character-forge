@@ -1,0 +1,2948 @@
+{
+ "budget": {
+  "assembled_bytes": 763688,
+  "assembled_triangles": 14659,
+  "cf06b_face_triangles": 420,
+  "draw_calls": 20,
+  "evaluation_triangles": 14659,
+  "evaluation_vertices": 8244,
+  "note": "triangles counted across visible parts; bytes are the whole assembled GLB including the unused original body index accessor",
+  "per_component_triangles": {
+   "boots": 920,
+   "face-accents": 476,
+   "glasses": 850,
+   "hair": 3828,
+   "sweater": 3440,
+   "trousers": 1384
+  },
+  "target_bytes_max": 2500000,
+  "target_triangles": [
+   8000,
+   15000
+  ],
+  "visible_body_triangles": 3341,
+  "within_target": true
+ },
+ "candidate": {
+  "assembled": {
+   "bytes": 763688,
+   "draw_calls": 20,
+   "file": "birdsong.glb",
+   "prefix": "the complete C3-face binary buffer is the byte prefix of this file's buffer",
+   "sha256": "117a916ad15b5612799b42d81742ac490630066e664c68e6a295f07c956f91e9",
+   "triangles": 14659
+  }
+ },
+ "client_revision": "4ef6a3095f365208345fa358f4ac4c450b7a6ae8",
+ "collar_and_hair_in_head_motion": {
+  "head nod": {
+   "collar \u00d7 skin: head and neck": 96,
+   "collar \u00d7 sweater body": 9
+  },
+  "head tilt": {
+   "collar \u00d7 skin: head and neck": 100,
+   "collar \u00d7 sweater body": 12
+  },
+  "head turn": {
+   "collar \u00d7 skin: head and neck": 38,
+   "collar \u00d7 sweater body": 7
+  },
+  "knitting": {
+   "collar \u00d7 skin: head and neck": 61,
+   "collar \u00d7 sweater body": 81
+  },
+  "looking over her glasses": {
+   "collar \u00d7 skin: head and neck": 88,
+   "collar \u00d7 sweater body": 37
+  },
+  "peering through the telescope": {
+   "collar \u00d7 skin: head and neck": 49,
+   "collar \u00d7 sleeves": 3,
+   "collar \u00d7 sweater body": 97
+  },
+  "sideways glance": {
+   "collar \u00d7 skin: head and neck": 24,
+   "collar \u00d7 sweater body": 8
+  }
+ },
+ "face": {
+  "cf06b_controls_unchanged": true,
+  "cheek_to_mouth_min_mm_all_states": 90.71,
+  "cheeks": {
+   "Left": {
+    "max_gap_mm": 4.7,
+    "min_signed_clearance_mm": 3.5
+   },
+   "Right": {
+    "max_gap_mm": 4.7,
+    "min_signed_clearance_mm": 3.5
+   }
+  },
+  "hair_to_brow_min_mm": 2.0,
+  "hair_to_brow_state": "browLeft in Curious @ 0.35s",
+  "hair_to_eye_min_mm": 88.54,
+  "nose_cap": {
+   "c3_nose_faces_hidden_inside": true,
+   "center": [
+    0.0,
+    1.326,
+    0.314
+   ],
+   "radius": 0.041
+  }
+ },
+ "fitted_alternates": {
+  "method": "bounded symmetric offsets: shoulder flexion {-0.3..0.15}, abduction {0..0.3}, elbow {-0.2..0.3} rad; each hand within 8 cm of its original position",
+  "objective": "hand skin, cuff and forearm-sleeve vertices swallowed >4 mm by the sweater body or hem, excluding those already inside at rest",
+  "poses": {
+   "arm to body (shoulder)": {
+    "fitted_max_depth_mm": 32.1,
+    "fitted_swallowed_vertices": 34,
+    "fitted_turns": {
+     "LeftArm": {
+      "x": 0.0,
+      "z": -0.09999999999999998
+     },
+     "LeftForeArm": {
+      "x": 0.2
+     },
+     "RightArm": {
+      "x": 0.0,
+      "z": 0.09999999999999998
+     },
+     "RightForeArm": {
+      "x": 0.2
+     }
+    },
+    "fitted_workshop_counts": [
+     0,
+     0
+    ],
+    "hand_displacement_m": 0.0775,
+    "offsets_rad": {
+     "elbow_flexion": 0.2,
+     "shoulder_abduction": 0.2,
+     "shoulder_flexion": 0.0
+    },
+    "original_max_depth_mm": 76.1,
+    "original_swallowed_vertices": 212,
+    "within_client_threshold": true
+   },
+   "knitting": {
+    "fitted_max_depth_mm": 78.4,
+    "fitted_swallowed_vertices": 10,
+    "fitted_turns": {
+     "Head": {
+      "x": 0.2
+     },
+     "LeftArm": {
+      "x": -0.35,
+      "z": -0.04999999999999999
+     },
+     "LeftForeArm": {
+      "x": -1.0
+     },
+     "RightArm": {
+      "x": -0.35,
+      "z": 0.04999999999999999
+     },
+     "RightForeArm": {
+      "x": -1.0
+     }
+    },
+    "fitted_workshop_counts": [
+     0,
+     0
+    ],
+    "hand_displacement_m": 0.033,
+    "offsets_rad": {
+     "elbow_flexion": 0.0,
+     "shoulder_abduction": 0.1,
+     "shoulder_flexion": 0.15
+    },
+    "original_max_depth_mm": 71.3,
+    "original_swallowed_vertices": 20,
+    "within_client_threshold": true
+   },
+   "laughing, hands to chest": {
+    "fitted_max_depth_mm": 79.0,
+    "fitted_swallowed_vertices": 7,
+    "fitted_turns": {
+     "LeftArm": {
+      "x": -0.25,
+      "z": 0.0
+     },
+     "LeftForeArm": {
+      "x": -1.2
+     },
+     "RightArm": {
+      "x": -0.25,
+      "z": 0.0
+     },
+     "RightForeArm": {
+      "x": -1.2
+     }
+    },
+    "fitted_workshop_counts": [
+     0,
+     1
+    ],
+    "hand_displacement_m": 0.0342,
+    "offsets_rad": {
+     "elbow_flexion": 0.0,
+     "shoulder_abduction": 0.0,
+     "shoulder_flexion": 0.15
+    },
+    "original_max_depth_mm": 79.8,
+    "original_swallowed_vertices": 12,
+    "within_client_threshold": true
+   },
+   "looking over her glasses": {
+    "fitted_max_depth_mm": 79.2,
+    "fitted_swallowed_vertices": 5,
+    "fitted_turns": {
+     "Head": {
+      "x": 0.25
+     },
+     "RightArm": {
+      "x": -0.44999999999999996,
+      "z": 0.0
+     },
+     "RightForeArm": {
+      "x": -1.7
+     }
+    },
+    "fitted_workshop_counts": [
+     5,
+     2
+    ],
+    "hand_displacement_m": 0.0171,
+    "offsets_rad": {
+     "elbow_flexion": -0.2,
+     "shoulder_abduction": 0.0,
+     "shoulder_flexion": 0.15
+    },
+    "original_max_depth_mm": 74.2,
+    "original_swallowed_vertices": 6,
+    "within_client_threshold": true
+   },
+   "peering through the telescope": {
+    "fitted_max_depth_mm": 76.7,
+    "fitted_swallowed_vertices": 16,
+    "fitted_turns": {
+     "Head": {
+      "x": 0.15
+     },
+     "LeftArm": {
+      "x": -0.65,
+      "z": 0.0
+     },
+     "LeftForeArm": {
+      "x": -0.6
+     },
+     "RightArm": {
+      "x": -0.65,
+      "z": 0.0
+     },
+     "RightForeArm": {
+      "x": -0.6
+     },
+     "Spine02": {
+      "x": 0.25
+     }
+    },
+    "fitted_workshop_counts": [
+     0,
+     0
+    ],
+    "hand_displacement_m": 0.039,
+    "offsets_rad": {
+     "elbow_flexion": 0.0,
+     "shoulder_abduction": 0.0,
+     "shoulder_flexion": 0.15
+    },
+    "original_max_depth_mm": 75.8,
+    "original_swallowed_vertices": 21,
+    "within_client_threshold": true
+   },
+   "raising a teacup": {
+    "fitted_max_depth_mm": 79.1,
+    "fitted_swallowed_vertices": 6,
+    "fitted_turns": {
+     "Head": {
+      "x": -0.05
+     },
+     "RightArm": {
+      "x": -0.44999999999999996,
+      "z": 0.0
+     },
+     "RightForeArm": {
+      "x": -1.5
+     }
+    },
+    "fitted_workshop_counts": [
+     1,
+     2
+    ],
+    "hand_displacement_m": 0.0156,
+    "offsets_rad": {
+     "elbow_flexion": -0.2,
+     "shoulder_abduction": 0.0,
+     "shoulder_flexion": 0.15
+    },
+    "original_max_depth_mm": 78.3,
+    "original_swallowed_vertices": 8,
+    "within_client_threshold": true
+   },
+   "seated, hands on knees": {
+    "fitted_max_depth_mm": 78.1,
+    "fitted_swallowed_vertices": 14,
+    "fitted_turns": {
+     "LeftArm": {
+      "x": -0.35,
+      "z": 0.0
+     },
+     "LeftForeArm": {
+      "x": -0.2
+     },
+     "LeftLeg": {
+      "x": 1.35
+     },
+     "LeftUpLeg": {
+      "x": -1.35
+     },
+     "RightArm": {
+      "x": -0.35,
+      "z": 0.0
+     },
+     "RightForeArm": {
+      "x": -0.2
+     },
+     "RightLeg": {
+      "x": 1.35
+     },
+     "RightUpLeg": {
+      "x": -1.35
+     }
+    },
+    "fitted_workshop_counts": [
+     2,
+     9
+    ],
+    "hand_displacement_m": 0.0753,
+    "offsets_rad": {
+     "elbow_flexion": 0.2,
+     "shoulder_abduction": 0.0,
+     "shoulder_flexion": 0.15
+    },
+    "original_max_depth_mm": 79.2,
+    "original_swallowed_vertices": 17,
+    "within_client_threshold": true
+   },
+   "storytelling, finger raised": {
+    "fitted_max_depth_mm": 15.5,
+    "fitted_swallowed_vertices": 4,
+    "fitted_turns": {
+     "RightArm": {
+      "x": -0.55,
+      "z": -0.8999999999999999
+     },
+     "RightForeArm": {
+      "x": -0.8999999999999999
+     }
+    },
+    "fitted_workshop_counts": [
+     0,
+     0
+    ],
+    "hand_displacement_m": 0.0794,
+    "offsets_rad": {
+     "elbow_flexion": 0.3,
+     "shoulder_abduction": 0.3,
+     "shoulder_flexion": -0.15
+    },
+    "original_max_depth_mm": 46.5,
+    "original_swallowed_vertices": 14,
+    "within_client_threshold": true
+   },
+   "wave": {
+    "fitted_max_depth_mm": -0.0,
+    "fitted_swallowed_vertices": 0,
+    "fitted_turns": {
+     "Head": {
+      "z": -0.1
+     },
+     "RightArm": {
+      "x": 0.0,
+      "z": -1.1
+     },
+     "RightForeArm": {
+      "x": 0.2,
+      "z": -0.9
+     }
+    },
+    "fitted_workshop_counts": [
+     0,
+     2
+    ],
+    "hand_displacement_m": 0.007,
+    "offsets_rad": {
+     "elbow_flexion": 0.2,
+     "shoulder_abduction": 0.0,
+     "shoulder_flexion": 0.0
+    },
+    "original_max_depth_mm": 5.1,
+    "original_swallowed_vertices": 1,
+    "within_client_threshold": true
+   }
+  },
+  "status": "proposal only; Workshop motions unchanged; client animation change needs owner approval"
+ },
+ "glasses": {
+  "attachment": "separate mesh node `glasses`, child of Head, unskinned (rigid to the head bone); also standalone components/glasses.glb in Head space",
+  "brow_gap_state": "browLeft in rest",
+  "brow_to_rim_wire_front_view_gap_mm": 9.29,
+  "closest_face_state": "mouth in mouth target 0 = 1",
+  "eye_framing_margin_mm": 32.09,
+  "facial_states_checked": 65,
+  "min_clearance_to_cf06b_face_all_states_mm": 57.87,
+  "min_distance_to_hands_cuffs_sleeves_mm": {
+   "all": {
+    "arm forward (shoulder)": 380.4,
+    "arm raise (shoulder)": 375.7,
+    "arm to body (shoulder)": 384.1,
+    "elbow bend": 378.2,
+    "head nod": 327.1,
+    "head tilt": 324.2,
+    "head turn": 319.5,
+    "hip back": 378.2,
+    "hip forward": 378.2,
+    "hip out": 378.2,
+    "knee bend": 378.2,
+    "knitting": 344.3,
+    "laughing, hands to chest": 375.8,
+    "lift rod (both hands)": 357.6,
+    "looking over her glasses": 316.6,
+    "peering through the telescope": 332.1,
+    "proxy: sip from a cup": 374.3,
+    "proxy: wrist deviation": 378.2,
+    "proxy: wrist extend": 378.2,
+    "proxy: wrist flex": 378.2,
+    "proxy: wrist twist": 378.2,
+    "raising a teacup": 368.7,
+    "rest -> knitting step 1/3": 366.7,
+    "rest -> knitting step 2/3": 355.1,
+    "rest -> knitting step 3/3": 344.3,
+    "rest -> raising a teacup step 1/3": 380.3,
+    "rest -> raising a teacup step 2/3": 385.4,
+    "rest -> raising a teacup step 3/3": 368.7,
+    "rest -> sit on bench step 1/4": 378.2,
+    "rest -> sit on bench step 2/4": 378.2,
+    "rest -> sit on bench step 3/4": 378.2,
+    "rest -> sit on bench step 4/4": 378.2,
+    "rest -> sitting at her chair step 1/4": 378.2,
+    "rest -> sitting at her chair step 2/4": 378.2,
+    "rest -> sitting at her chair step 3/4": 378.2,
+    "rest -> sitting at her chair step 4/4": 378.2,
+    "rest -> walk step step 1/3": 377.7,
+    "rest -> walk step step 2/3": 378.1,
+    "rest -> walk step step 3/3": 379.3,
+    "rest -> wave step 1/3": 377.3,
+    "rest -> wave step 2/3": 367.0,
+    "rest -> wave step 3/3": 250.2,
+    "seated, hands on knees": 376.5,
+    "sideways glance": 312.8,
+    "sit on bench": 378.2,
+    "sit on bench -> seated, hands on knees step 1/3": 377.7,
+    "sit on bench -> seated, hands on knees step 2/3": 375.9,
+    "sit on bench -> seated, hands on knees step 3/3": 376.5,
+    "sitting at her chair": 378.2,
+    "storytelling, finger raised": 308.7,
+    "walk step": 379.3,
+    "wave": 250.2
+   },
+   "worst_mm": 250.2,
+   "worst_pose": "wave"
+  },
+  "readiness_scope": "CH-02-A2 prop.interaction_surfaces: nose bridge and temples clear the face and end in the hair on this candidate head; eyes framed and brows visible in every CF-06B state; rigid to Head in every suite pose. Owner approval of the exact glasses and the client fit gate remain open.",
+  "rest_intersections_with_glasses": {
+   "glasses \u00d7 glasses": 35,
+   "glasses \u00d7 hair": 26
+  },
+  "rim_center_offset_from_eye_mm_left": 0.0,
+  "rim_center_offset_from_eye_mm_right": 0.0,
+  "rim_inner_radius": 0.0908,
+  "rims_bridge_min_clearance_to_nose_cap_mm": 19.34,
+  "rims_bridge_min_clearance_to_skin_mm": 34.64,
+  "rims_min_clearance_to_cheeks_mm": 70.04,
+  "temples": {
+   "Left": {
+    "hair_outer_radius_at_tip": 0.3794,
+    "min_clearance_to_skin_mm": 23.97,
+    "share_of_temple_vertices_outside_hair": 0.5,
+    "skull_radius_at_tip": 0.3074,
+    "tip_inside_hair": true,
+    "tip_radius": 0.358
+   },
+   "Right": {
+    "hair_outer_radius_at_tip": 0.3801,
+    "min_clearance_to_skin_mm": 22.09,
+    "share_of_temple_vertices_outside_hair": 0.5,
+    "skull_radius_at_tip": 0.3076,
+    "tip_inside_hair": true,
+    "tip_radius": 0.358
+   }
+  },
+  "tightest_eye_state": "eyeRight in eyeRight target 2 = 1"
+ },
+ "held_object_diagnostics": {
+  "glasses_pose_right_hand_to_right_rim_m": 0.493,
+  "knitting_hand_gap_m": 0.817,
+  "knitting_hands_height_m": 0.825,
+  "note": "diagnostic distances only: needles, teacup and telescope are not built (deferred); the knitting kit stays at her chair in the client",
+  "tea_right_hand_to_mouth_m": 0.548
+ },
+ "id": "cf08-review-2026-11-30",
+ "local_counts": {
+  "note": "Workshop-equivalent numpy counts per part; totals match the replay for client samples",
+  "samples": {
+   "arm forward (shoulder)": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "arm raise (shoulder)": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "arm to body (shoulder)": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "elbow bend": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "head nod": {
+    "by_part": {
+     "body": [
+      1,
+      0
+     ]
+    },
+    "total": [
+     1,
+     0
+    ]
+   },
+   "head tilt": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "head turn": {
+    "by_part": {
+     "body": [
+      3,
+      0
+     ],
+     "collar": [
+      1,
+      0
+     ]
+    },
+    "total": [
+     4,
+     0
+    ]
+   },
+   "hip back": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "hip forward": {
+    "by_part": {
+     "trouserLegRight": [
+      1,
+      0
+     ]
+    },
+    "total": [
+     1,
+     0
+    ]
+   },
+   "hip out": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "knee bend": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "knitting": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "laughing, hands to chest": {
+    "by_part": {
+     "sleeveLeft": [
+      0,
+      1
+     ]
+    },
+    "total": [
+     0,
+     1
+    ]
+   },
+   "lift rod (both hands)": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "looking over her glasses": {
+    "by_part": {
+     "sleeveRight": [
+      1,
+      2
+     ]
+    },
+    "total": [
+     1,
+     2
+    ]
+   },
+   "peering through the telescope": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "proxy: sip from a cup": {
+    "by_part": {
+     "sleeveLeft": [
+      0,
+      2
+     ],
+     "sleeveRight": [
+      0,
+      1
+     ]
+    },
+    "total": [
+     0,
+     3
+    ]
+   },
+   "proxy: wrist deviation": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "proxy: wrist extend": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "proxy: wrist flex": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "proxy: wrist twist": {
+    "by_part": {
+     "body": [
+      0,
+      7
+     ],
+     "cuffLeft": [
+      4,
+      0
+     ],
+     "cuffRight": [
+      5,
+      1
+     ]
+    },
+    "total": [
+     9,
+     8
+    ]
+   },
+   "raising a teacup": {
+    "by_part": {
+     "sleeveRight": [
+      0,
+      1
+     ]
+    },
+    "total": [
+     0,
+     1
+    ]
+   },
+   "rest -> knitting step 1/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> knitting step 2/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> knitting step 3/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> raising a teacup step 1/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> raising a teacup step 2/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> raising a teacup step 3/3": {
+    "by_part": {
+     "sleeveRight": [
+      0,
+      1
+     ]
+    },
+    "total": [
+     0,
+     1
+    ]
+   },
+   "rest -> sit on bench step 1/4": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> sit on bench step 2/4": {
+    "by_part": {
+     "trouserLegLeft": [
+      0,
+      1
+     ]
+    },
+    "total": [
+     0,
+     1
+    ]
+   },
+   "rest -> sit on bench step 3/4": {
+    "by_part": {
+     "trouserLegLeft": [
+      0,
+      1
+     ],
+     "trouserLegRight": [
+      1,
+      1
+     ]
+    },
+    "total": [
+     1,
+     2
+    ]
+   },
+   "rest -> sit on bench step 4/4": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "rest -> sitting at her chair step 1/4": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> sitting at her chair step 2/4": {
+    "by_part": {
+     "trouserLegLeft": [
+      0,
+      1
+     ]
+    },
+    "total": [
+     0,
+     1
+    ]
+   },
+   "rest -> sitting at her chair step 3/4": {
+    "by_part": {
+     "trouserLegLeft": [
+      0,
+      1
+     ],
+     "trouserLegRight": [
+      1,
+      1
+     ]
+    },
+    "total": [
+     1,
+     2
+    ]
+   },
+   "rest -> sitting at her chair step 4/4": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "rest -> walk step step 1/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> walk step step 2/3": {
+    "by_part": {
+     "trouserLegRight": [
+      1,
+      0
+     ]
+    },
+    "total": [
+     1,
+     0
+    ]
+   },
+   "rest -> walk step step 3/3": {
+    "by_part": {
+     "trouserLegRight": [
+      1,
+      0
+     ]
+    },
+    "total": [
+     1,
+     0
+    ]
+   },
+   "rest -> wave step 1/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> wave step 2/3": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "rest -> wave step 3/3": {
+    "by_part": {
+     "sleeveRight": [
+      0,
+      2
+     ]
+    },
+    "total": [
+     0,
+     2
+    ]
+   },
+   "seated, hands on knees": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "sideways glance": {
+    "by_part": {
+     "body": [
+      1,
+      0
+     ]
+    },
+    "total": [
+     1,
+     0
+    ]
+   },
+   "sit on bench": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "sit on bench -> seated, hands on knees step 1/3": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "sit on bench -> seated, hands on knees step 2/3": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "sit on bench -> seated, hands on knees step 3/3": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "sitting at her chair": {
+    "by_part": {
+     "sweaterHem": [
+      0,
+      4
+     ],
+     "trouserLegLeft": [
+      0,
+      2
+     ],
+     "trouserLegRight": [
+      2,
+      3
+     ]
+    },
+    "total": [
+     2,
+     9
+    ]
+   },
+   "storytelling, finger raised": {
+    "by_part": {},
+    "total": [
+     0,
+     0
+    ]
+   },
+   "walk step": {
+    "by_part": {
+     "trouserLegRight": [
+      1,
+      0
+     ]
+    },
+    "total": [
+     1,
+     0
+    ]
+   },
+   "wave": {
+    "by_part": {
+     "sleeveRight": [
+      0,
+      2
+     ]
+    },
+    "total": [
+     0,
+     2
+    ]
+   }
+  }
+ },
+ "part_topology": {
+  "bootLeft": {
+   "boundary_edges": 20,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 420,
+   "zero_area_triangles": 0
+  },
+  "bootRight": {
+   "boundary_edges": 20,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 420,
+   "zero_area_triangles": 0
+  },
+  "bridge": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 90,
+   "zero_area_triangles": 0
+  },
+  "bunCoreLeft": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 196,
+   "zero_area_triangles": 0
+  },
+  "bunCoreRight": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 196,
+   "zero_area_triangles": 0
+  },
+  "bunYarnLeft": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 560,
+   "zero_area_triangles": 0
+  },
+  "bunYarnRight": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 560,
+   "zero_area_triangles": 0
+  },
+  "cheekLeft": {
+   "boundary_edges": 20,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 140,
+   "zero_area_triangles": 0
+  },
+  "cheekRight": {
+   "boundary_edges": 20,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 140,
+   "zero_area_triangles": 0
+  },
+  "collar": {
+   "boundary_edges": 80,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 480,
+   "zero_area_triangles": 0
+  },
+  "cuffLeft": {
+   "boundary_edges": 40,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 200,
+   "zero_area_triangles": 0
+  },
+  "cuffRight": {
+   "boundary_edges": 40,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 200,
+   "zero_area_triangles": 0
+  },
+  "hairCapHoney": {
+   "boundary_edges": 256,
+   "components": 3,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 1340,
+   "zero_area_triangles": 0
+  },
+  "hairCapSilver": {
+   "boundary_edges": 220,
+   "components": 3,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 496,
+   "zero_area_triangles": 0
+  },
+  "nose": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 196,
+   "zero_area_triangles": 0
+  },
+  "rimLeft": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 240,
+   "zero_area_triangles": 0
+  },
+  "rimRight": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 240,
+   "zero_area_triangles": 0
+  },
+  "sleeveLeft": {
+   "boundary_edges": 40,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 400,
+   "zero_area_triangles": 0
+  },
+  "sleeveRight": {
+   "boundary_edges": 40,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 400,
+   "zero_area_triangles": 0
+  },
+  "soleStitchLeft": {
+   "boundary_edges": 80,
+   "components": 20,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 40,
+   "zero_area_triangles": 0
+  },
+  "soleStitchRight": {
+   "boundary_edges": 80,
+   "components": 20,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 40,
+   "zero_area_triangles": 0
+  },
+  "sweaterBody": {
+   "boundary_edges": 80,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 1440,
+   "zero_area_triangles": 0
+  },
+  "sweaterHem": {
+   "boundary_edges": 80,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 320,
+   "zero_area_triangles": 0
+  },
+  "templeLeft": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 140,
+   "zero_area_triangles": 0
+  },
+  "templeRight": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 140,
+   "zero_area_triangles": 0
+  },
+  "tendrilLeft": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 240,
+   "zero_area_triangles": 0
+  },
+  "tendrilRight": {
+   "boundary_edges": 0,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 240,
+   "zero_area_triangles": 0
+  },
+  "trouserLegLeft": {
+   "boundary_edges": 48,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 672,
+   "zero_area_triangles": 0
+  },
+  "trouserLegRight": {
+   "boundary_edges": 48,
+   "components": 1,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 672,
+   "zero_area_triangles": 0
+  },
+  "trouserSeamLeft": {
+   "boundary_edges": 40,
+   "components": 10,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 20,
+   "zero_area_triangles": 0
+  },
+  "trouserSeamRight": {
+   "boundary_edges": 40,
+   "components": 10,
+   "inconsistent_winding_edges": 0,
+   "nonmanifold_edges": 0,
+   "triangles": 20,
+   "zero_area_triangles": 0
+  }
+ },
+ "poke_through": {
+  "note": "[vertices beyond 4 mm, max depth mm]; signed distance along the outer layer normal; hand/chin rows measure sinking into the knit",
+  "poses": {
+   "arm forward (shoulder)": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     1.6
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "arm raise (shoulder)": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     2.2
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "arm to body (shoulder)": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     108,
+     48.6
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.3
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "elbow bend": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "head nod": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     3,
+     9.2
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "head tilt": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     1,
+     6.2
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "head turn": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     1.2
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "hip back": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     1,
+     4.5
+    ]
+   },
+   "hip forward": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     1,
+     10.2
+    ]
+   },
+   "hip out": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     2,
+     6.2
+    ]
+   },
+   "knee bend": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "knitting": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     3.6
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     1.9
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "laughing, hands to chest": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "lift rod (both hands)": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     2.8
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "looking over her glasses": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     3,
+     6.4
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.9
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "peering through the telescope": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     1.0
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     2.2
+    ],
+    "trousers through sweater": [
+     2,
+     6.2
+    ]
+   },
+   "proxy: sip from a cup": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.9
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "proxy: wrist deviation": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     4,
+     6.4
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "proxy: wrist extend": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "proxy: wrist flex": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "proxy: wrist twist": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     7,
+     10.2
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "raising a teacup": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     3.2
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.9
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "seated, hands on knees": {
+    "boot shaft through trousers": [
+     1,
+     6.8
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.3
+    ],
+    "trousers through sweater": [
+     9,
+     29.9
+    ]
+   },
+   "sideways glance": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     -0.0
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "sit on bench": {
+    "boot shaft through trousers": [
+     1,
+     6.8
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     9,
+     29.9
+    ]
+   },
+   "sitting at her chair": {
+    "boot shaft through trousers": [
+     1,
+     6.8
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     9,
+     29.9
+    ]
+   },
+   "storytelling, finger raised": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     1,
+     5.4
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   },
+   "walk step": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     0.8
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     0.0
+    ],
+    "trousers through sweater": [
+     1,
+     14.6
+    ]
+   },
+   "wave": {
+    "boot shaft through trousers": [
+     0,
+     0.0
+    ],
+    "chin inside collar": [
+     0,
+     1.0
+    ],
+    "hand inside sweater": [
+     0,
+     -0.0
+    ],
+    "sleeve root through sweater": [
+     0,
+     2.9
+    ],
+    "trousers through sweater": [
+     0,
+     3.6
+    ]
+   }
+  },
+  "rest": {
+   "boot shaft through trousers": [
+    0,
+    0.0
+   ],
+   "chin inside collar": [
+    0,
+    0.8
+   ],
+   "hand inside sweater": [
+    0,
+    -0.0
+   ],
+   "sleeve root through sweater": [
+    0,
+    0.0
+   ],
+   "trousers through sweater": [
+    0,
+    3.6
+   ]
+  }
+ },
+ "pose_intersections": {
+  "arm forward (shoulder)": {
+   "new_by_group": {
+    "collar \u00d7 sweater body": 92,
+    "cuffs \u00d7 sweater body": 77,
+    "skin: hands \u00d7 sweater body": 2,
+    "skin: other \u00d7 sweater body": 60,
+    "sleeves \u00d7 sweater body": 233
+   },
+   "new_vs_rest": 464,
+   "total": 3038,
+   "watched_new": 312
+  },
+  "arm raise (shoulder)": {
+   "new_by_group": {
+    "collar \u00d7 sleeves": 30,
+    "collar \u00d7 sweater body": 49,
+    "sleeves \u00d7 sweater body": 198
+   },
+   "new_vs_rest": 277,
+   "total": 2857,
+   "watched_new": 228
+  },
+  "arm to body (shoulder)": {
+   "new_by_group": {
+    "collar \u00d7 sweater body": 37,
+    "cuffs \u00d7 sweater body": 74,
+    "cuffs \u00d7 trousers": 38,
+    "hem rib \u00d7 skin: hands": 78,
+    "skin: hands \u00d7 sweater body": 104,
+    "skin: hands \u00d7 trousers": 77,
+    "skin: other \u00d7 sweater body": 53,
+    "skin: other \u00d7 trousers": 23,
+    "sleeves \u00d7 sweater body": 165,
+    "sleeves \u00d7 trousers": 3
+   },
+   "new_vs_rest": 652,
+   "total": 3335,
+   "watched_new": 421
+  },
+  "elbow bend": {
+   "new_by_group": {
+    "cuffs \u00d7 skin: other": 2,
+    "cuffs \u00d7 sleeves": 20,
+    "cuffs \u00d7 sweater body": 108,
+    "skin: other \u00d7 sweater body": 66,
+    "sleeves \u00d7 sweater body": 130
+   },
+   "new_vs_rest": 326,
+   "total": 3090,
+   "watched_new": 238
+  },
+  "head nod": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 96,
+    "collar \u00d7 sweater body": 9
+   },
+   "new_vs_rest": 105,
+   "total": 3158,
+   "watched_new": 96
+  },
+  "head tilt": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 100,
+    "collar \u00d7 sweater body": 12
+   },
+   "new_vs_rest": 112,
+   "total": 3180,
+   "watched_new": 100
+  },
+  "head turn": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 38,
+    "collar \u00d7 sweater body": 7
+   },
+   "new_vs_rest": 45,
+   "total": 3109,
+   "watched_new": 38
+  },
+  "hip back": {
+   "new_by_group": {
+    "cuffs \u00d7 sweater body": 25,
+    "cuffs \u00d7 trousers": 5,
+    "hem rib \u00d7 sweater body": 27,
+    "skin: other \u00d7 sweater body": 5,
+    "sleeves \u00d7 sweater body": 16,
+    "sleeves \u00d7 trousers": 1,
+    "trousers \u00d7 trousers": 23
+   },
+   "new_vs_rest": 102,
+   "total": 3107,
+   "watched_new": 64
+  },
+  "hip forward": {
+   "new_by_group": {
+    "cuffs \u00d7 sweater body": 24,
+    "cuffs \u00d7 trousers": 11,
+    "hem rib \u00d7 sweater body": 39,
+    "skin: other \u00d7 sweater body": 19,
+    "sleeves \u00d7 sweater body": 19,
+    "sleeves \u00d7 trousers": 2,
+    "trousers \u00d7 trousers": 21
+   },
+   "new_vs_rest": 135,
+   "total": 3079,
+   "watched_new": 64
+  },
+  "hip out": {
+   "new_by_group": {
+    "cuffs \u00d7 sweater body": 42,
+    "cuffs \u00d7 trousers": 9,
+    "hem rib \u00d7 sweater body": 30,
+    "skin: other \u00d7 sweater body": 8,
+    "sleeves \u00d7 sweater body": 15,
+    "sleeves \u00d7 trousers": 4,
+    "trousers \u00d7 trousers": 51
+   },
+   "new_vs_rest": 159,
+   "total": 3129,
+   "watched_new": 108
+  },
+  "knee bend": {
+   "new_by_group": {
+    "boots \u00d7 trousers": 17
+   },
+   "new_vs_rest": 17,
+   "total": 3100,
+   "watched_new": 17
+  },
+  "knitting": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 61,
+    "collar \u00d7 sweater body": 81,
+    "cuffs \u00d7 sleeves": 20,
+    "cuffs \u00d7 sweater body": 101,
+    "skin: other \u00d7 sweater body": 85,
+    "sleeves \u00d7 sweater body": 221
+   },
+   "new_vs_rest": 569,
+   "total": 3141,
+   "watched_new": 383
+  },
+  "laughing, hands to chest": {
+   "new_by_group": {
+    "collar \u00d7 sweater body": 70,
+    "cuffs \u00d7 sleeves": 29,
+    "cuffs \u00d7 sweater body": 99,
+    "skin: other \u00d7 sweater body": 47,
+    "sleeves \u00d7 sleeves": 12,
+    "sleeves \u00d7 sweater body": 241
+   },
+   "new_vs_rest": 498,
+   "total": 3114,
+   "watched_new": 352
+  },
+  "lift rod (both hands)": {
+   "new_by_group": {
+    "collar \u00d7 sleeves": 8,
+    "collar \u00d7 sweater body": 99,
+    "cuffs \u00d7 skin: other": 2,
+    "cuffs \u00d7 sleeves": 16,
+    "cuffs \u00d7 sweater body": 42,
+    "skin: other \u00d7 sweater body": 33,
+    "sleeves \u00d7 sweater body": 269
+   },
+   "new_vs_rest": 469,
+   "total": 3017,
+   "watched_new": 319
+  },
+  "looking over her glasses": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 88,
+    "collar \u00d7 sweater body": 37,
+    "cuffs \u00d7 sleeves": 21,
+    "cuffs \u00d7 sweater body": 31,
+    "skin: other \u00d7 sweater body": 23,
+    "sleeves \u00d7 sleeves": 41,
+    "sleeves \u00d7 sweater body": 121
+   },
+   "new_vs_rest": 362,
+   "total": 3170,
+   "watched_new": 281
+  },
+  "peering through the telescope": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 49,
+    "collar \u00d7 sleeves": 3,
+    "collar \u00d7 sweater body": 97,
+    "cuffs \u00d7 skin: other": 2,
+    "cuffs \u00d7 sleeves": 17,
+    "cuffs \u00d7 sweater body": 66,
+    "hem rib \u00d7 sweater body": 44,
+    "skin: other \u00d7 sweater body": 38,
+    "sleeves \u00d7 sweater body": 274,
+    "sweater body \u00d7 trousers": 7
+   },
+   "new_vs_rest": 597,
+   "total": 3086,
+   "watched_new": 399
+  },
+  "proxy: sip from a cup": {
+   "new_by_group": {
+    "collar \u00d7 sweater body": 79,
+    "cuffs \u00d7 skin: hands": 34,
+    "cuffs \u00d7 skin: other": 36,
+    "cuffs \u00d7 sleeves": 30,
+    "cuffs \u00d7 sweater body": 70,
+    "skin: other \u00d7 sweater body": 39,
+    "sleeves \u00d7 sleeves": 51,
+    "sleeves \u00d7 sweater body": 253
+   },
+   "new_vs_rest": 592,
+   "total": 3129,
+   "watched_new": 374
+  },
+  "proxy: wrist deviation": {
+   "new_by_group": {
+    "cuffs \u00d7 skin: hands": 11,
+    "cuffs \u00d7 skin: other": 14,
+    "cuffs \u00d7 sleeves": 23,
+    "cuffs \u00d7 sweater body": 28,
+    "cuffs \u00d7 trousers": 9,
+    "skin: hands \u00d7 sweater body": 63,
+    "skin: other \u00d7 sweater body": 11,
+    "sleeves \u00d7 sweater body": 2
+   },
+   "new_vs_rest": 161,
+   "total": 3132,
+   "watched_new": 93
+  },
+  "proxy: wrist extend": {
+   "new_by_group": {
+    "cuffs \u00d7 skin: hands": 26,
+    "cuffs \u00d7 skin: other": 35,
+    "cuffs \u00d7 sleeves": 29,
+    "cuffs \u00d7 sweater body": 97,
+    "skin: other \u00d7 sweater body": 65,
+    "sleeves \u00d7 sweater body": 129
+   },
+   "new_vs_rest": 381,
+   "total": 3074,
+   "watched_new": 226
+  },
+  "proxy: wrist flex": {
+   "new_by_group": {
+    "cuffs \u00d7 skin: hands": 50,
+    "cuffs \u00d7 skin: other": 37,
+    "cuffs \u00d7 sleeves": 25,
+    "cuffs \u00d7 sweater body": 112,
+    "skin: hands \u00d7 sweater body": 1,
+    "skin: other \u00d7 sweater body": 70,
+    "sleeves \u00d7 sweater body": 129
+   },
+   "new_vs_rest": 424,
+   "total": 3135,
+   "watched_new": 242
+  },
+  "proxy: wrist twist": {
+   "new_by_group": {
+    "cuffs \u00d7 skin: hands": 38,
+    "cuffs \u00d7 skin: other": 43,
+    "cuffs \u00d7 sleeves": 31,
+    "cuffs \u00d7 sweater body": 79,
+    "cuffs \u00d7 trousers": 17,
+    "skin: hands \u00d7 skin: other": 5,
+    "skin: hands \u00d7 sweater body": 60,
+    "skin: other \u00d7 sweater body": 38,
+    "sleeves \u00d7 sweater body": 6,
+    "sleeves \u00d7 trousers": 6
+   },
+   "new_vs_rest": 323,
+   "total": 3204,
+   "watched_new": 145
+  },
+  "raising a teacup": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 36,
+    "collar \u00d7 sweater body": 35,
+    "cuffs \u00d7 sleeves": 9,
+    "cuffs \u00d7 sweater body": 36,
+    "skin: other \u00d7 sweater body": 25,
+    "sleeves \u00d7 sleeves": 39,
+    "sleeves \u00d7 sweater body": 123
+   },
+   "new_vs_rest": 303,
+   "total": 3131,
+   "watched_new": 234
+  },
+  "seated, hands on knees": {
+   "new_by_group": {
+    "boots \u00d7 trousers": 154,
+    "collar \u00d7 sweater body": 79,
+    "cuffs \u00d7 skin: other": 2,
+    "cuffs \u00d7 sleeves": 16,
+    "cuffs \u00d7 sweater body": 95,
+    "hem rib \u00d7 hem rib": 18,
+    "hem rib \u00d7 sweater body": 122,
+    "hem rib \u00d7 trousers": 47,
+    "skin: other \u00d7 sweater body": 51,
+    "sleeves \u00d7 sweater body": 253,
+    "sweater body \u00d7 trousers": 56,
+    "trousers \u00d7 trousers": 167
+   },
+   "new_vs_rest": 1060,
+   "total": 3511,
+   "watched_new": 772
+  },
+  "sideways glance": {
+   "new_by_group": {
+    "collar \u00d7 skin: head and neck": 24,
+    "collar \u00d7 sweater body": 8
+   },
+   "new_vs_rest": 32,
+   "total": 3086,
+   "watched_new": 24
+  },
+  "sit on bench": {
+   "new_by_group": {
+    "boots \u00d7 trousers": 154,
+    "cuffs \u00d7 hem rib": 16,
+    "cuffs \u00d7 sweater body": 100,
+    "cuffs \u00d7 trousers": 30,
+    "hem rib \u00d7 hem rib": 18,
+    "hem rib \u00d7 sweater body": 122,
+    "hem rib \u00d7 trousers": 47,
+    "skin: other \u00d7 sweater body": 82,
+    "sleeves \u00d7 sweater body": 62,
+    "sleeves \u00d7 trousers": 8,
+    "sweater body \u00d7 trousers": 56,
+    "trousers \u00d7 trousers": 167
+   },
+   "new_vs_rest": 862,
+   "total": 3551,
+   "watched_new": 602
+  },
+  "sitting at her chair": {
+   "new_by_group": {
+    "boots \u00d7 trousers": 154,
+    "cuffs \u00d7 hem rib": 16,
+    "cuffs \u00d7 sweater body": 100,
+    "cuffs \u00d7 trousers": 30,
+    "hem rib \u00d7 hem rib": 18,
+    "hem rib \u00d7 sweater body": 122,
+    "hem rib \u00d7 trousers": 47,
+    "skin: other \u00d7 sweater body": 82,
+    "sleeves \u00d7 sweater body": 62,
+    "sleeves \u00d7 trousers": 8,
+    "sweater body \u00d7 trousers": 56,
+    "trousers \u00d7 trousers": 167
+   },
+   "new_vs_rest": 862,
+   "total": 3551,
+   "watched_new": 602
+  },
+  "storytelling, finger raised": {
+   "new_by_group": {
+    "collar \u00d7 sleeves": 11,
+    "collar \u00d7 sweater body": 27,
+    "cuffs \u00d7 sleeves": 9,
+    "sleeves \u00d7 sleeves": 12,
+    "sleeves \u00d7 sweater body": 98
+   },
+   "new_vs_rest": 157,
+   "total": 2999,
+   "watched_new": 121
+  },
+  "walk step": {
+   "new_by_group": {
+    "boots \u00d7 trousers": 3,
+    "collar \u00d7 sweater body": 43,
+    "cuffs \u00d7 sweater body": 92,
+    "cuffs \u00d7 trousers": 18,
+    "hem rib \u00d7 sweater body": 57,
+    "skin: other \u00d7 sweater body": 65,
+    "sleeves \u00d7 sweater body": 163,
+    "trousers \u00d7 trousers": 54
+   },
+   "new_vs_rest": 495,
+   "total": 3084,
+   "watched_new": 312
+  },
+  "wave": {
+   "new_by_group": {
+    "collar \u00d7 cuffs": 22,
+    "collar \u00d7 skin: head and neck": 23,
+    "collar \u00d7 sleeves": 66,
+    "collar \u00d7 sweater body": 22,
+    "cuffs \u00d7 sleeves": 6,
+    "hair \u00d7 skin: hands": 29,
+    "sleeves \u00d7 sleeves": 1,
+    "sleeves \u00d7 sweater body": 96
+   },
+   "new_vs_rest": 265,
+   "total": 3089,
+   "watched_new": 215
+  }
+ },
+ "production_approved": false,
+ "references_verified": {
+  "CH-02": "9e590a51f140efdf7a971609adc04f73840317331f4260e28f2d3904f4ddff7f",
+  "CH-02-A2": "d58bb4f43f19a1f4affdeae8b891c2656b4586101f3cfa4ded400611043cae0e",
+  "CH-02-P": "cc7cc5c947894b4679bcb9bd5c1e225ca0e340f64cf06120c241d837c096a638"
+ },
+ "replay": {
+  "c3_bare_reference_report": "cbaf347f53d5f37904e94562c9f51686ab96a11514babcf46dab2dd38b5c811d (library/facial-construction/body-replay.json)",
+  "exit_code": 0,
+  "motions": {
+   "arm forward (shoulder)": [
+    0,
+    0,
+    true
+   ],
+   "arm raise (shoulder)": [
+    0,
+    0,
+    true
+   ],
+   "arm to body (shoulder)": [
+    0,
+    0,
+    true
+   ],
+   "elbow bend": [
+    0,
+    0,
+    true
+   ],
+   "head nod": [
+    1,
+    0,
+    true
+   ],
+   "head tilt": [
+    0,
+    0,
+    true
+   ],
+   "head turn": [
+    4,
+    0,
+    true
+   ],
+   "hip back": [
+    0,
+    0,
+    true
+   ],
+   "hip forward": [
+    1,
+    0,
+    true
+   ],
+   "hip out": [
+    0,
+    0,
+    true
+   ],
+   "knee bend": [
+    0,
+    0,
+    true
+   ],
+   "knitting": [
+    0,
+    0,
+    true
+   ],
+   "laughing, hands to chest": [
+    0,
+    1,
+    true
+   ],
+   "lift rod (both hands)": [
+    0,
+    0,
+    true
+   ],
+   "looking over her glasses": [
+    1,
+    2,
+    true
+   ],
+   "peering through the telescope": [
+    0,
+    0,
+    true
+   ],
+   "raising a teacup": [
+    0,
+    1,
+    true
+   ],
+   "seated, hands on knees": [
+    2,
+    9,
+    true
+   ],
+   "sideways glance": [
+    1,
+    0,
+    true
+   ],
+   "sit on bench": [
+    2,
+    9,
+    true
+   ],
+   "sitting at her chair": [
+    2,
+    9,
+    true
+   ],
+   "storytelling, finger raised": [
+    0,
+    0,
+    true
+   ],
+   "walk step": [
+    1,
+    0,
+    true
+   ],
+   "wave": [
+    0,
+    2,
+    true
+   ]
+  },
+  "report_id": "000b4968b5e1c3465fc03f72f722b4c44b5ceb949ba32aac7f92d98919d1417b",
+  "scope": "Workshop stretch/crush on every visible triangle (body, CF-06B face, all components) as one primitive; runner comparison section is against the registered Birdsong baseline, not C3",
+  "status": "pass",
+  "summary": {
+   "failed_motions": {},
+   "failed_transitions": [],
+   "motions": 24,
+   "ok": true,
+   "steps": 23,
+   "transitions": 7
+  },
+  "transitions": {
+   "rest -> knitting": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     0,
+     true
+    ]
+   ],
+   "rest -> raising a teacup": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ]
+   ],
+   "rest -> sit on bench": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ],
+    [
+     1,
+     2,
+     true
+    ],
+    [
+     2,
+     9,
+     true
+    ]
+   ],
+   "rest -> sitting at her chair": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     1,
+     true
+    ],
+    [
+     1,
+     2,
+     true
+    ],
+    [
+     2,
+     9,
+     true
+    ]
+   ],
+   "rest -> walk step": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     1,
+     0,
+     true
+    ],
+    [
+     1,
+     0,
+     true
+    ]
+   ],
+   "rest -> wave": [
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     0,
+     true
+    ],
+    [
+     0,
+     2,
+     true
+    ]
+   ],
+   "sit on bench -> seated, hands on knees": [
+    [
+     2,
+     9,
+     true
+    ],
+    [
+     2,
+     9,
+     true
+    ],
+    [
+     2,
+     9,
+     true
+    ]
+   ]
+  },
+  "worst_crushed": 9,
+  "worst_torn": 4
+ },
+ "reproducible_rebuild": {
+  "birdsong-eval.glb": true,
+  "birdsong.glb": true,
+  "components/boots.glb": true,
+  "components/face-accents.glb": true,
+  "components/glasses.glb": true,
+  "components/hair.glb": true,
+  "components/sweater.glb": true,
+  "components/trousers.glb": true,
+  "manifest.json": true
+ },
+ "rest_intersections": {
+  "by_group": {
+   "CF-06B face \u00d7 skin: head and neck": 5,
+   "boots \u00d7 trousers": 274,
+   "collar \u00d7 skin: head and neck": 34,
+   "collar \u00d7 sweater body": 168,
+   "cuffs \u00d7 skin: hands": 71,
+   "cuffs \u00d7 skin: other": 83,
+   "cuffs \u00d7 sleeves": 182,
+   "cuffs \u00d7 sweater body": 89,
+   "cuffs \u00d7 trousers": 35,
+   "face accents \u00d7 skin: head and neck": 71,
+   "glasses \u00d7 glasses": 35,
+   "glasses \u00d7 hair": 26,
+   "hair \u00d7 hair": 1394,
+   "hair \u00d7 skin: head and neck": 49,
+   "hem rib \u00d7 sweater body": 120,
+   "skin: other \u00d7 sweater body": 70,
+   "sleeves \u00d7 sweater body": 282,
+   "sleeves \u00d7 trousers": 6,
+   "stitches \u00d7 trousers": 5,
+   "trousers \u00d7 trousers": 93
+  },
+  "note": "rest overlaps are construction: sleeve roots through the sweater wall, hem/cuff/collar bands over the knit, buns and tendrils seated in the hair cap, temple tips entering the hair, nose cap seated in the face, trouser tops under the sweater, boot shafts inside the hems",
+  "total": 3092
+ },
+ "runtime": {
+  "skinning_parity": {
+   "method": "Three.js r149 SkinnedMesh.boneTransform (Studio, Chromium) vs numpy Workshop-equivalent skinning on sampled garment vertices",
+   "poses": {
+    "Seated": {
+     "max_error_body_heights": 4.5614737072671517e-08,
+     "max_error_m": 7.754505302354158e-08,
+     "vertices": 404
+    },
+    "Tea": {
+     "max_error_body_heights": 4.572552062295413e-08,
+     "max_error_m": 7.773338505902202e-08,
+     "vertices": 404
+    },
+    "Wave": {
+     "max_error_body_heights": 4.5671727759529927e-08,
+     "max_error_m": 7.764193719120088e-08,
+     "vertices": 404
+    }
+   },
+   "proposed_tolerance_body_heights": 1e-05,
+   "structure": {
+    "head_children": [
+     "head_end",
+     "headfront",
+     "eyeRight",
+     "eyeLeft",
+     "glintRight",
+     "glintLeft",
+     "browRight",
+     "browLeft",
+     "mouth",
+     "faceAccents",
+     "hair",
+     "glasses"
+    ],
+    "skinned": [
+     "master_body",
+     "sweater",
+     "sweater",
+     "trousers",
+     "trousers",
+     "boots",
+     "boots"
+    ]
+   },
+   "within_tolerance": true
+  },
+  "studio": {
+   "Birdsong": {
+    "clips": [
+     "Expression study",
+     "Blink",
+     "Wink",
+     "Neutral",
+     "Happy",
+     "Surprise",
+     "Curious",
+     "Sleepy"
+    ],
+    "page_errors": [],
+    "sha256": "117a916ad15b5612799b42d81742ac490630066e664c68e6a295f07c956f91e9",
+    "shots": 38
+   },
+   "C3": {
+    "clips": [
+     "Expression study",
+     "Blink",
+     "Wink",
+     "Neutral",
+     "Happy",
+     "Surprise",
+     "Curious",
+     "Sleepy"
+    ],
+    "page_errors": [],
+    "sha256": "f4f1853ccfb03cbb709e52abd13a30c8b4b685076b16db5a001467f74ee59b84",
+    "shots": 38
+   }
+  },
+  "studio_viewer_sha256": "2a8fb3853988726d6a66631a19b707a1c7966fa397c118b9f7d0b42b1337a325"
+ },
+ "structure": {
+  "all_weights_valid": true,
+  "assembled_meshes": [
+   "master_body",
+   "eyeRight",
+   "eyeLeft",
+   "glintRight",
+   "glintLeft",
+   "browRight",
+   "browLeft",
+   "mouth",
+   "faceAccents",
+   "hair",
+   "glasses",
+   "sweater",
+   "trousers",
+   "boots"
+  ],
+  "body_index_accessor": "new accessor of visible faces; original accessor retained unused in the buffer",
+  "body_vertex_attributes_identical": true,
+  "c3_body_sha256": "851aae678e54837c40abf62a04cfee7eb17960121bdd9b201ea4a075acbb6c0d",
+  "c3_face_binary_is_prefix": true,
+  "eight_clips_identical": true,
+  "extensions_used": [],
+  "facial_meshes_and_morphs_identical": true,
+  "materials_added": [
+   "skin",
+   "blush",
+   "nose",
+   "hair-honey",
+   "hair-silver",
+   "hair-honey-light",
+   "brass",
+   "knit",
+   "rib",
+   "felt-sage",
+   "stitch",
+   "felt-brown"
+  ],
+  "original_materials_retained": true,
+  "skeleton_nodes_inverse_binds_identical": true,
+  "texture_bytes": 0,
+  "weights_valid_per_part": {
+   "body": true,
+   "bootLeft": true,
+   "bootRight": true,
+   "bridge": true,
+   "browLeft": true,
+   "browRight": true,
+   "bunCoreLeft": true,
+   "bunCoreRight": true,
+   "bunYarnLeft": true,
+   "bunYarnRight": true,
+   "cheekLeft": true,
+   "cheekRight": true,
+   "collar": true,
+   "cuffLeft": true,
+   "cuffRight": true,
+   "eyeLeft": true,
+   "eyeRight": true,
+   "glintLeft": true,
+   "glintRight": true,
+   "hairCapHoney": true,
+   "hairCapSilver": true,
+   "mouth": true,
+   "nose": true,
+   "rimLeft": true,
+   "rimRight": true,
+   "sleeveLeft": true,
+   "sleeveRight": true,
+   "soleStitchLeft": true,
+   "soleStitchRight": true,
+   "sweaterBody": true,
+   "sweaterHem": true,
+   "templeLeft": true,
+   "templeRight": true,
+   "tendrilLeft": true,
+   "tendrilRight": true,
+   "trouserLegLeft": true,
+   "trouserLegRight": true,
+   "trouserSeamLeft": true,
+   "trouserSeamRight": true
+  }
+ },
+ "wrist_proxies": {
+  "proxy: sip from a cup": {
+   "by_part": {
+    "sleeveLeft": [
+     0,
+     2
+    ],
+    "sleeveRight": [
+     0,
+     1
+    ]
+   },
+   "total": [
+    0,
+    3
+   ]
+  },
+  "proxy: wrist deviation": {
+   "by_part": {},
+   "total": [
+    0,
+    0
+   ]
+  },
+  "proxy: wrist extend": {
+   "by_part": {},
+   "total": [
+    0,
+    0
+   ]
+  },
+  "proxy: wrist flex": {
+   "by_part": {},
+   "total": [
+    0,
+    0
+   ]
+  },
+  "proxy: wrist twist": {
+   "by_part": {
+    "body": [
+     0,
+     7
+    ],
+    "cuffLeft": [
+     4,
+     0
+    ],
+    "cuffRight": [
+     5,
+     1
+    ]
+   },
+   "total": [
+    9,
+    8
+   ]
+  }
+ }
+}
