@@ -60,3 +60,7 @@ Start with the [architectural blueprint](docs/foundation/architecture.md). Mrs. 
 | Working agreement for agents in this repository | [Shared AGENTS.md](AGENTS.md) |
 
 The [case index](docs/foundation/cases.json) is the first machine-readable engineering record. It points to original evidence in the client repository.
+
+## CharacterForge Studio
+
+[Launch the private CF-07A browser previewer](studio/README.md) to inspect the CF-06B master body, play its face clips and compare static Workshop poses.

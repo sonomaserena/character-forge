@@ -1,0 +1,62 @@
+{
+  "Rest": {},
+  "Wave": {
+    "RightArm": {
+      "z": -1.1
+    },
+    "RightForeArm": {
+      "z": -0.9
+    },
+    "Head": {
+      "z": -0.1
+    }
+  },
+  "Seated": {
+    "LeftUpLeg": {
+      "x": -1.35
+    },
+    "RightUpLeg": {
+      "x": -1.35
+    },
+    "LeftLeg": {
+      "x": 1.35
+    },
+    "RightLeg": {
+      "x": 1.35
+    },
+    "LeftArm": {
+      "x": -0.5
+    },
+    "RightArm": {
+      "x": -0.5
+    },
+    "LeftForeArm": {
+      "x": -0.4
+    },
+    "RightForeArm": {
+      "x": -0.4
+    }
+  },
+  "Glasses": {
+    "Head": {
+      "x": 0.25
+    },
+    "RightArm": {
+      "x": -0.6
+    },
+    "RightForeArm": {
+      "x": -1.5
+    }
+  },
+  "Tea": {
+    "RightArm": {
+      "x": -0.6
+    },
+    "RightForeArm": {
+      "x": -1.3
+    },
+    "Head": {
+      "x": -0.05
+    }
+  }
+}
