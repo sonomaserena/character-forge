@@ -1,0 +1,398 @@
+{
+  "neutral": {
+    "eyeRight": {
+      "min_mm": 0.512,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": 1.252,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -0.712,
+      "max_mm": 4.208,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": -2.481,
+      "max_mm": 3.8,
+      "samples_under_skin": 5,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": -0.996,
+      "max_mm": 4.067,
+      "samples_under_skin": 2,
+      "samples": 101
+    }
+  },
+  "happy": {
+    "eyeRight": {
+      "min_mm": 0.512,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": 1.252,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -3.097,
+      "max_mm": 5.969,
+      "samples_under_skin": 4,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": -2.593,
+      "max_mm": 7.169,
+      "samples_under_skin": 26,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": 0.538,
+      "max_mm": 5.77,
+      "samples_under_skin": 0,
+      "samples": 101
+    }
+  },
+  "surprise": {
+    "eyeRight": {
+      "min_mm": 0.512,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": 1.252,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": 1.605,
+      "max_mm": 3.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": 1.045,
+      "max_mm": 3.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": 0.865,
+      "max_mm": 4.144,
+      "samples_under_skin": 0,
+      "samples": 101
+    }
+  },
+  "curious": {
+    "eyeRight": {
+      "min_mm": -0.627,
+      "max_mm": 6.695,
+      "samples_under_skin": 3,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": 0.984,
+      "max_mm": 7.365,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": 6.428,
+      "max_mm": 7.9,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": 6.058,
+      "max_mm": 7.023,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -0.712,
+      "max_mm": 4.208,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": 0.205,
+      "max_mm": 4.738,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": -0.996,
+      "max_mm": 4.067,
+      "samples_under_skin": 2,
+      "samples": 101
+    }
+  },
+  "sleepy": {
+    "eyeRight": {
+      "min_mm": -1.015,
+      "max_mm": 4.0,
+      "samples_under_skin": 4,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": -1.043,
+      "max_mm": 4.0,
+      "samples_under_skin": 4,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": -0.492,
+      "max_mm": -0.105,
+      "samples_under_skin": 101,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": -0.838,
+      "max_mm": -0.131,
+      "samples_under_skin": 101,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -0.712,
+      "max_mm": 4.208,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": -2.481,
+      "max_mm": 3.8,
+      "samples_under_skin": 5,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": -0.996,
+      "max_mm": 4.067,
+      "samples_under_skin": 2,
+      "samples": 101
+    }
+  },
+  "closed": {
+    "eyeRight": {
+      "min_mm": -0.012,
+      "max_mm": 2.8,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": 1.13,
+      "max_mm": 2.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": -2.608,
+      "max_mm": -2.406,
+      "samples_under_skin": 101,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": -2.608,
+      "max_mm": -2.406,
+      "samples_under_skin": 101,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -0.712,
+      "max_mm": 4.208,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": -2.481,
+      "max_mm": 3.8,
+      "samples_under_skin": 5,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": -0.996,
+      "max_mm": 4.067,
+      "samples_under_skin": 2,
+      "samples": 101
+    }
+  },
+  "left": {
+    "eyeRight": {
+      "min_mm": 1.8,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": 1.8,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": 6.805,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -0.712,
+      "max_mm": 4.208,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": -2.481,
+      "max_mm": 3.8,
+      "samples_under_skin": 5,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": -0.996,
+      "max_mm": 4.067,
+      "samples_under_skin": 2,
+      "samples": 101
+    }
+  },
+  "right": {
+    "eyeRight": {
+      "min_mm": 1.694,
+      "max_mm": 8.888,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": 1.352,
+      "max_mm": 7.8,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": 6.83,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": 6.855,
+      "max_mm": 8.064,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -0.712,
+      "max_mm": 4.208,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": -2.481,
+      "max_mm": 3.8,
+      "samples_under_skin": 5,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": -0.996,
+      "max_mm": 4.067,
+      "samples_under_skin": 2,
+      "samples": 101
+    }
+  },
+  "half smile and gaze": {
+    "eyeRight": {
+      "min_mm": -1.13,
+      "max_mm": 4.91,
+      "samples_under_skin": 7,
+      "samples": 101
+    },
+    "eyeLeft": {
+      "min_mm": -2.788,
+      "max_mm": 4.457,
+      "samples_under_skin": 7,
+      "samples": 101
+    },
+    "glintRight": {
+      "min_mm": 1.6,
+      "max_mm": 2.6,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "glintLeft": {
+      "min_mm": 0.473,
+      "max_mm": 1.648,
+      "samples_under_skin": 0,
+      "samples": 101
+    },
+    "browRight": {
+      "min_mm": -0.712,
+      "max_mm": 4.208,
+      "samples_under_skin": 1,
+      "samples": 101
+    },
+    "browLeft": {
+      "min_mm": -2.481,
+      "max_mm": 3.8,
+      "samples_under_skin": 5,
+      "samples": 101
+    },
+    "mouth": {
+      "min_mm": -0.035,
+      "max_mm": 5.283,
+      "samples_under_skin": 1,
+      "samples": 101
+    }
+  }
+}

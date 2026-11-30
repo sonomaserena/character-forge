@@ -1,0 +1,117 @@
+{
+  "version": "CF-06A.1",
+  "axes": "+X character left, +Y up, +Z front; authoring coordinates in C3 rest metres",
+  "authoring": {
+    "eye_spacing": [
+      0.278,
+      0.27,
+      0.285
+    ],
+    "eye_radius": [
+      0.034,
+      0.032,
+      0.036
+    ],
+    "eye_aspect": [
+      1.62,
+      1.55,
+      1.7
+    ],
+    "eye_y": 1.367,
+    "brow_y": [
+      1.482,
+      1.478,
+      1.487
+    ],
+    "brow_arch": [
+      0.013,
+      0.011,
+      0.015
+    ],
+    "mouth_half_width": [
+      0.065,
+      0.061,
+      0.067
+    ],
+    "mouth_y": 1.218,
+    "cheeks": "deferred",
+    "srgb": {
+      "eye": [
+        60,
+        34,
+        25
+      ],
+      "stitch": [
+        82,
+        44,
+        30
+      ],
+      "glint": [
+        244,
+        217,
+        175
+      ],
+      "skin_preview": [
+        247,
+        199,
+        150
+      ]
+    }
+  },
+  "authoring_tuple": "[selected, minimum, maximum]; rebuild for changes",
+  "channels": {
+    "blinkLeft": [
+      0,
+      1
+    ],
+    "blinkRight": [
+      0,
+      1
+    ],
+    "gaze": [
+      -1,
+      1
+    ],
+    "browLeft": [
+      0,
+      1
+    ],
+    "browRight": [
+      0,
+      1
+    ],
+    "smile": [
+      0,
+      1
+    ],
+    "open": [
+      0,
+      1
+    ]
+  },
+  "combination": "Start at zero, apply preset then overrides, clamp. Open attenuates smile. Gaze is attenuated by each eye's blink. Positive gaze toward character left.",
+  "presets": {
+    "neutral": {},
+    "happy": {
+      "smile": 1,
+      "browLeft": 0.25,
+      "browRight": 0.25
+    },
+    "surprise": {
+      "open": 1,
+      "browLeft": 1,
+      "browRight": 1
+    },
+    "curious": {
+      "browLeft": 0.8,
+      "gaze": 0.65
+    },
+    "sleepy": {
+      "blinkLeft": 0.76,
+      "blinkRight": 0.76
+    }
+  },
+  "deferred": {
+    "sad": "Requires inner brow lift and downturned mouth"
+  }
+}

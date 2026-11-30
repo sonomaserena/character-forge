@@ -1,0 +1,793 @@
+{
+  "sha256": "17311e671c85cbc247770d41493acc887aa9446012e51967f3fd489574eaa4bf",
+  "body_sha256": "851aae678e54837c40abf62a04cfee7eb17960121bdd9b201ea4a075acbb6c0d",
+  "bytes": 401912,
+  "additional_bytes": 36540,
+  "face_triangles": 420,
+  "total_triangles": 10420,
+  "primitives_and_expected_single_pass_draws": 8,
+  "texture_bytes": 0,
+  "skin_joints": 24,
+  "landmarks": {
+    "eyeLeft": {
+      "headLocal": [
+        0.139,
+        0.2306453216073674,
+        0.2655791501783497
+      ],
+      "normal": [
+        0.4404567431927493,
+        0.007010055417340606,
+        0.8977464656009971
+      ],
+      "tangentX": [
+        0.8977685244382945,
+        0.0,
+        -0.4404675658069359
+      ]
+    },
+    "eyeRight": {
+      "headLocal": [
+        -0.139,
+        0.2306453216073674,
+        0.2652509708470071
+      ],
+      "normal": [
+        -0.479659742123732,
+        0.10184183424701533,
+        0.8715243958622146
+      ],
+      "tangentX": [
+        0.8760794804141524,
+        0.0,
+        0.4821667180522403
+      ]
+    },
+    "browLeft": {
+      "headLocal": [
+        0.155,
+        0.3586453216073675,
+        0.22774864858544308
+      ],
+      "normal": [
+        0.5841715723631227,
+        0.1391407492185781,
+        0.799614548360452
+      ],
+      "tangentX": [
+        0.8074691113276247,
+        0.0,
+        -0.5899098526485008
+      ]
+    },
+    "browRight": {
+      "headLocal": [
+        -0.155,
+        0.3586453216073675,
+        0.22917822061687262
+      ],
+      "normal": [
+        -0.5553857935507732,
+        0.3667974897284451,
+        0.7463284945993212
+      ],
+      "tangentX": [
+        0.8022442683715747,
+        0.0,
+        0.596995924496103
+      ]
+    },
+    "mouth": {
+      "headLocal": [
+        0.0,
+        0.08164532160736737,
+        0.2854259825344042
+      ],
+      "normal": [
+        -0.12480190786813276,
+        -0.6069414147552993,
+        0.784886363015252
+      ],
+      "tangentX": [
+        0.987593262235206,
+        0.0,
+        0.15703358999788328
+      ]
+    },
+    "cheekLeft": {
+      "headLocal": [
+        0.187,
+        0.1406453216073673,
+        0.24380240307220247
+      ],
+      "normal": [
+        0.5537939575301728,
+        0.07765712403522437,
+        0.829024501260154
+      ],
+      "tangentX": [
+        0.8315356343327138,
+        0.0,
+        -0.5554714113569583
+      ]
+    },
+    "cheekRight": {
+      "headLocal": [
+        -0.187,
+        0.1406453216073673,
+        0.24441096216824304
+      ],
+      "normal": [
+        -0.4929321692496418,
+        0.1072367098755435,
+        0.8634339375852162
+      ],
+      "tangentX": [
+        0.8684417916582333,
+        0.0,
+        0.495791139998929
+      ]
+    },
+    "nose": {
+      "headLocal": [
+        0.0,
+        0.17564532160736746,
+        0.33840114141760813
+      ],
+      "normal": [
+        0.3079159370445991,
+        -0.12590584675137728,
+        0.9430458596843342
+      ],
+      "tangentX": [
+        0.9506106332104819,
+        0.0,
+        -0.310385927559815
+      ]
+    }
+  },
+  "head_rest_origin": [
+    0.0,
+    1.1363546783926326,
+    0.006168715429743387
+  ],
+  "checks": [
+    "repeatable export",
+    "original binary prefix and body descriptors identical",
+    "normalized finite body weights",
+    "index bounds",
+    "morph lengths",
+    "sampler ranges",
+    "rigid head turn",
+    "gltf_inspect parsed"
+  ],
+  "inspection": {
+    "generator": "cf04-master-body-0.1",
+    "extensions_used": [],
+    "extensions_required": [],
+    "dependencies": {},
+    "decoded_extensions": [],
+    "counts": {
+      "nodes": 32,
+      "meshes": 8,
+      "skins": 1,
+      "materials": 4,
+      "textures": 0,
+      "images": 0,
+      "animations": 1
+    },
+    "skins": [
+      {
+        "skin": 0,
+        "joint_count": 24,
+        "joints": [
+          "Hips",
+          "Spine02",
+          "Spine01",
+          "Spine",
+          "neck",
+          "Head",
+          "head_end",
+          "headfront",
+          "LeftShoulder",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightHand",
+          "LeftUpLeg",
+          "LeftLeg",
+          "LeftFoot",
+          "LeftToeBase",
+          "RightUpLeg",
+          "RightLeg",
+          "RightFoot",
+          "RightToeBase"
+        ],
+        "parents": {
+          "Hips": null,
+          "Spine02": "Hips",
+          "Spine01": "Spine02",
+          "Spine": "Spine01",
+          "neck": "Spine",
+          "Head": "neck",
+          "head_end": "Head",
+          "headfront": "Head",
+          "LeftShoulder": "Spine",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "rest_heads": {
+          "Hips": [
+            0.0,
+            0.62989,
+            0.001053
+          ],
+          "Spine02": [
+            0.0,
+            0.704616,
+            0.013073
+          ],
+          "Spine01": [
+            0.0,
+            0.779343,
+            0.021722
+          ],
+          "Spine": [
+            0.0,
+            0.854069,
+            0.006169
+          ],
+          "neck": [
+            0.0,
+            1.056355,
+            0.006169
+          ],
+          "Head": [
+            0.0,
+            1.136355,
+            0.006169
+          ],
+          "head_end": [
+            0.0,
+            1.7,
+            0.006169
+          ],
+          "headfront": [
+            0.0,
+            1.136355,
+            0.231507
+          ],
+          "LeftShoulder": [
+            0.06,
+            0.904069,
+            -0.03402
+          ],
+          "LeftArm": [
+            0.199918,
+            0.904069,
+            -0.03402
+          ],
+          "LeftForeArm": [
+            0.291254,
+            0.810076,
+            -0.016176
+          ],
+          "LeftHand": [
+            0.382589,
+            0.716083,
+            0.001667
+          ],
+          "RightShoulder": [
+            -0.06,
+            0.904069,
+            -0.03402
+          ],
+          "RightArm": [
+            -0.199918,
+            0.904069,
+            -0.03402
+          ],
+          "RightForeArm": [
+            -0.291254,
+            0.810076,
+            -0.016176
+          ],
+          "RightHand": [
+            -0.382589,
+            0.716083,
+            0.001667
+          ],
+          "LeftUpLeg": [
+            0.162181,
+            0.57989,
+            -0.016745
+          ],
+          "LeftLeg": [
+            0.162181,
+            0.303308,
+            -0.016745
+          ],
+          "LeftFoot": [
+            0.191243,
+            0.1071,
+            -0.016745
+          ],
+          "LeftToeBase": [
+            0.191243,
+            0.04,
+            0.131796
+          ],
+          "RightUpLeg": [
+            -0.162181,
+            0.57989,
+            -0.016745
+          ],
+          "RightLeg": [
+            -0.162181,
+            0.303308,
+            -0.016745
+          ],
+          "RightFoot": [
+            -0.191243,
+            0.1071,
+            -0.016745
+          ],
+          "RightToeBase": [
+            -0.191243,
+            0.04,
+            0.131796
+          ]
+        },
+        "skeleton_root": "Hips",
+        "bind_matches_rest": true,
+        "bind_rest_spread": 0.0,
+        "joints_with_rest_rotation": 0,
+        "roles": {
+          "hips": "Hips",
+          "neck": "neck",
+          "head": "Head",
+          "shoulder.l": "LeftShoulder",
+          "upperarm.l": "LeftArm",
+          "forearm.l": "LeftForeArm",
+          "hand.l": "LeftHand",
+          "shoulder.r": "RightShoulder",
+          "upperarm.r": "RightArm",
+          "forearm.r": "RightForeArm",
+          "hand.r": "RightHand",
+          "thigh.l": "LeftUpLeg",
+          "shin.l": "LeftLeg",
+          "foot.l": "LeftFoot",
+          "toe.l": "LeftToeBase",
+          "thigh.r": "RightUpLeg",
+          "shin.r": "RightLeg",
+          "foot.r": "RightFoot",
+          "toe.r": "RightToeBase",
+          "spine": "Spine02",
+          "chest": "Spine"
+        },
+        "missing_core_roles": [],
+        "role_notes": [],
+        "workshop_role_coverage": "21/21"
+      }
+    ],
+    "primitives": [
+      {
+        "mesh": 0,
+        "primitive": 0,
+        "name": "master_body",
+        "node": "master_body",
+        "attributes": [
+          "JOINTS_0",
+          "NORMAL",
+          "POSITION",
+          "WEIGHTS_0"
+        ],
+        "material": 0,
+        "skin": 0,
+        "morph_targets": 0,
+        "morph_names": [],
+        "skin_weights": {
+          "influence_histogram": {
+            "1": 2413,
+            "2": 1336,
+            "3": 799,
+            "4": 454
+          },
+          "max_influences": 4,
+          "weight_sum_off_by_1e-3": 0,
+          "zero_weight_vertices": 0,
+          "joints_used": 22,
+          "dominant_joint_vertices": {
+            "Head": 1881,
+            "Hips": 323,
+            "Spine": 273,
+            "RightUpLeg": 249,
+            "LeftUpLeg": 244,
+            "LeftHand": 200,
+            "RightHand": 195,
+            "RightForeArm": 181,
+            "LeftLeg": 175,
+            "Spine02": 167,
+            "RightLeg": 164,
+            "LeftForeArm": 162,
+            "RightFoot": 133,
+            "LeftFoot": 133,
+            "Spine01": 122,
+            "RightArm": 118,
+            "LeftArm": 113,
+            "neck": 76,
+            "RightToeBase": 48,
+            "LeftToeBase": 45
+          }
+        },
+        "rest_bounds": {
+          "min": [
+            -0.512901,
+            4.6e-05,
+            -0.34757
+          ],
+          "max": [
+            0.512381,
+            1.69995,
+            0.346418
+          ]
+        }
+      },
+      {
+        "mesh": 1,
+        "primitive": 0,
+        "name": "eyeRight",
+        "node": "eyeRight",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "material": 1,
+        "skin": null,
+        "morph_targets": 3,
+        "morph_names": [
+          "closed",
+          "left",
+          "right"
+        ],
+        "rigid_parent": "Head",
+        "rest_bounds": {
+          "min": [
+            -0.173,
+            1.31192,
+            0.240392
+          ],
+          "max": [
+            -0.105,
+            1.42208,
+            0.283727
+          ]
+        }
+      },
+      {
+        "mesh": 2,
+        "primitive": 0,
+        "name": "eyeLeft",
+        "node": "eyeLeft",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "material": 1,
+        "skin": null,
+        "morph_targets": 3,
+        "morph_names": [
+          "closed",
+          "left",
+          "right"
+        ],
+        "rigid_parent": "Head",
+        "rest_bounds": {
+          "min": [
+            0.105,
+            1.31192,
+            0.242176
+          ],
+          "max": [
+            0.173,
+            1.42208,
+            0.284739
+          ]
+        }
+      },
+      {
+        "mesh": 3,
+        "primitive": 0,
+        "name": "glintRight",
+        "node": "glintRight",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "material": 2,
+        "skin": null,
+        "morph_targets": 3,
+        "morph_names": [
+          "closed",
+          "left",
+          "right"
+        ],
+        "rigid_parent": "Head",
+        "rest_bounds": {
+          "min": [
+            -0.15124,
+            1.382147,
+            0.26732
+          ],
+          "max": [
+            -0.14172,
+            1.393714,
+            0.274353
+          ]
+        }
+      },
+      {
+        "mesh": 4,
+        "primitive": 0,
+        "name": "glintLeft",
+        "node": "glintLeft",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "material": 2,
+        "skin": null,
+        "morph_targets": 3,
+        "morph_names": [
+          "closed",
+          "left",
+          "right"
+        ],
+        "rigid_parent": "Head",
+        "rest_bounds": {
+          "min": [
+            0.12676,
+            1.382147,
+            0.275511
+          ],
+          "max": [
+            0.13628,
+            1.393714,
+            0.279714
+          ]
+        }
+      },
+      {
+        "mesh": 5,
+        "primitive": 0,
+        "name": "browRight",
+        "node": "browRight",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "material": 3,
+        "skin": null,
+        "morph_targets": 1,
+        "morph_names": [
+          "lift"
+        ],
+        "rigid_parent": "Head",
+        "rest_bounds": {
+          "min": [
+            -0.194,
+            1.466,
+            0.212437
+          ],
+          "max": [
+            -0.116,
+            1.504767,
+            0.24979
+          ]
+        }
+      },
+      {
+        "mesh": 6,
+        "primitive": 0,
+        "name": "browLeft",
+        "node": "browLeft",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "material": 3,
+        "skin": null,
+        "morph_targets": 1,
+        "morph_names": [
+          "lift"
+        ],
+        "rigid_parent": "Head",
+        "rest_bounds": {
+          "min": [
+            0.116,
+            1.466,
+            0.21145
+          ],
+          "max": [
+            0.194,
+            1.504767,
+            0.250712
+          ]
+        }
+      },
+      {
+        "mesh": 7,
+        "primitive": 0,
+        "name": "mouth",
+        "node": "mouth",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "material": 3,
+        "skin": null,
+        "morph_targets": 2,
+        "morph_names": [
+          "smile",
+          "open"
+        ],
+        "rigid_parent": "Head",
+        "rest_bounds": {
+          "min": [
+            -0.065,
+            1.212,
+            0.288765
+          ],
+          "max": [
+            0.065,
+            1.244,
+            0.297598
+          ]
+        }
+      }
+    ],
+    "rest_bounds": {
+      "min": [
+        -0.512901,
+        4.6e-05,
+        -0.34757
+      ],
+      "max": [
+        0.512381,
+        1.69995,
+        0.346418
+      ],
+      "size": [
+        1.025282,
+        1.699903,
+        0.693988
+      ]
+    },
+    "up_axis_guess": "Y",
+    "skinned_rest_bounds": {
+      "min": [
+        -0.512901,
+        4.6e-05,
+        -0.34757
+      ],
+      "max": [
+        0.512381,
+        1.69995,
+        0.346418
+      ],
+      "size": [
+        1.025282,
+        1.699903,
+        0.693988
+      ]
+    },
+    "totals": {
+      "vertices": 0,
+      "triangles": 0
+    },
+    "proportions": {
+      "height": 1.699903,
+      "head_measured_from": "neck",
+      "head_length": 0.643595,
+      "heads_tall_estimate": 2.641262,
+      "shoulder_width": 0.399836,
+      "hip_joint_width": 0.324362,
+      "hip_height": 0.629844,
+      "note": "skinned geometry only; head length runs from the neck (or head) joint to the top, so hair and hats count"
+    },
+    "materials": [
+      {
+        "name": "felt-skin",
+        "base_color_factor": null,
+        "base_color_texture": false,
+        "metallic_roughness_texture": false,
+        "normal_texture": false,
+        "occlusion_texture": false,
+        "alpha_mode": "OPAQUE",
+        "double_sided": false,
+        "extensions": []
+      },
+      {
+        "name": "eye",
+        "base_color_factor": [
+          0.04518620438567554,
+          0.01599629336550963,
+          0.009721217320237847,
+          1
+        ],
+        "base_color_texture": false,
+        "metallic_roughness_texture": false,
+        "normal_texture": false,
+        "occlusion_texture": false,
+        "alpha_mode": "OPAQUE",
+        "double_sided": false,
+        "extensions": []
+      },
+      {
+        "name": "glint",
+        "base_color_factor": [
+          0.9046611743911496,
+          0.6938717612919899,
+          0.4286904966139066,
+          1
+        ],
+        "base_color_texture": false,
+        "metallic_roughness_texture": false,
+        "normal_texture": false,
+        "occlusion_texture": false,
+        "alpha_mode": "OPAQUE",
+        "double_sided": false,
+        "extensions": []
+      },
+      {
+        "name": "stitch",
+        "base_color_factor": [
+          0.08437621154414882,
+          0.02518685962736163,
+          0.012983032342173012,
+          1
+        ],
+        "base_color_texture": false,
+        "metallic_roughness_texture": false,
+        "normal_texture": false,
+        "occlusion_texture": false,
+        "alpha_mode": "OPAQUE",
+        "double_sided": false,
+        "extensions": []
+      }
+    ],
+    "images": [],
+    "animations": [
+      {
+        "name": "Expression study",
+        "duration": 3.1,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      }
+    ],
+    "limitations": "Rest-pose and static measurements only. Bounds use linear-blend skinning at rest. Topology welds coincident positions at 1e-5. Role mapping is name-pattern based and must be reviewed. No full glTF validation, no motion, collision or visual review."
+  }
+}
