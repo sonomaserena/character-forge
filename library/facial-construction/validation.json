@@ -1,8 +1,8 @@
 {
-  "sha256": "17311e671c85cbc247770d41493acc887aa9446012e51967f3fd489574eaa4bf",
+  "sha256": "f4f1853ccfb03cbb709e52abd13a30c8b4b685076b16db5a001467f74ee59b84",
   "body_sha256": "851aae678e54837c40abf62a04cfee7eb17960121bdd9b201ea4a075acbb6c0d",
-  "bytes": 401912,
-  "additional_bytes": 36540,
+  "bytes": 416520,
+  "additional_bytes": 51148,
   "face_triangles": 420,
   "total_triangles": 10420,
   "primitives_and_expected_single_pass_draws": 8,
@@ -146,6 +146,16 @@
       ]
     }
   },
+  "clip_durations_seconds": {
+    "Expression study": 4.8,
+    "Blink": 0.75,
+    "Wink": 0.9,
+    "Neutral": 1.0,
+    "Happy": 1.25,
+    "Surprise": 1.25,
+    "Curious": 1.25,
+    "Sleepy": 1.25
+  },
   "head_rest_origin": [
     0.0,
     1.1363546783926326,
@@ -174,7 +184,7 @@
       "materials": 4,
       "textures": 0,
       "images": 0,
-      "animations": 1
+      "animations": 8
     },
     "skins": [
       {
@@ -593,12 +603,12 @@
           "min": [
             -0.194,
             1.466,
-            0.212437
+            0.21598
           ],
           "max": [
             -0.116,
             1.504767,
-            0.24979
+            0.25157
           ]
         }
       },
@@ -622,12 +632,12 @@
           "min": [
             0.116,
             1.466,
-            0.21145
+            0.216648
           ],
           "max": [
             0.194,
             1.504767,
-            0.250712
+            0.251978
           ]
         }
       },
@@ -652,12 +662,12 @@
           "min": [
             -0.065,
             1.212,
-            0.288765
+            0.291839
           ],
           "max": [
             0.065,
             1.244,
-            0.297598
+            0.299563
           ]
         }
       }
@@ -776,7 +786,98 @@
     "animations": [
       {
         "name": "Expression study",
-        "duration": 3.1,
+        "duration": 4.8,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      },
+      {
+        "name": "Blink",
+        "duration": 0.75,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      },
+      {
+        "name": "Wink",
+        "duration": 0.9,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      },
+      {
+        "name": "Neutral",
+        "duration": 1.0,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      },
+      {
+        "name": "Happy",
+        "duration": 1.25,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      },
+      {
+        "name": "Surprise",
+        "duration": 1.25,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      },
+      {
+        "name": "Curious",
+        "duration": 1.25,
+        "channels": 7,
+        "paths": {
+          "weights": 7
+        },
+        "interpolation": [
+          "LINEAR"
+        ],
+        "target_nodes": 7,
+        "moving_translation_below_hips": {}
+      },
+      {
+        "name": "Sleepy",
+        "duration": 1.25,
         "channels": 7,
         "paths": {
           "weights": 7

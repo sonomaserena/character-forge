@@ -1,5 +1,5 @@
 {
-  "version": "CF-06A.1",
+  "version": "CF-06B.1",
   "axes": "+X character left, +Y up, +Z front; authoring coordinates in C3 rest metres",
   "authoring": {
     "eye_spacing": [

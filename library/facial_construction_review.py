@@ -1,7 +1,6 @@
 """Read exported geometry and animation samplers, render comparisons and verify controls."""
 import hashlib
 import json
-import sys
 import numpy as np
 from PIL import Image, ImageDraw
 import facial_construction as face
@@ -22,7 +21,6 @@ skeleton = mbe.Skeleton(rig)
 head_id = face.mb.JOINTS.index('Head')
 head_node = next(n for n in doc['nodes'] if n['name']=='Head')
 parts = []
-anim = doc['animations'][0]
 
 
 def rows(index):
@@ -34,8 +32,9 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-for channel in anim['channels']:
-    node_id = channel['target']['node']
+for node_id in head_node['children']:
+    if 'mesh' not in doc['nodes'][node_id]:
+        continue
     assert node_id in head_node['children']
     node = doc['nodes'][node_id]
     mesh = doc['meshes'][node['mesh']]
@@ -49,28 +48,50 @@ for channel in anim['channels']:
     tris = rows(prim['indices']).reshape(-1,3)
     assert tris.min()>=0 and tris.max()<len(base)
     color = doc['materials'][prim['material']]['name']
-    samp = anim['samplers'][channel['sampler']]
-    times = rows(samp['input']).flatten()
-    keys = rows(samp['output']).reshape(len(times),len(delta))
-    assert np.all(np.diff(times)>0) and np.all((keys>=0)&(keys<=1))
-    parts.append((node['name'],base,norm,delta,dn,tris,face.A['srgb'][color],times,keys))
+    parts.append((node['name'],base,norm,delta,dn,tris,face.A['srgb'][color]))
 
 
-def model(controls, turns=None, time=None):
+def read_clips(glb):
+    tracks = {}
+    for clip in glb.doc['animations']:
+        tracks[clip['name']] = by_part = {}
+        for channel in clip['channels']:
+            target = channel['target']
+            node = glb.doc['nodes'][target['node']]
+            mesh = glb.doc['meshes'][node['mesh']]
+            samp = clip['samplers'][channel['sampler']]
+            assert target['path'] == 'weights' and samp['interpolation'] == 'LINEAR'
+            times = np.array(glb.rows(samp['input'], 'SCALAR', [5126])).flatten()
+            keys = np.array(glb.rows(samp['output'], 'SCALAR', [5126])).reshape(len(times), len(mesh['weights']))
+            assert times[0] == 0 and np.isfinite(times).all() and np.all(np.diff(times) > 0)
+            assert np.all((keys >= 0) & (keys <= 1)) and np.all(keys.sum(axis=1) <= 1 + 1e-7)
+            by_part[node['name']] = times, keys
+        assert set(by_part) == {part[0] for part in parts}
+    return tracks
+
+
+clips = read_clips(g)
+
+
+def model(controls, turns=None, time=None, clip='Expression study'):
     mat = skeleton.mats(turns or {})
     normals = rows(doc['meshes'][0]['primitives'][0]['attributes']['NORMAL'])
     meshes = [(mbe.skin(p,w,mat),f,face.A['srgb']['skin_preview'],posed_normals(normals,w,mat))]
     R,t = mat[head_id,:,:3], mat[head_id,:,3]
-    for name,base,norm,delta,dn,tris,color,times,keys in parts:
-        values = face.weights(name,controls) if time is None else [np.interp(time,times,k) for k in keys.T]
+    for name,base,norm,delta,dn,tris,color in parts:
+        if time is None:
+            values = face.weights(name, controls)
+        else:
+            times, keys = clips[clip][name]
+            values = [np.interp(time, times, track) for track in keys.T]
         xyz = origin+base+np.einsum('i,ijk->jk',values,delta)
         n = norm+np.einsum('i,ijk->jk',values,dn)
         meshes.append((xyz@R.T+t,tris,color,n@R.T))
     return meshes
 
 
-def panel(controls,view='front',phone=False,turns=None,time=None):
-    meshes = model(controls,turns,time)
+def panel(controls,view='front',phone=False,turns=None,time=None,clip='Expression study'):
+    meshes = model(controls,turns,time,clip)
     size = (132,192) if phone else (224,212)
     bounds = (0,.85,.94) if phone else (0,1.389,.325)
     if not phone:
@@ -124,6 +145,7 @@ def validate():
             'additional_bytes':PATH.stat().st_size-face.BODY.stat().st_size,'face_triangles':sum(len(m[1]) for m in rest[1:]),
             'total_triangles':sum(len(m[1]) for m in rest),'primitives_and_expected_single_pass_draws':len(rest),
             'texture_bytes':0,'skin_joints':len(doc['skins'][0]['joints']),'landmarks':landmarks,
+            'clip_durations_seconds': {name: keys[-1][0] for name, keys in face.CLIPS.items()},
             'head_rest_origin':origin.tolist(),'checks':['repeatable export','original binary prefix and body descriptors identical',
             'normalized finite body weights','index bounds','morph lengths','sampler ranges','rigid head turn','gltf_inspect parsed'],
             'inspection':review}
@@ -135,9 +157,9 @@ if __name__=='__main__':
     sheet(cols,list(face.PRE.items()),'expressions.png')
     study = [('open',{}),('half',{'blinkLeft':.5,'blinkRight':.5}),('closed',{'blinkLeft':1,'blinkRight':1}),
              ('reopen',{}),('gaze +X',{'gaze':1}),('gaze -X',{'gaze':-1}),
-             ('surprise + wink',dict(face.PRE['surprise'],blinkLeft=1,gaze=-1))]
+             ('wink / smile',face.GENTLE_SMILE),('wink / closed',face.WINK),('wink / reopen',face.GENTLE_SMILE)]
     sheet(cols,study,'movement.png')
     gesture = panel(face.PRE['happy'],'three-quarter',True,{'Head':{'y':-.48},'RightArm':{'z':-.95},'RightForeArm':{'z':-.6}})
     gesture.save(OUT/'turn-and-gesture.png')
-    frames = [panel({},time=t) for t in np.arange(0,3.101,.05)]
+    frames = [panel({},time=t) for t in np.arange(0,4.801,.05)]
     frames[0].save(OUT/'expression-study.gif',save_all=True,append_images=frames[1:],duration=50,loop=0)

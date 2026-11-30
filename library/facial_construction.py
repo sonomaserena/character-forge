@@ -1,4 +1,4 @@
-"""CF-06A deterministic append-only GLB construction. Run from any directory."""
+"""Deterministic append-only C3 facial construction. Run from any directory."""
 import hashlib
 import json
 from pathlib import Path
@@ -6,6 +6,7 @@ import numpy as np
 import hybrid_master_body_eval as ev
 import master_body as mb
 from characterforge.meshops import GLB
+from facial_surface import Clearance, blend_grid
 
 ROOT = Path(__file__).resolve().parent
 BODY = ROOT / 'hybrid-surface-refinement/C3-body.glb'
@@ -89,9 +90,58 @@ def weights(name, controls):
 
 
 PRE = SPEC['presets']
-KEYS = [(0,{}),(.65,PRE['happy']),(.9,PRE['happy']),(1.0,dict(PRE['happy'],blinkLeft=1,blinkRight=1)),
-        (1.14,PRE['happy']),(1.8,PRE['surprise']),(2.15,dict(PRE['surprise'],gaze=1,blinkRight=1)),
-        (2.6,{'gaze':-1}),(3.1,{})]
+HAPPY_BLINK = dict(PRE['happy'], blinkLeft=1, blinkRight=1)
+GENTLE_SMILE = {'smile': .42}
+WINK = dict(GENTLE_SMILE, blinkRight=1)
+WINK_KEYS = [(0, {}), (.20, GENTLE_SMILE), (.28, GENTLE_SMILE), (.38, WINK),
+             (.42, WINK), (.56, GENTLE_SMILE), (.70, GENTLE_SMILE), (.90, {})]
+CLIPS = {
+    'Expression study': [
+        (0, {}), (.65, PRE['happy']), (.9, PRE['happy']), (1.0, HAPPY_BLINK),
+        (1.14, PRE['happy']), (1.8, PRE['surprise']),
+        *((round(2.15 + t, 2), pose) for t, pose in WINK_KEYS),
+        (3.55, PRE['curious']), (4.2, PRE['sleepy']), (4.8, {}),
+    ],
+    'Blink': [(0, PRE['happy']), (.25, PRE['happy']), (.35, HAPPY_BLINK),
+              (.49, PRE['happy']), (.75, PRE['happy'])],
+    'Wink': WINK_KEYS,
+    'Neutral': [(0, {}), (1.0, {})],
+}
+for preset in ('happy', 'surprise', 'curious', 'sleepy'):
+    CLIPS[preset.title()] = [(0, {}), (.35, PRE[preset]), (.9, PRE[preset]), (1.25, {})]
+
+
+def fit_stitches(poses, faces, clearance):
+    """Raise vertices only where a brow or mouth triangle needs clearance.
+
+    Apply the same depth correction to every knot so XY and the original
+    morph displacements survive. Each incident vertex gets at least the
+    triangle's measured deficit, making the lift sufficient across its face.
+    """
+    base = poses[0]
+    delta = poses[1:] - base
+    depths = [
+        clearance.ranges((base + np.einsum('i,ijk->jk', mix, delta))[faces])[0]
+        for mix in blend_grid(len(delta), 32)
+    ]
+    deficit = np.maximum(0, .0006 - np.min(depths, axis=0))
+    lift = np.zeros(len(base))
+    np.maximum.at(lift, faces, deficit[:, None])
+    poses[:, :, 2] += lift
+
+
+def animations(writer, nodes):
+    clips = []
+    for name, keys in CLIPS.items():
+        times = writer.add(np.array([[t] for t, _ in keys]), 'SCALAR', 5126, minmax=True)
+        clip = {'name': name, 'channels': [], 'samplers': []}
+        for part, node in nodes.items():
+            values = np.array([weights(part, controls) for _, controls in keys])
+            clip['channels'].append({'sampler': len(clip['samplers']), 'target': {'node': node, 'path': 'weights'}})
+            clip['samplers'].append({'input': times, 'output': writer.add(values.flatten(), 'SCALAR', 5126),
+                                     'interpolation': 'LINEAR'})
+        clips.append(clip)
+    return clips
 
 
 def build():
@@ -103,13 +153,12 @@ def build():
     w.data, w.views, w.accessors = g.data, d['bufferViews'], d['accessors']
     p,f,_,rig = ev.read_skinned(BODY)
     surface = Surface(p,f)
+    clearance = Clearance(surface.tri)
     origin = rig['joints']['Head']
     head = next(n for n in d['nodes'] if n['name']=='Head')
     uv, faces = disk()
     ind = w.add(faces.flatten(),'SCALAR',5123,34963)
-    times = w.add(np.array([k[0] for k in KEYS])[:,None],'SCALAR',5126,minmax=True)
-    anim = {'name':'Expression study','channels':[],'samplers':[]}
-    d['animations'] = [anim]
+    nodes = {}
     materials = {}
     for role in ('eye','glint','stitch'):
         srgb = np.array(A['srgb'][role])/255
@@ -120,22 +169,23 @@ def build():
         states = {'eye':['closed','left','right'],'glint':['closed','left','right'],'brow':['lift'],'mouth':['smile','open']}[role]
         for side in ([0] if role=='mouth' else [-1,1]):
             name = role+{0:'',-1:'Right',1:'Left'}[side]
-            base = shape(role,side,'rest',surface,uv)-origin
+            poses = np.array([shape(role, side, state, surface, uv) for state in ['rest', *states]])
+            if role in ('brow', 'mouth'):
+                fit_stitches(poses, faces, clearance)
+            base, *destinations = poses - origin
             normal = mb.vertex_normals(base,faces)
             targets = []
-            for state in states:
-                dest = shape(role,side,state,surface,uv)-origin
+            for dest in destinations:
                 targets.append({'POSITION':w.add(dest-base,'VEC3',5126,34962,True),
                                 'NORMAL':w.add(mb.vertex_normals(dest,faces)-normal,'VEC3',5126,34962)})
             prim = {'attributes':{'POSITION':w.add(base,'VEC3',5126,34962,True),'NORMAL':w.add(normal,'VEC3',5126,34962)},
                     'indices':ind,'material':materials.get(role,materials['stitch']),'targets':targets}
             node = len(d['nodes'])
+            nodes[name] = node
             head['children'].append(node)
             d['nodes'].append({'name':name,'mesh':len(d['meshes'])})
             d['meshes'].append({'name':name,'weights':[0]*len(states),'extras':{'targetNames':states},'primitives':[prim]})
-            values = np.array([weights(name,c) for _,c in KEYS])
-            anim['channels'].append({'sampler':len(anim['samplers']),'target':{'node':node,'path':'weights'}})
-            anim['samplers'].append({'input':times,'output':w.add(values.flatten(),'SCALAR',5126),'interpolation':'LINEAR'})
+    d['animations'] = animations(w, nodes)
     return w.glb(d)
 
 
